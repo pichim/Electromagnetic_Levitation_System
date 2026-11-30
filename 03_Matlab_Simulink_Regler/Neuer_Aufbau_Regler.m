@@ -13,13 +13,13 @@ C_Spule = (100*s + 1.257e5)/s;
 G = G_Kugel; % G_Spule;% * exp(-Tt*s);
 
 T_lead = 10 / (2*pi*20);
-a = 0.2;
+a = 0.25;
 
-kp = 1;
-Tn = 10;
+kp =2;
+Tn = 50;
 ki = kp/Tn;
 Tp = 1/500;
-k0 = db2mag(12);
+k0 = db2mag(9);
 
 
 C_Lead = (T_lead*s + 1) / (a*T_lead*s+1);

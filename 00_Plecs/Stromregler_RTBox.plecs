@@ -908,7 +908,7 @@ Plecs {
       Flipped       off
       LabelPosition south
       Frame         [-15, -20; 15, 20]
-      Location      [-1919, 408; -962, 1388]
+      Location      [643, 243; 1600, 1223]
       State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
 "G0AQQByAGUAYQAAAAAA/////wAAAIAA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
 "///wAAAGIA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABiAP///wAAAAMAAAO9AAAAb/w"
@@ -1268,62 +1268,6 @@ Plecs {
       }
     }
     Component {
-      Type          Reference
-      SrcComponent  "PLECSRTBoxLib/Analog In1"
-      Name          "U_Simulink"
-      Show          on
-      Position      [255, 520]
-      Direction     up
-      Flipped       off
-      LabelPosition south
-      Frame         [-25, -20; 25, 20]
-      Parameter {
-        Variable      "channel"
-        Value         "0"
-        Show          on
-      }
-      Parameter {
-        Variable      "scale"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "offset"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "trigSource"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "trigDelay"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "initValue"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "TargetPortIndices"
-        Value         "5"
-        Show          off
-      }
-      Terminal {
-        Type          Output
-        Position      [29, 0]
-        Direction     right
-      }
-      Terminal {
-        Type          EventInput
-        Position      [-25, 0]
-        Direction     left
-      }
-    }
-    Component {
       Type          Display
       Name          "Display6"
       Show          off
@@ -1353,7 +1297,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "UpperLimit"
-        Value         "3.6923"
+        Value         "5"
         Show          off
       }
       Parameter {
@@ -1658,7 +1602,7 @@ Plecs {
       Frame         [-10, -10; 10, 10]
       Parameter {
         Variable      "Value"
-        Value         "2.4"
+        Value         "5"
         Show          off
       }
       Parameter {
@@ -1745,7 +1689,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "SwitchState"
-        Value         "1"
+        Value         "2"
         Show          off
       }
     }
@@ -1760,13 +1704,172 @@ Plecs {
       Frame         [-10, -10; 10, 10]
       Parameter {
         Variable      "Value"
-        Value         "2.3"
+        Value         "0"
         Show          off
       }
       Parameter {
         Variable      "DataType"
         Value         "10"
         Show          off
+      }
+    }
+    Component {
+      Type          Display
+      Name          base64 "SMO2aGUgS3VnZWw="
+      Show          on
+      Position      [350, 605]
+      Direction     up
+      Flipped       off
+      LabelPosition south
+      Frame         [-31, -11; 31, 11]
+      Parameter {
+        Variable      "Notation"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "Precision"
+        Value         "4"
+        Show          off
+      }
+    }
+    Component {
+      Type          Gain
+      Name          "Gain"
+      Show          off
+      Position      [200, 600]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "K"
+        Value         "1.1"
+        Show          on
+      }
+      Parameter {
+        Variable      "Multiplication"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "OutputDataType"
+        Value         "11"
+        Show          off
+      }
+      Parameter {
+        Variable      "DataTypeOverflowMode"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "GainDataType"
+        Value         "11"
+        Show          off
+      }
+    }
+    Component {
+      Type          Constant
+      Name          "Constant1"
+      Show          off
+      Position      [195, 660]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Frame         [-15, -10; 15, 10]
+      Parameter {
+        Variable      "Value"
+        Value         "3"
+        Show          off
+      }
+      Parameter {
+        Variable      "DataType"
+        Value         "10"
+        Show          off
+      }
+    }
+    Component {
+      Type          Sum
+      Name          "Sum2"
+      Show          off
+      Position      [260, 605]
+      Direction     up
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "IconShape"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "Inputs"
+        Value         "+-"
+        Show          off
+      }
+      Parameter {
+        Variable      "DataType"
+        Value         "11"
+        Show          off
+      }
+      Parameter {
+        Variable      "DataTypeOverflowMode"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          Reference
+      SrcComponent  "PLECSRTBoxLib/Analog In1"
+      Name          "U_Laser"
+      Show          on
+      Position      [120, 600]
+      Direction     up
+      Flipped       off
+      LabelPosition south
+      Frame         [-25, -20; 25, 20]
+      Parameter {
+        Variable      "channel"
+        Value         "0"
+        Show          on
+      }
+      Parameter {
+        Variable      "scale"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "offset"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "trigSource"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "trigDelay"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "initValue"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "TargetPortIndices"
+        Value         "5"
+        Show          off
+      }
+      Terminal {
+        Type          Output
+        Position      [29, 0]
+        Direction     right
+      }
+      Terminal {
+        Type          EventInput
+        Position      [-25, 0]
+        Direction     left
       }
     }
     Connection {
@@ -2120,5 +2223,38 @@ Plecs {
       DstComponent  "Manual Switch"
       DstTerminal   3
     }
+    Connection {
+      Type          Signal
+      SrcComponent  "Gain"
+      SrcTerminal   2
+      DstComponent  "Sum2"
+      DstTerminal   2
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Constant1"
+      SrcTerminal   1
+      Points        [230, 660]
+      DstComponent  "Sum2"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "U_Laser"
+      SrcTerminal   1
+      DstComponent  "Gain"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Sum2"
+      SrcTerminal   1
+      DstComponent  base64 "SMO2aGUgS3VnZWw="
+      DstTerminal   1
+    }
+    Annotation {
+      Name          "<html><body>\n<p>Durchmesser von Kugel</p></body></html>"
+      Position      [195, 675]
+    } 
   }
 }

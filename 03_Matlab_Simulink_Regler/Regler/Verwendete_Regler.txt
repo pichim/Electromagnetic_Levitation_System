@@ -15,22 +15,52 @@ Tn = 1 / (2*pi * wb);
 Ki = Kp/Tn;
 Ci = Kp + Ki / s;
 
-
+-----------------------------------------
 Höhenregler kleine Kugel ohne Hülle:
 - Lead Regler 
 - AP soll: 2cm
 - AP ist: 3.3cm
-- I: 3.4A
+- I: 2.5A
+- k0=9dB, a=0.25, T_Lead=10/(2*pi*20)
 num: [0.22428 2.8184]
-denum: [0.023873 1]
+denum: [0.019894 1]
+-----------------------------------------
 
+-----------------------------------------
+Höhenregler kleine Kugel ohne Hülle:
+- Lead + PI Regler + T2
+- AP soll: 2
+- AP ist: 2
+- I: 1.5
+- k0 = 9dB, a=0.25, T_Lead=10/(2*pi*20), Tn=10, kp=0.5, Tp=1/500
+num: [0 0 0.11214 1.4204 0.14092]
+denum: [7.9577e-08 8.3577e-05 0.023894 1 0]
+- Braucht etwas zeigt beim reinlegen bis stabil
+-----------------------------------------
+
+-----------------------------------------
+Höhenregler kleine Kugel ohne Hülle:
+- Lead + PI Regler + T2
+- AP soll: 3
+- AP ist: 3
+- I: 2.6
+- k0 = 9dB, a=0.25, T_Lead=10/(2*pi*20), Tn=30, kp=0.75, Tp=1/500
+num: [0 0 0.16821 2.1194 0.07046]
+denum: [7.9577e-08 8.3577e-05 0.023894 1 0]
+- Braucht etwas zeigt beim reinlegen bis stabil
+-----------------------------------------
+
+
+-----------------------------------------
 Höhenregler kleine Kugel mit Hülle:
 - AP soll: 1cm
 - AP ist: 2cm
 - I: 3.4A
 num: [0.3168 3.9811]
 denum: [0.023873 1]
+-----------------------------------------
 
+-----------------------------------------
 Höhenregler kleine Kugel mit Hülle:
 - Lead + PI Regler 
 - AP soll: 2cm
@@ -38,13 +68,61 @@ Höhenregler kleine Kugel mit Hülle:
 - I: 3.4A
 num: [0.3168 4.0128 0.39811]
 denum: [0.015915 1 0] für a = 0.2
+-----------------------------------------
 
-	   
+-----------------------------------------
 Höhenregler kleine Kugel mit Hülle:
 - Lead + PI Regler + T2
 - AP soll: 2cm
 - AP ist: 2cm
 - I: 3.3A
 - Wenig spulengeräusche
+- k0 = 12dB, a=0.2, T_Lead=10/(2*pi*20), kp=1, Tn = 10, Tp=1/500
 num: [0 0 0.3168 4.0128 0.39811]
 denum: [6.3662e-08 6.7662e-05 0.019915 1 0]
+-----------------------------------------
+
+-----------------------------------------
+Höhenregler Grosse Kugel 
+- Lead + PI Regler + T2
+- AP soll: 2cm
+- AP ist: 2cm
+- I: 0.92A
+- k0 = 9dB, a=0.25, T_Lead=10/(2*pi*20), kp=0.4, Tn = 50, Tp=1/500
+num: [0 0 0.16821 2.1172 0.042276]
+denum: [7.9577e-08 8.3577e-05 0.023894 1 0]
+-----------------------------------------
+
+-----------------------------------------
+Höhenregler Grosse Kugel 
+- Lead + PI Regler + T2
+- AP soll: 3cm
+- AP ist: 3cm
+- I: 1.5A
+- k0 = 9dB, a=0.25, T_Lead=10/(2*pi*20), kp=0.75, Tn = 50, Tp=1/500
+num: [0 0 0.16821 2.1172 0.042276]
+denum: [7.9577e-08 8.3577e-05 0.023894 1 0]
+-----------------------------------------
+
+-----------------------------------------
+Höhenregler Grosse Kugel 
+- Lead + PI Regler + T2
+- AP soll: 4cm
+- AP ist: 4cm
+- I: 2.5A
+- k0 = 9dB, a=0.25, T_Lead=10/(2*pi*20), kp=1, Tn = 50, Tp=1/500
+num: [0 0 0.22428 2.8229 0.056368]
+denum: [7.9577e-08 8.3577e-05 0.023894 1 0]
+-----------------------------------------
+
+-----------------------------------------
+Höhenregler Grosse Kugel 
+- Lead + PI Regler + T2
+- AP soll: 5cm
+- AP ist: 5cm
+- I: 4.4A
+- Funktioniert noch relativ schlecht
+- k0 = 9dB, a=0.25, T_Lead=10/(2*pi*20), kp=2, Tn = 50, Tp=1/500
+num: [0 0 0.44856 5.6457 0.11274]
+denum: [7.9577e-08 8.3577e-05 0.023894 1 0]
+-----------------------------------------

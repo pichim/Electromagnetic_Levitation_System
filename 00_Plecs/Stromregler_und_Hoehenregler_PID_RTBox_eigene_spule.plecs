@@ -1,7 +1,7 @@
 Plecs {
   Name          "Stromregler_und_Hoehenregler_PID_RTBox_eigene_spule"
   Version       "5.0"
-  CircuitModel  "DiscStateSpace"
+  CircuitModel  "ContStateSpace"
   StartTime     "0.0"
   TimeSpan      "1.0"
   Timeout       ""
@@ -160,9 +160,9 @@ Plecs {
     Index         "6"
   }
   Schematic {
-    Location      [-2879, 408; -1674, 1366]
+    Location      [-2879, 408; -1682, 1366]
     ZoomFactor    0.873841
-    SliderPosition [18, 0]
+    SliderPosition [0, 0]
     ShowBrowser   off
     BrowserWidth  100
     Component {
@@ -326,7 +326,7 @@ Plecs {
       Flipped       off
       LabelPosition south
       Frame         [-15, -20; 15, 20]
-      Location      [0, 24; 1440, 833]
+      Location      [160, 102; 1600, 911]
       State         "AAAA/wAAAAD9AAAAAgAAAAEAAAC0AAACrvwCAAAAA/sAAAAQAFoAbwBvA"
 "G0AQQByAGUAYQAAAAAA/////wAAAIAA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
 "///wAAAGIA////+wAAAAwAVAByAGEAYwBlAHMBAAAANAAAAq4AAABiAP///wAAAAMAAAWgAAAAVvw"
@@ -343,7 +343,7 @@ Plecs {
       TimeRange     "0"
       ScrollingMode "2"
       SingleTimeAxis "1"
-      Open          "0"
+      Open          "1"
       Ts            "-1"
       SampleLimit   "0"
       XAxisLabel    ""
@@ -1852,14 +1852,14 @@ Plecs {
       Type          Constant
       Name          "Constant1"
       Show          off
-      Position      [145, 675]
+      Position      [145, 665]
       Direction     right
       Flipped       off
       LabelPosition south
       Frame         [-15, -10; 15, 10]
       Parameter {
         Variable      "Value"
-        Value         "-5"
+        Value         "5"
         Show          off
       }
       Parameter {
@@ -1883,7 +1883,7 @@ Plecs {
       }
       Parameter {
         Variable      "Inputs"
-        Value         "++"
+        Value         "+-"
         Show          off
       }
       Parameter {
@@ -2295,7 +2295,7 @@ Plecs {
       Flipped       off
       LabelPosition south
       Frame         [-15, -25; 15, 25]
-      Location      [169, 220; 1110, 966]
+      Location      [138, 186; 1079, 932]
       State         "AAAA/wAAAAD9AAAAAgAAAAEAAAC0AAADvfwCAAAAA/sAAAAQAFoAbwBvA"
 "G0AQQByAGUAYQAAAAAA/////wAAAKgA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAA0AA"
 "AAeAAAAGIA////+wAAAAwAVAByAGEAYwBlAHMAAAAANAAAA70AAABiAP///wAAAAMAAAAAAAAAAPw"
@@ -2821,7 +2821,7 @@ Plecs {
       Frame         [-10, -10; 10, 10]
       Parameter {
         Variable      "Value"
-        Value         "2"
+        Value         "4"
         Show          off
       }
       Parameter {
@@ -4318,7 +4318,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "SwitchState"
-        Value         "1"
+        Value         "2"
         Show          off
       }
     }
@@ -4421,7 +4421,7 @@ Plecs {
       Flipped       off
       LabelPosition south
       Frame         [-15, -15; 15, 15]
-      Location      [93, 209; 929, 845]
+      Location      [505, 375; 1341, 1011]
       State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
 "G0AQQByAGUAYQAAAAAA/////wAAADAA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
 "///wAAAGIA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABiAP///wAAAAMAAAAAAAAAAPw"
@@ -4474,19 +4474,19 @@ Plecs {
       Type          TransferFunction
       Name          "Transfer Fcn"
       Show          on
-      Position      [795, 620]
+      Position      [800, 620]
       Direction     right
       Flipped       off
       LabelPosition south
       Frame         [-30, -15; 30, 15]
       Parameter {
         Variable      "Numerator"
-        Value         "[0 0 0.3168 4.0128 0.39811]"
+        Value         "[0 0 0.22428 2.8229 0.056368]"
         Show          off
       }
       Parameter {
         Variable      "Denominator"
-        Value         "[6.3662e-08 6.7662e-05 0.019915 1 0]"
+        Value         "[7.9577e-08 8.3577e-05 0.023894 1 0]"
         Show          off
       }
       Parameter {
@@ -5457,7 +5457,7 @@ Plecs {
       Type          Signal
       SrcComponent  "Constant1"
       SrcTerminal   1
-      Points        [180, 675; 180, 625]
+      Points        [180, 665; 180, 625]
       DstComponent  "Sum2"
       DstTerminal   3
     }
@@ -6026,6 +6026,11 @@ Plecs {
       Name          "<html><body>\n<p><span style=\" font-size:8px;\">Disable "
 "Kugel weg</span></p></body></html>"
       Position      [575, 270]
+    } 
+    Annotation {
+      Name          "<html><body>\n<p>Durchmesser von Kugel [cm]</p></body></h"
+"tml>"
+      Position      [155, 685]
     } 
   }
 }
