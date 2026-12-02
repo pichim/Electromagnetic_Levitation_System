@@ -160,9 +160,9 @@ Plecs {
     Index         "6"
   }
   Schematic {
-    Location      [-2879, 408; -1682, 1366]
-    ZoomFactor    0.873841
-    SliderPosition [0, 0]
+    Location      [-2880, 401; -960, 1367]
+    ZoomFactor    1.14436
+    SliderPosition [0, 27]
     ShowBrowser   off
     BrowserWidth  100
     Component {
@@ -1147,7 +1147,7 @@ Plecs {
       SrcComponent  "PLECSRTBoxLib/Digital In1"
       Name          "Digital In4"
       Show          off
-      Position      [515, 145]
+      Position      [505, 145]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -1500,7 +1500,7 @@ Plecs {
       }
       Parameter {
         Variable      "Inputs"
-        Value         "6"
+        Value         "5"
         Show          off
       }
     }
@@ -4743,121 +4743,16 @@ Plecs {
       }
     }
     Component {
-      Type          Goto
-      Name          "Goto9"
-      Show          off
-      Position      [1300, 130]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-      Parameter {
-        Variable      "Tag"
-        Value         "T_max"
-        Show          off
-      }
-      Parameter {
-        Variable      "Visibility"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "NoMatchingCounterpartAction"
-        Value         "2"
-        Show          off
-      }
-      Parameter {
-        Variable      "CustomMessage"
-        Value         ""
-        Show          off
-        Evaluate      on
-      }
-      Parameter {
-        Variable      "HighlightLevel"
-        Value         "0"
-        Show          off
-      }
-    }
-    Component {
-      Type          Goto
-      Name          "Goto10"
-      Show          off
-      Position      [1300, 185]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-      Parameter {
-        Variable      "Tag"
-        Value         "T_min"
-        Show          off
-      }
-      Parameter {
-        Variable      "Visibility"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "NoMatchingCounterpartAction"
-        Value         "2"
-        Show          off
-      }
-      Parameter {
-        Variable      "CustomMessage"
-        Value         ""
-        Show          off
-        Evaluate      on
-      }
-      Parameter {
-        Variable      "HighlightLevel"
-        Value         "0"
-        Show          off
-      }
-    }
-    Component {
       Type          From
       Name          "From9"
       Show          off
-      Position      [595, 185]
+      Position      [595, 175]
       Direction     right
       Flipped       off
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "T_min"
-        Show          off
-      }
-      Parameter {
-        Variable      "Visibility"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "NoMatchingCounterpartAction"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "CustomMessage"
-        Value         ""
-        Show          off
-        Evaluate      on
-      }
-      Parameter {
-        Variable      "HighlightLevel"
-        Value         "0"
-        Show          off
-      }
-    }
-    Component {
-      Type          From
-      Name          "From11"
-      Show          off
-      Position      [595, 205]
-      Direction     right
-      Flipped       off
-      LabelPosition north
-      Parameter {
-        Variable      "Tag"
-        Value         "T_max"
+        Value         "Temp"
         Show          off
       }
       Parameter {
@@ -5114,7 +5009,7 @@ Plecs {
       Type          From
       Name          "From13"
       Show          off
-      Position      [530, 265]
+      Position      [595, 190]
       Direction     right
       Flipped       off
       LabelPosition north
@@ -5131,6 +5026,60 @@ Plecs {
       Parameter {
         Variable      "NoMatchingCounterpartAction"
         Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "CustomMessage"
+        Value         ""
+        Show          off
+        Evaluate      on
+      }
+      Parameter {
+        Variable      "HighlightLevel"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          LogicalOperator
+      Name          "Temperatur i.O."
+      Show          on
+      Position      [1340, 155]
+      Direction     up
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Operator"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "Inputs"
+        Value         "2"
+        Show          off
+      }
+    }
+    Component {
+      Type          Goto
+      Name          "Goto9"
+      Show          off
+      Position      [1385, 155]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "Temp"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "NoMatchingCounterpartAction"
+        Value         "2"
         Show          off
       }
       Parameter {
@@ -5785,6 +5734,7 @@ Plecs {
         DstTerminal   1
       }
       Branch {
+        Points        [635, 200]
         DstComponent  "Freigabe"
         DstTerminal   5
       }
@@ -5830,8 +5780,9 @@ Plecs {
         DstTerminal   1
       }
       Branch {
-        DstComponent  "Goto9"
-        DstTerminal   1
+        Points        [1300, 130; 1300, 150]
+        DstComponent  "Temperatur i.O."
+        DstTerminal   2
       }
     }
     Connection {
@@ -5840,9 +5791,9 @@ Plecs {
       SrcTerminal   2
       Points        [1195, 165]
       Branch {
-        Points        [1195, 185]
-        DstComponent  "Goto10"
-        DstTerminal   1
+        Points        [1195, 185; 1300, 185; 1300, 160]
+        DstComponent  "Temperatur i.O."
+        DstTerminal   3
       }
       Branch {
         Points        [1195, 155]
@@ -5854,17 +5805,9 @@ Plecs {
       Type          Signal
       SrcComponent  "From9"
       SrcTerminal   1
-      Points        [620, 185; 620, 175]
+      Points        [630, 175; 630, 180]
       DstComponent  "Freigabe"
       DstTerminal   3
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "From11"
-      SrcTerminal   1
-      Points        [615, 205; 615, 185]
-      DstComponent  "Freigabe"
-      DstTerminal   4
     }
     Connection {
       Type          Signal
@@ -5914,7 +5857,7 @@ Plecs {
       Type          Signal
       SrcComponent  "Disable: Kugel unten"
       SrcTerminal   2
-      Points        [625, 225; 625, 205]
+      Points        [625, 225; 625, 210]
       DstComponent  "Freigabe"
       DstTerminal   6
     }
@@ -5970,19 +5913,25 @@ Plecs {
     }
     Connection {
       Type          Signal
-      SrcComponent  "From13"
-      SrcTerminal   1
-      Points        [630, 265; 630, 215]
-      DstComponent  "Freigabe"
-      DstTerminal   7
-    }
-    Connection {
-      Type          Signal
       SrcComponent  "I_Anteil_Hoehe"
       SrcTerminal   5
       Points        [800, 720; 800, 715; 835, 715; 835, 630]
       DstComponent  "Sum4"
       DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Temperatur i.O."
+      SrcTerminal   1
+      DstComponent  "Goto9"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "From13"
+      SrcTerminal   1
+      DstComponent  "Freigabe"
+      DstTerminal   4
     }
     RectangleAnnotation {
       Position     [255, 870]
@@ -6012,8 +5961,8 @@ Plecs {
       Position      [1290, 295]
     } 
     RectangleAnnotation {
-      Position     [1190, 185]
-      Width        350
+      Position     [1240, 185]
+      Width        450
       Height       280
       CornerRadius 3
       Thickness    2
@@ -6025,7 +5974,7 @@ Plecs {
     Annotation {
       Name          "<html><body>\n<p><span style=\" font-size:8px;\">Disable "
 "Kugel weg</span></p></body></html>"
-      Position      [575, 270]
+      Position      [570, 200]
     } 
     Annotation {
       Name          "<html><body>\n<p>Durchmesser von Kugel [cm]</p></body></h"
