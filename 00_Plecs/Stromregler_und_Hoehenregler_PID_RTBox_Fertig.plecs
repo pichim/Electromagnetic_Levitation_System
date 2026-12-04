@@ -1,5 +1,5 @@
 Plecs {
-  Name          "Stromregler_und_Hoehenregler_PID_RTBox_Fertig"
+  Name          "Stromregler_und_Hoehenregler_PID_RTBox_Fertig_Beschriftet"
   Version       "5.0"
   CircuitModel  "ContStateSpace"
   StartTime     "0.0"
@@ -57,72 +57,61 @@ Plecs {
   TaskingMode   "1"
   TaskConfigurations ""
   CodeGenParameterInlining "2"
-  CodeGenInliningExceptions "AAAACwAAAAAgAAAACgBLAF8AVQBfAEkAAAAaAE0AYQBuAHUAY"
-"QBsACAAUwB3AGkAdABjAGgAAAAUAEgAbwBlAGgAZQBfAHMAbwBsAGwAAAASAFMAaQBuAGUAIABXAG"
-"EAdgBlAAAAHABNAGEAbgB1AGEAbAAgAFMAdwBpAHQAYwBoADIAAAAcAE0AYQBuAHUAYQBsACAAUwB"
-"3AGkAdABjAGgAMQAAAHQAQwBvAG4AdABpAG4AdQBvAHUAcwAgAFAASQBEAFwAbgBDAG8AbgB0AHIA"
-"bwBsAGwAZQByAC8AUwBvAHUAcgBjAGUAIABTAGUAbABlAGMAdAAvAGkAbgB0AGUAcgBuAGEAbAAvA"
-"EMAbwBuAHMAdABhAG4AdAAAAHYAQwBvAG4AdABpAG4AdQBvAHUAcwAgAFAASQBEAFwAbgBDAG8Abg"
-"B0AHIAbwBsAGwAZQByAC8AUwBvAHUAcgBjAGUAIABTAGUAbABlAGMAdAAvAGkAbgB0AGUAcgBuAGE"
-"AbAAvAEMAbwBuAHMAdABhAG4AdAAxAAAAdgBDAG8AbgB0AGkAbgB1AG8AdQBzACAAUABJAEQAXABu"
-"AEMAbwBuAHQAcgBvAGwAbABlAHIALwBTAG8AdQByAGMAZQAgAFMAZQBsAGUAYwB0AC8AaQBuAHQAZ"
-"QByAG4AYQBsAC8AQwBvAG4AcwB0AGEAbgB0ADIAAAB2AEMAbwBuAHQAaQBuAHUAbwB1AHMAIABQAE"
-"kARABcAG4AQwBvAG4AdAByAG8AbABsAGUAcgAvAFMAbwB1AHIAYwBlACAAUwBlAGwAZQBjAHQALwB"
-"pAG4AdABlAHIAbgBhAGwALwBDAG8AbgBzAHQAYQBuAHQAMwAAAKYAQwBvAG4AdABpAG4AdQBvAHUA"
-"cwAgAFAASQBEAFwAbgBDAG8AbgB0AHIAbwBsAGwAZQByAC8AUwBvAHUAcgBjAGUAIABTAGUAbABlA"
-"GMAdAAvAGkAbgB0AGUAcgBuAGEAbAAvAEEAbgB0AGkALQB3AGkAbgBkAHUAcABcAG4AbQBlAHQAaA"
-"BvAGQALwBOAG8AbgBlAC8AQwBvAG4AcwB0AGEAbgB0AAAAvgBDAG8AbgB0AGkAbgB1AG8AdQBzACA"
-"AUABJAEQAXABuAEMAbwBuAHQAcgBvAGwAbABlAHIALwBTAG8AdQByAGMAZQAgAFMAZQBsAGUAYwB0"
-"AC8AaQBuAHQAZQByAG4AYQBsAC8AQQBuAHQAaQAtAHcAaQBuAGQAdQBwAFwAbgBtAGUAdABoAG8AZ"
-"AAvAEIAYQBjAGsALQBDAGEAbABjAHUAbABhAHQAaQBvAG4ALwBDAG8AbgBzAHQAYQBuAHQAAADMAE"
-"MAbwBuAHQAaQBuAHUAbwB1AHMAIABQAEkARABcAG4AQwBvAG4AdAByAG8AbABsAGUAcgAvAFMAbwB"
-"1AHIAYwBlACAAUwBlAGwAZQBjAHQALwBpAG4AdABlAHIAbgBhAGwALwBBAG4AdABpAC0AdwBpAG4A"
-"ZAB1AHAAXABuAG0AZQB0AGgAbwBkAC8AQwBvAG4AZABpAHQAaQBvAG4AYQBsACAASQBuAHQAZQBnA"
-"HIAYQB0AGkAbwBuAC8AQwBvAG4AcwB0AGEAbgB0AAAAjgBDAG8AbgB0AGkAbgB1AG8AdQBzACAAUA"
-"BJAEQAXABuAEMAbwBuAHQAcgBvAGwAbABlAHIALwBDAG8AbgB0AGkAbgBvAHUAcwAgAFQAaQBtAGU"
-"ALwBLAGQAIABJAG4AdABlAGcAcgBhAHQAbwByAC8ASwBkACAAPQAgADAALwBDAG8AbgBzAHQAYQBu"
-"AHQAAACWAEMAbwBuAHQAaQBuAHUAbwB1AHMAIABQAEkARABcAG4AQwBvAG4AdAByAG8AbABsAGUAc"
-"gAvAEMAbwBuAHQAaQBuAG8AdQBzACAAVABpAG0AZQAvAEsAZAAgAEkAbgB0AGUAZwByAGEAdABvAH"
-"IALwBLAGQAIAB+AD0AIAAwAC8ASQBuAHQAZQBnAHIAYQB0AG8AcgAxAAAAjgBDAG8AbgB0AGkAbgB"
-"1AG8AdQBzACAAUABJAEQAXABuAEMAbwBuAHQAcgBvAGwAbABlAHIALwBDAG8AbgB0AGkAbgBvAHUA"
-"cwAgAFQAaQBtAGUALwBLAGkAIABJAG4AdABlAGcAcgBhAHQAbwByAC8ASwBpACAAPQAgADAALwBDA"
-"G8AbgBzAHQAYQBuAHQAAADKAEMAbwBuAHQAaQBuAHUAbwB1AHMAIABQAEkARABcAG4AQwBvAG4AdA"
-"ByAG8AbABsAGUAcgAvAEMAbwBuAHQAaQBuAG8AdQBzACAAVABpAG0AZQAvAEsAaQAgAEkAbgB0AGU"
-"AZwByAGEAdABvAHIALwBLAGkAIAB+AD0AIAAwAC8ASQBuAHQAZQBnAHIAYQB0AG8AcgAvAGUAZABn"
-"AGUAXwB0AHIAaQBnAGcAZQByAGUAZAAvAEkAbgB0AGUAZwByAGEAdABvAHIAMQAAAMwAQwBvAG4Ad"
-"ABpAG4AdQBvAHUAcwAgAFAASQBEAFwAbgBDAG8AbgB0AHIAbwBsAGwAZQByAC8AQwBvAG4AdABpAG"
-"4AbwB1AHMAIABUAGkAbQBlAC8ASwBpACAASQBuAHQAZQBnAHIAYQB0AG8AcgAvAEsAaQAgAH4APQA"
-"gADAALwBJAG4AdABlAGcAcgBhAHQAbwByAC8AbABlAHYAZQBsAF8AdAByAGkAZwBnAGUAcgBlAGQA"
-"LwBJAG4AdABlAGcAcgBhAHQAbwByADEAAAB4AEMAbwBuAHQAaQBuAHUAbwB1AHMAIABQAEkARABcA"
-"G4AQwBvAG4AdAByAG8AbABsAGUAcgAvAEEAbgB0AGkALQB3AGkAbgBkAHUAcABcAG4AbQBlAHQAaA"
-"BvAGQALwBOAG8AbgBlAC8AQwBvAG4AcwB0AGEAbgB0AAAAegBDAG8AbgB0AGkAbgB1AG8AdQBzACA"
-"AUABJAEQAXABuAEMAbwBuAHQAcgBvAGwAbABlAHIALwBBAG4AdABpAC0AdwBpAG4AZAB1AHAAXABu"
-"AG0AZQB0AGgAbwBkAC8ATgBvAG4AZQAvAEMAbwBuAHMAdABhAG4AdAAxAAAAkABDAG8AbgB0AGkAb"
-"gB1AG8AdQBzACAAUABJAEQAXABuAEMAbwBuAHQAcgBvAGwAbABlAHIALwBBAG4AdABpAC0AdwBpAG"
-"4AZAB1AHAAXABuAG0AZQB0AGgAbwBkAC8AQgBhAGMAawAtAEMAYQBsAGMAdQBsAGEAdABpAG8AbgA"
-"vAEMAbwBuAHMAdABhAG4AdAAAAJ4AQwBvAG4AdABpAG4AdQBvAHUAcwAgAFAASQBEAFwAbgBDAG8A"
-"bgB0AHIAbwBsAGwAZQByAC8AQQBuAHQAaQAtAHcAaQBuAGQAdQBwAFwAbgBtAGUAdABoAG8AZAAvA"
-"EMAbwBuAGQAaQB0AGkAbwBuAGEAbAAgAEkAbgB0AGUAZwByAGEAdABpAG8AbgAvAEMAbwBuAHMAdA"
-"BhAG4AdAAAAKAAQwBvAG4AdABpAG4AdQBvAHUAcwAgAFAASQBEAFwAbgBDAG8AbgB0AHIAbwBsAGw"
-"AZQByAC8AQQBuAHQAaQAtAHcAaQBuAGQAdQBwAFwAbgBtAGUAdABoAG8AZAAvAEMAbwBuAGQAaQB0"
-"AGkAbwBuAGEAbAAgAEkAbgB0AGUAZwByAGEAdABpAG8AbgAvAEMAbwBuAHMAdABhAG4AdAAxAAAAr"
-"ABDAG8AbgB0AGkAbgB1AG8AdQBzACAAUABJAEQAXABuAEMAbwBuAHQAcgBvAGwAbABlAHIALwBBAG"
-"4AdABpAC0AdwBpAG4AZAB1AHAAXABuAG0AZQB0AGgAbwBkAC8AQwBvAG4AZABpAHQAaQBvAG4AYQB"
-"sACAASQBuAHQAZQBnAHIAYQB0AGkAbwBuAC8ARABlAGEAZAAgAFoAbwBuAGUANAAvAEcAYQBpAG4A"
-"AACWAEMAbwBuAHQAaQBuAHUAbwB1AHMAIABQAEkARABcAG4AQwBvAG4AdAByAG8AbABsAGUAcgAvA"
-"EEAbgB0AGkALQB3AGkAbgBkAHUAcABcAG4AbQBlAHQAaABvAGQALwBDAG8AbgBkAGkAdABpAG8Abg"
-"BhAGwAIABJAG4AdABlAGcAcgBhAHQAaQBvAG4ALwByAHQAbwBsAAAAlgBDAG8AbgB0AGkAbgB1AG8"
-"AdQBzACAAUABJAEQAXABuAEMAbwBuAHQAcgBvAGwAbABlAHIALwBBAG4AdABpAC0AdwBpAG4AZAB1"
-"AHAAXABuAG0AZQB0AGgAbwBkAC8AQwBvAG4AZABpAHQAaQBvAG4AYQBsACAASQBuAHQAZQBnAHIAY"
-"QB0AGkAbwBuAC8AYQB0AG8AbAAAAGoAQwBvAG4AdABpAG4AdQBvAHUAcwAgAFAASQBEAFwAbgBDAG"
-"8AbgB0AHIAbwBsAGwAZQByAC8AUgBlAHMAZQB0ACAAcwBlAGwAZQBjAHQALwBOAG8AbgBlAC8AQwB"
-"vAG4AcwB0AGEAbgB0AAAAqABDAG8AbgB0AGkAbgB1AG8AdQBzACAAUABJAEQAXABuAEMAbwBuAHQA"
-"cgBvAGwAbABlAHIALwBTAGEAdAB1AHIAYQB0AGkAbwBuAC8AaQBuAHQAZQByAG4AYQBsAC8AUwBhA"
-"HQAdQByAGEAdABpAG8AbgAgAFMAZQBsAGUAYwB0AC8AYwBvAG4AcwB0AGEAbgB0AC8AUwBhAHQAdQ"
-"ByAGEAdABpAG8AbgAAAHAAQwBvAG4AdABpAG4AdQBvAHUAcwAgAFAASQBEAFwAbgBDAG8AbgB0AHI"
-"AbwBsAGwAZQByAC8ASQBuAGkAdAAgAHMAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsAC8AQwBv"
-"AG4AcwB0AGEAbgB0AAAAEABDAG8AbgBzAHQAYQBuAHQAAAAcAE0AYQBuAHUAYQBsACAAUwB3AGkAd"
-"ABjAGgAMwAAABIAQwBvAG4AcwB0AGEAbgB0ADE="
+  CodeGenInliningExceptions "AAAACwAAAAAgAAAAJABTAHQAZQBsAGwAdwBlAHIAdAAgAHoAdQAgAFMAdAByAG8AbQAAABQAUwB"
+"0AHIAbwBtAG0AbwBkAHUAcwAAABIAUwBvAGwAbAAgACgAYwBtACkAAAAKAFMAaQBuAHUAcwAAAB"
+"YAQwBoAGkAcgBwAC0AUwB0AGEAcgB0AAAAGABTAG8AbABsAHcAZQByAHQAdwBhAGgAbAAAAFQAS"
+"ABvAGUAaABlAG4ALQBQAEkARAAvAFMAbwB1AHIAYwBlACAAUwBlAGwAZQBjAHQALwBpAG4AdABl"
+"AHIAbgBhAGwALwBDAG8AbgBzAHQAYQBuAHQAAABWAEgAbwBlAGgAZQBuAC0AUABJAEQALwBTAG8"
+"AdQByAGMAZQAgAFMAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsAC8AQwBvAG4AcwB0AGEAbg"
+"B0ADEAAABWAEgAbwBlAGgAZQBuAC0AUABJAEQALwBTAG8AdQByAGMAZQAgAFMAZQBsAGUAYwB0A"
+"C8AaQBuAHQAZQByAG4AYQBsAC8AQwBvAG4AcwB0AGEAbgB0ADIAAABWAEgAbwBlAGgAZQBuAC0A"
+"UABJAEQALwBTAG8AdQByAGMAZQAgAFMAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsAC8AQwB"
+"vAG4AcwB0AGEAbgB0ADMAAACGAEgAbwBlAGgAZQBuAC0AUABJAEQALwBTAG8AdQByAGMAZQAgAF"
+"MAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsAC8AQQBuAHQAaQAtAHcAaQBuAGQAdQBwAFwAb"
+"gBtAGUAdABoAG8AZAAvAE4AbwBuAGUALwBDAG8AbgBzAHQAYQBuAHQAAACeAEgAbwBlAGgAZQBu"
+"AC0AUABJAEQALwBTAG8AdQByAGMAZQAgAFMAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsAC8"
+"AQQBuAHQAaQAtAHcAaQBuAGQAdQBwAFwAbgBtAGUAdABoAG8AZAAvAEIAYQBjAGsALQBDAGEAbA"
+"BjAHUAbABhAHQAaQBvAG4ALwBDAG8AbgBzAHQAYQBuAHQAAACsAEgAbwBlAGgAZQBuAC0AUABJA"
+"EQALwBTAG8AdQByAGMAZQAgAFMAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsAC8AQQBuAHQA"
+"aQAtAHcAaQBuAGQAdQBwAFwAbgBtAGUAdABoAG8AZAAvAEMAbwBuAGQAaQB0AGkAbwBuAGEAbAA"
+"gAEkAbgB0AGUAZwByAGEAdABpAG8AbgAvAEMAbwBuAHMAdABhAG4AdAAAAG4ASABvAGUAaABlAG"
+"4ALQBQAEkARAAvAEMAbwBuAHQAaQBuAG8AdQBzACAAVABpAG0AZQAvAEsAZAAgAEkAbgB0AGUAZ"
+"wByAGEAdABvAHIALwBLAGQAIAA9ACAAMAAvAEMAbwBuAHMAdABhAG4AdAAAAHYASABvAGUAaABl"
+"AG4ALQBQAEkARAAvAEMAbwBuAHQAaQBuAG8AdQBzACAAVABpAG0AZQAvAEsAZAAgAEkAbgB0AGU"
+"AZwByAGEAdABvAHIALwBLAGQAIAB+AD0AIAAwAC8ASQBuAHQAZQBnAHIAYQB0AG8AcgAxAAAAbg"
+"BIAG8AZQBoAGUAbgAtAFAASQBEAC8AQwBvAG4AdABpAG4AbwB1AHMAIABUAGkAbQBlAC8ASwBpA"
+"CAASQBuAHQAZQBnAHIAYQB0AG8AcgAvAEsAaQAgAD0AIAAwAC8AQwBvAG4AcwB0AGEAbgB0AAAA"
+"qgBIAG8AZQBoAGUAbgAtAFAASQBEAC8AQwBvAG4AdABpAG4AbwB1AHMAIABUAGkAbQBlAC8ASwB"
+"pACAASQBuAHQAZQBnAHIAYQB0AG8AcgAvAEsAaQAgAH4APQAgADAALwBJAG4AdABlAGcAcgBhAH"
+"QAbwByAC8AZQBkAGcAZQBfAHQAcgBpAGcAZwBlAHIAZQBkAC8ASQBuAHQAZQBnAHIAYQB0AG8Ac"
+"gAxAAAArABIAG8AZQBoAGUAbgAtAFAASQBEAC8AQwBvAG4AdABpAG4AbwB1AHMAIABUAGkAbQBl"
+"AC8ASwBpACAASQBuAHQAZQBnAHIAYQB0AG8AcgAvAEsAaQAgAH4APQAgADAALwBJAG4AdABlAGc"
+"AcgBhAHQAbwByAC8AbABlAHYAZQBsAF8AdAByAGkAZwBnAGUAcgBlAGQALwBJAG4AdABlAGcAcg"
+"BhAHQAbwByADEAAABYAEgAbwBlAGgAZQBuAC0AUABJAEQALwBBAG4AdABpAC0AdwBpAG4AZAB1A"
+"HAAXABuAG0AZQB0AGgAbwBkAC8ATgBvAG4AZQAvAEMAbwBuAHMAdABhAG4AdAAAAFoASABvAGUA"
+"aABlAG4ALQBQAEkARAAvAEEAbgB0AGkALQB3AGkAbgBkAHUAcABcAG4AbQBlAHQAaABvAGQALwB"
+"OAG8AbgBlAC8AQwBvAG4AcwB0AGEAbgB0ADEAAABwAEgAbwBlAGgAZQBuAC0AUABJAEQALwBBAG"
+"4AdABpAC0AdwBpAG4AZAB1AHAAXABuAG0AZQB0AGgAbwBkAC8AQgBhAGMAawAtAEMAYQBsAGMAd"
+"QBsAGEAdABpAG8AbgAvAEMAbwBuAHMAdABhAG4AdAAAAH4ASABvAGUAaABlAG4ALQBQAEkARAAv"
+"AEEAbgB0AGkALQB3AGkAbgBkAHUAcABcAG4AbQBlAHQAaABvAGQALwBDAG8AbgBkAGkAdABpAG8"
+"AbgBhAGwAIABJAG4AdABlAGcAcgBhAHQAaQBvAG4ALwBDAG8AbgBzAHQAYQBuAHQAAACAAEgAbw"
+"BlAGgAZQBuAC0AUABJAEQALwBBAG4AdABpAC0AdwBpAG4AZAB1AHAAXABuAG0AZQB0AGgAbwBkA"
+"C8AQwBvAG4AZABpAHQAaQBvAG4AYQBsACAASQBuAHQAZQBnAHIAYQB0AGkAbwBuAC8AQwBvAG4A"
+"cwB0AGEAbgB0ADEAAACMAEgAbwBlAGgAZQBuAC0AUABJAEQALwBBAG4AdABpAC0AdwBpAG4AZAB"
+"1AHAAXABuAG0AZQB0AGgAbwBkAC8AQwBvAG4AZABpAHQAaQBvAG4AYQBsACAASQBuAHQAZQBnAH"
+"IAYQB0AGkAbwBuAC8ARABlAGEAZAAgAFoAbwBuAGUANAAvAEcAYQBpAG4AAAB2AEgAbwBlAGgAZ"
+"QBuAC0AUABJAEQALwBBAG4AdABpAC0AdwBpAG4AZAB1AHAAXABuAG0AZQB0AGgAbwBkAC8AQwBv"
+"AG4AZABpAHQAaQBvAG4AYQBsACAASQBuAHQAZQBnAHIAYQB0AGkAbwBuAC8AcgB0AG8AbAAAAHY"
+"ASABvAGUAaABlAG4ALQBQAEkARAAvAEEAbgB0AGkALQB3AGkAbgBkAHUAcABcAG4AbQBlAHQAaA"
+"BvAGQALwBDAG8AbgBkAGkAdABpAG8AbgBhAGwAIABJAG4AdABlAGcAcgBhAHQAaQBvAG4ALwBhA"
+"HQAbwBsAAAASgBIAG8AZQBoAGUAbgAtAFAASQBEAC8AUgBlAHMAZQB0ACAAcwBlAGwAZQBjAHQA"
+"LwBOAG8AbgBlAC8AQwBvAG4AcwB0AGEAbgB0AAAAiABIAG8AZQBoAGUAbgAtAFAASQBEAC8AUwB"
+"hAHQAdQByAGEAdABpAG8AbgAvAGkAbgB0AGUAcgBuAGEAbAAvAFMAYQB0AHUAcgBhAHQAaQBvAG"
+"4AIABTAGUAbABlAGMAdAAvAGMAbwBuAHMAdABhAG4AdAAvAFMAYQB0AHUAcgBhAHQAaQBvAG4AA"
+"ABQAEgAbwBlAGgAZQBuAC0AUABJAEQALwBJAG4AaQB0ACAAcwBlAGwAZQBjAHQALwBpAG4AdABl"
+"AHIAbgBhAGwALwBDAG8AbgBzAHQAYQBuAHQAAAAkAFQAZQBzAHQAaABvAGUAaABlACAAawBvAG4"
+"AcwB0AGEAbgB0AAAAIgBUAGUAcwB0AC0AUwBvAGwAbAB3AGUAcgB0AHcAYQBoAGwAAAAqAEsAdQ"
+"BnAGUAbABkAHUAcgBjAGgAbQBlAHMAcwBlAHIAIAAoAGMAbQAp"
   CodeGenFloatingPointFormat "2"
   CodeGenAbsTimeUsageMsg "3"
   CodeGenBaseName ""
@@ -236,7 +225,7 @@ Plecs {
     Component {
       Type          Reference
       SrcComponent  "PLECSRTBoxLib/Analog In1"
-      Name          "UZK JL2_8"
+      Name          "Zwischenkreis AI3"
       Show          on
       Position      [365, 325]
       Direction     up
@@ -291,8 +280,8 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "UZK1"
-      Show          off
+      Name          "U_ZK (V)"
+      Show          on
       Position      [475, 325]
       Direction     up
       Flipped       off
@@ -311,7 +300,7 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "iJ1"
+      Name          "I_Spule (A)"
       Show          on
       Position      [465, 165]
       Direction     up
@@ -332,7 +321,7 @@ Plecs {
     Component {
       Type          Reference
       SrcComponent  "PLECSRTBoxLib/Analog In1"
-      Name          "IAB JL2_16"
+      Name          "I_AB (JL2-16)"
       Show          on
       Position      [90, 155]
       Direction     up
@@ -387,7 +376,7 @@ Plecs {
     }
     Component {
       Type          Scope
-      Name          "Scope6"
+      Name          "Spulenstrommessung"
       Show          on
       Position      [465, 250]
       Direction     up
@@ -490,7 +479,7 @@ Plecs {
     Component {
       Type          Reference
       SrcComponent  "PLECSRTBoxLib/Analog In1"
-      Name          "ICD  JL2_14"
+      Name          "I_CD (JL2-14)"
       Show          on
       Position      [90, 325]
       Direction     up
@@ -545,7 +534,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto6"
+      Name          "Zu I_Spule_ist"
       Show          off
       Position      [455, 200]
       Direction     right
@@ -553,7 +542,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "iJ1"
+        Value         "I_Spule_ist"
         Show          off
       }
       Parameter {
@@ -580,7 +569,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto7"
+      Name          "Zu U_ZK"
       Show          off
       Position      [475, 365]
       Direction     right
@@ -588,7 +577,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "uZK"
+        Value         "U_ZK"
         Show          off
       }
       Parameter {
@@ -615,8 +604,8 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Display3"
-      Show          off
+      Name          "PI-Stellspannung (V)"
+      Show          on
       Position      [680, 540]
       Direction     up
       Flipped       off
@@ -636,7 +625,7 @@ Plecs {
     Component {
       Type          Reference
       SrcComponent  "PLECSRTBoxLib/PWM Out1"
-      Name          "S J2"
+      Name          "PWM J2"
       Show          on
       Position      [1110, 495]
       Direction     up
@@ -732,8 +721,8 @@ Plecs {
     Component {
       Type          Reference
       SrcComponent  "Components/Control/Continuous/Continuous PID\\nController"
-      Name          "Continuous PID\nController3"
-      Show          off
+      Name          "Strom-PI"
+      Show          on
       Position      [585, 490]
       Direction     up
       Flipped       off
@@ -877,7 +866,7 @@ Plecs {
     }
     Component {
       Type          Product
-      Name          "Product3"
+      Name          "Normierung mit U_ZK"
       Show          off
       Position      [780, 485]
       Direction     up
@@ -906,8 +895,8 @@ Plecs {
     }
     Component {
       Type          Scope
-      Name          "Scope3"
-      Show          off
+      Name          "PWM-Diagnose"
+      Show          on
       Position      [1090, 445]
       Direction     up
       Flipped       off
@@ -986,7 +975,7 @@ Plecs {
     }
     Component {
       Type          SignalSelector
-      Name          "Selector2"
+      Name          "PWM-Kanalauswahl"
       Show          off
       Position      [965, 495]
       Direction     right
@@ -1005,7 +994,7 @@ Plecs {
     }
     Component {
       Type          Sum
-      Name          "Subtract2"
+      Name          "Stromfehler"
       Show          off
       Position      [495, 490]
       Direction     up
@@ -1034,7 +1023,7 @@ Plecs {
     }
     Component {
       Type          Scope
-      Name          "Scope4"
+      Name          "Stromregelverlauf"
       Show          on
       Position      [660, 585]
       Direction     up
@@ -1136,7 +1125,7 @@ Plecs {
     }
     Component {
       Type          SignalMux
-      Name          "Mux8"
+      Name          "Soll- und Iststrom"
       Show          off
       Position      [495, 575]
       Direction     right
@@ -1151,7 +1140,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From10"
+      Name          "Von I_Spule_ist - Stromregelung"
       Show          off
       Position      [415, 580]
       Direction     right
@@ -1159,7 +1148,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "iJ1"
+        Value         "I_Spule_ist"
         Show          off
       }
       Parameter {
@@ -1187,7 +1176,7 @@ Plecs {
     Component {
       Type          Reference
       SrcComponent  "PLECSRTBoxLib/Digital Out1"
-      Name          "Enable1"
+      Name          "Brueckenfreigabe"
       Show          on
       Position      [1115, 165]
       Direction     up
@@ -1213,12 +1202,12 @@ Plecs {
     Component {
       Type          Reference
       SrcComponent  "PLECSRTBoxLib/Digital In1"
-      Name          "Digital In4"
+      Name          "Board-Schalter"
       Show          on
       Position      [595, 165]
       Direction     up
       Flipped       off
-      LabelPosition south
+      LabelPosition north
       Frame         [-25, -20; 25, 20]
       Parameter {
         Variable      "channel"
@@ -1243,8 +1232,8 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Display5"
-      Show          off
+      Name          "Board ein"
+      Show          on
       Position      [730, 165]
       Direction     up
       Flipped       off
@@ -1263,7 +1252,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto8"
+      Name          "Zu Bruecken_Enable"
       Show          off
       Position      [1685, 565]
       Direction     right
@@ -1271,7 +1260,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "res1"
+        Value         "Bruecken_Enable"
         Show          off
       }
       Parameter {
@@ -1298,7 +1287,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From7"
+      Name          "Von Bruecken_Enable - Strom-PI Reset"
       Show          off
       Position      [415, 605]
       Direction     right
@@ -1306,7 +1295,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "res1"
+        Value         "Bruecken_Enable"
         Show          off
       }
       Parameter {
@@ -1333,7 +1322,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From8"
+      Name          "Von U_ZK - PWM-Normierung"
       Show          off
       Position      [630, 445]
       Direction     right
@@ -1341,7 +1330,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "uZK"
+        Value         "U_ZK"
         Show          off
       }
       Parameter {
@@ -1368,7 +1357,7 @@ Plecs {
     }
     Component {
       Type          Gain
-      Name          "K_U_I"
+      Name          "Stellwert zu Strom"
       Show          on
       Position      [130, 535]
       Direction     right
@@ -1403,7 +1392,7 @@ Plecs {
     Component {
       Type          Reference
       SrcComponent  "PLECSRTBoxLib/Analog In1"
-      Name          "U_Laser"
+      Name          "Lasersensor AI0"
       Show          on
       Position      [75, 845]
       Direction     up
@@ -1458,8 +1447,8 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Display6"
-      Show          off
+      Name          "PWM-Sollwert"
+      Show          on
       Position      [875, 440]
       Direction     up
       Flipped       off
@@ -1478,7 +1467,7 @@ Plecs {
     }
     Component {
       Type          Saturation
-      Name          "I_Soll_Begrenzung"
+      Name          "Sollstromgrenze"
       Show          on
       Position      [270, 475]
       Direction     right
@@ -1497,7 +1486,7 @@ Plecs {
     }
     Component {
       Type          Saturation
-      Name          "UZK_Nenner"
+      Name          "U_ZK Mindestwert"
       Show          on
       Position      [705, 445]
       Direction     right
@@ -1516,7 +1505,7 @@ Plecs {
     }
     Component {
       Type          Relay
-      Name          "Spannung_OK"
+      Name          "U_ZK Freigabe"
       Show          on
       Position      [685, 250]
       Direction     right
@@ -1555,8 +1544,8 @@ Plecs {
     }
     Component {
       Type          LogicalOperator
-      Name          "Schutzfreigabe"
-      Show          on
+      Name          "Schutzbedingungen"
+      Show          off
       Position      [805, 205]
       Direction     up
       Flipped       off
@@ -1574,7 +1563,7 @@ Plecs {
     }
     Component {
       Type          LogicalOperator
-      Name          "Reset_PI"
+      Name          "Strom-PI Reset"
       Show          on
       Position      [480, 605]
       Direction     up
@@ -1593,7 +1582,7 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Display"
+      Name          "I_CD (A)"
       Show          on
       Position      [245, 325]
       Direction     up
@@ -1613,8 +1602,8 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Display1"
-      Show          on
+      Name          "I_Spule Zweitanzeige"
+      Show          off
       Position      [465, 110]
       Direction     up
       Flipped       off
@@ -1633,7 +1622,7 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Display2"
+      Name          "U_ZK OK"
       Show          on
       Position      [825, 265]
       Direction     up
@@ -1653,7 +1642,7 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Display4"
+      Name          "Bruecken aktiv"
       Show          on
       Position      [1115, 110]
       Direction     up
@@ -1673,7 +1662,7 @@ Plecs {
     }
     Component {
       Type          SignalMux
-      Name          "Mux"
+      Name          "Enable fuer DO12-14"
       Show          off
       Position      [1050, 165]
       Direction     right
@@ -1688,8 +1677,8 @@ Plecs {
     }
     Component {
       Type          Constant
-      Name          "U_Test"
-      Show          on
+      Name          "Teststellwert"
+      Show          off
       Position      [120, 1045]
       Direction     right
       Flipped       off
@@ -1708,7 +1697,7 @@ Plecs {
     }
     Component {
       Type          TransferFunction
-      Name          "I_Filter(fg=500)"
+      Name          "Stromfilter 500 Hz"
       Show          on
       Position      [245, 160]
       Direction     right
@@ -1733,7 +1722,7 @@ Plecs {
     }
     Component {
       Type          Sum
-      Name          "Sum"
+      Name          "Stromoffset abziehen"
       Show          off
       Position      [330, 165]
       Direction     up
@@ -1762,7 +1751,7 @@ Plecs {
     }
     Component {
       Type          Constant
-      Name          "I_Offset"
+      Name          "Stromoffset"
       Show          on
       Position      [260, 215]
       Direction     right
@@ -1782,7 +1771,7 @@ Plecs {
     }
     Component {
       Type          Constant
-      Name          "I_Test"
+      Name          "Teststrom (A)"
       Show          on
       Position      [95, 470]
       Direction     right
@@ -1802,7 +1791,7 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Hoehe_ist"
+      Name          "Hoehe roh (cm)"
       Show          on
       Position      [330, 765]
       Direction     up
@@ -1822,7 +1811,7 @@ Plecs {
     }
     Component {
       Type          Saturation
-      Name          "Saturation"
+      Name          "PWM-Grenze"
       Show          on
       Position      [1035, 495]
       Direction     right
@@ -1841,7 +1830,7 @@ Plecs {
     }
     Component {
       Type          Sum
-      Name          "Sum1"
+      Name          "Summe Brueckenstroeme"
       Show          off
       Position      [160, 160]
       Direction     up
@@ -1870,7 +1859,7 @@ Plecs {
     }
     Component {
       Type          ManualSignalSwitch
-      Name          "Manual Switch"
+      Name          "Strommodus"
       Show          on
       Position      [195, 475]
       Direction     right
@@ -1884,7 +1873,7 @@ Plecs {
     }
     Component {
       Type          Gain
-      Name          "Gain"
+      Name          "Laserskalierung"
       Show          off
       Position      [160, 845]
       Direction     right
@@ -1918,8 +1907,8 @@ Plecs {
     }
     Component {
       Type          Constant
-      Name          "Constant1"
-      Show          off
+      Name          "Kugeldurchmesser (cm)"
+      Show          on
       Position      [180, 945]
       Direction     right
       Flipped       off
@@ -1938,7 +1927,7 @@ Plecs {
     }
     Component {
       Type          Sum
-      Name          "Sum2"
+      Name          "Hoehe aus Lasersignal"
       Show          off
       Position      [230, 850]
       Direction     up
@@ -1967,7 +1956,7 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Display7"
+      Name          "Laser (V)"
       Show          on
       Position      [165, 900]
       Direction     up
@@ -1987,7 +1976,7 @@ Plecs {
     }
     Component {
       Type          Constant
-      Name          "Hoehe_soll"
+      Name          "Soll (cm)"
       Show          on
       Position      [395, 825]
       Direction     right
@@ -1996,7 +1985,7 @@ Plecs {
       Frame         [-10, -10; 10, 10]
       Parameter {
         Variable      "Value"
-        Value         "2.5"
+        Value         "2"
         Show          off
       }
       Parameter {
@@ -2007,7 +1996,7 @@ Plecs {
     }
     Component {
       Type          Sum
-      Name          "Sum3"
+      Name          "Hoehenfehler berechnen"
       Show          off
       Position      [605, 825]
       Direction     up
@@ -2036,7 +2025,7 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Hoehenfehler"
+      Name          "Hoehenfehler (cm)"
       Show          on
       Position      [705, 770]
       Direction     up
@@ -2056,7 +2045,7 @@ Plecs {
     }
     Component {
       Type          CScript
-      Name          "Ball_Detection"
+      Name          "Kugelerkennung"
       Show          on
       Position      [365, 940]
       Direction     up
@@ -2198,7 +2187,7 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Ball_erkannt"
+      Name          "Kugel erkannt"
       Show          on
       Position      [490, 970]
       Direction     up
@@ -2218,7 +2207,7 @@ Plecs {
     }
     Component {
       Type          Product
-      Name          "Product"
+      Name          "Hoehenfehler freigeben"
       Show          off
       Position      [680, 830]
       Direction     up
@@ -2247,7 +2236,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto"
+      Name          "Zu u_Hoehe"
       Show          off
       Position      [1115, 835]
       Direction     right
@@ -2255,7 +2244,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "u"
+        Value         "u_Hoehe"
         Show          off
       }
       Parameter {
@@ -2282,15 +2271,15 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From"
+      Name          "Von u_Hoehe - Stromregler"
       Show          off
-      Position      [65, 535]
+      Position      [85, 535]
       Direction     right
       Flipped       off
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "u"
+        Value         "u_Hoehe"
         Show          off
       }
       Parameter {
@@ -2317,7 +2306,7 @@ Plecs {
     }
     Component {
       Type          Scope
-      Name          "Scope"
+      Name          "Hoehenregelverlauf"
       Show          on
       Position      [1115, 1020]
       Direction     up
@@ -2440,7 +2429,7 @@ Plecs {
     }
     Component {
       Type          CScript
-      Name          "Median_Hoehe"
+      Name          "Medianfilter Hoehe"
       Show          on
       Position      [365, 875]
       Direction     up
@@ -2576,8 +2565,8 @@ Plecs {
     }
     Component {
       Type          LogicalOperator
-      Name          "Logical\nOperator"
-      Show          off
+      Name          "Hoehenfreigabe"
+      Show          on
       Position      [605, 935]
       Direction     up
       Flipped       off
@@ -2595,7 +2584,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From1"
+      Name          "Von Hoehenbetrieb - Hoehenfreigabe"
       Show          off
       Position      [490, 930]
       Direction     right
@@ -2603,7 +2592,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "Betrieb_Hoehe"
+        Value         "Hoehenbetrieb"
         Show          off
       }
       Parameter {
@@ -2630,7 +2619,7 @@ Plecs {
     }
     Component {
       Type          SineGenerator
-      Name          "Sine Wave"
+      Name          "Sinus"
       Show          on
       Position      [395, 735]
       Direction     right
@@ -2664,8 +2653,8 @@ Plecs {
     }
     Component {
       Type          ManualSignalSwitch
-      Name          "Manual Switch1"
-      Show          off
+      Name          "Sollwertwahl"
+      Show          on
       Position      [520, 820]
       Direction     right
       Flipped       off
@@ -2678,7 +2667,7 @@ Plecs {
     }
     Component {
       Type          Subsystem
-      Name          "Chirp"
+      Name          "Chirp-Generator"
       Show          on
       Position      [1400, 970]
       Direction     up
@@ -3872,7 +3861,7 @@ Plecs {
     }
     Component {
       Type          Constant
-      Name          "Trigger"
+      Name          "Chirp Startpegel"
       Show          off
       Position      [1255, 940]
       Direction     right
@@ -3892,7 +3881,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto1"
+      Name          "Zu Chirp_Signal"
       Show          off
       Position      [1555, 930]
       Direction     right
@@ -3900,7 +3889,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "c"
+        Value         "Chirp_Signal"
         Show          off
       }
       Parameter {
@@ -3928,7 +3917,7 @@ Plecs {
     Component {
       Type          Reference
       SrcComponent  "PLECSRTBoxLib/To File"
-      Name          "To File"
+      Name          "Messdatei"
       Show          on
       Position      [1740, 1020]
       Direction     up
@@ -3985,7 +3974,7 @@ Plecs {
     }
     Component {
       Type          SignalMux
-      Name          "Mux9"
+      Name          "Chirp-Messsignale"
       Show          off
       Position      [1650, 1020]
       Direction     right
@@ -4000,12 +3989,12 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "IAtot6"
-      Show          off
+      Name          "Chirp aktiv"
+      Show          on
       Position      [1515, 1000]
       Direction     up
       Flipped       off
-      LabelPosition south
+      LabelPosition north
       Frame         [-16, -11; 16, 11]
       Parameter {
         Variable      "Notation"
@@ -4020,7 +4009,7 @@ Plecs {
     }
     Component {
       Type          Scope
-      Name          "Scope5"
+      Name          "Chirp-Messkurven"
       Show          on
       Position      [1740, 940]
       Direction     up
@@ -4122,7 +4111,7 @@ Plecs {
     }
     Component {
       Type          Gain
-      Name          "Gain1"
+      Name          "Chirp-Amplitude"
       Show          off
       Position      [1480, 960]
       Direction     right
@@ -4156,8 +4145,8 @@ Plecs {
     }
     Component {
       Type          ManualSignalSwitch
-      Name          "Manual Switch2"
-      Show          off
+      Name          "Chirp-Start"
+      Show          on
       Position      [1320, 970]
       Direction     right
       Flipped       off
@@ -4170,7 +4159,7 @@ Plecs {
     }
     Component {
       Type          Constant
-      Name          "Trigger1"
+      Name          "Chirp Ruhepegel"
       Show          off
       Position      [1255, 1000]
       Direction     right
@@ -4190,7 +4179,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From2"
+      Name          "Von I_Spule_ist - Chirp-Messung"
       Show          off
       Position      [1530, 1050]
       Direction     right
@@ -4198,7 +4187,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "iJ1"
+        Value         "I_Spule_ist"
         Show          off
       }
       Parameter {
@@ -4225,15 +4214,15 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From3"
+      Name          "Von Chirp_Signal - Reserve"
       Show          off
-      Position      [200, 1045]
+      Position      [225, 1045]
       Direction     right
       Flipped       off
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "c"
+        Value         "Chirp_Signal"
         Show          off
       }
       Parameter {
@@ -4260,7 +4249,7 @@ Plecs {
     }
     Component {
       Type          Scope
-      Name          "Scope2"
+      Name          "Rohhoehe"
       Show          on
       Position      [330, 810]
       Direction     up
@@ -4318,7 +4307,7 @@ Plecs {
     }
     Component {
       Type          DiscreteTransferFunction
-      Name          "Hoehenregler_500Hz"
+      Name          "Hoehenregler 500 Hz"
       Show          on
       Position      [295, 1045]
       Direction     right
@@ -4350,7 +4339,7 @@ Plecs {
     Component {
       Type          Reference
       SrcComponent  "PLECSRTBoxLib/Analog In1"
-      Name          "U_Temp"
+      Name          "Temperatursensor AI1"
       Show          on
       Position      [1260, 180]
       Direction     up
@@ -4405,7 +4394,7 @@ Plecs {
     }
     Component {
       Type          Scope
-      Name          "Scope1"
+      Name          "Temperaturverlauf"
       Show          on
       Position      [1700, 300]
       Direction     up
@@ -4485,7 +4474,7 @@ Plecs {
     }
     Component {
       Type          ConstantRelationalOperator
-      Name          ">2.25"
+      Name          "Sensor-Untergrenze"
       Show          off
       Position      [1395, 180]
       Direction     right
@@ -4505,7 +4494,7 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Display8"
+      Name          "U_min OK"
       Show          on
       Position      [1495, 135]
       Direction     up
@@ -4525,7 +4514,7 @@ Plecs {
     }
     Component {
       Type          ConstantRelationalOperator
-      Name          "<2.5"
+      Name          "Sensor-Obergrenze"
       Show          off
       Position      [1395, 225]
       Direction     right
@@ -4545,7 +4534,7 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Display9"
+      Name          "U_max OK"
       Show          on
       Position      [1510, 225]
       Direction     up
@@ -4565,7 +4554,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From9"
+      Name          "Von Temperatur_OK - Schutzfreigabe"
       Show          off
       Position      [675, 205]
       Direction     right
@@ -4573,7 +4562,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "Temp"
+        Value         "Temperatur_OK"
         Show          off
       }
       Parameter {
@@ -4600,8 +4589,8 @@ Plecs {
     }
     Component {
       Type          Gain
-      Name          "Gain2"
-      Show          on
+      Name          "Temperatur-Steigung"
+      Show          off
       Position      [1395, 300]
       Direction     right
       Flipped       off
@@ -4634,7 +4623,7 @@ Plecs {
     }
     Component {
       Type          Constant
-      Name          "Constant2"
+      Name          "Temperatur-Offset"
       Show          off
       Position      [1395, 350]
       Direction     right
@@ -4654,7 +4643,7 @@ Plecs {
     }
     Component {
       Type          Sum
-      Name          "Sum5"
+      Name          "Temperatur aus Sensorspannung"
       Show          off
       Position      [1510, 305]
       Direction     up
@@ -4683,8 +4672,8 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Display10"
-      Show          off
+      Name          "Temperatur (Grad C)"
+      Show          on
       Position      [1700, 350]
       Direction     up
       Flipped       off
@@ -4703,7 +4692,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto11"
+      Name          "Zu U_Laser_roh"
       Show          off
       Position      [135, 770]
       Direction     right
@@ -4711,7 +4700,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "Laser_Sensor"
+        Value         "U_Laser_roh"
         Show          off
       }
       Parameter {
@@ -4738,8 +4727,8 @@ Plecs {
     }
     Component {
       Type          ConstantRelationalOperator
-      Name          "Disable: Kugel unten"
-      Show          off
+      Name          "Positionsgrenze"
+      Show          on
       Position      [705, 320]
       Direction     right
       Flipped       off
@@ -4758,15 +4747,15 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From12"
+      Name          "Von U_Laser_roh - Positionsgrenze"
       Show          off
-      Position      [615, 320]
+      Position      [630, 320]
       Direction     right
       Flipped       off
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "Laser_Sensor"
+        Value         "U_Laser_roh"
         Show          off
       }
       Parameter {
@@ -4793,7 +4782,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto12"
+      Name          "Zu Kugel_erkannt"
       Show          off
       Position      [465, 905]
       Direction     right
@@ -4801,7 +4790,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "Ball_Detect"
+        Value         "Kugel_erkannt"
         Show          off
       }
       Parameter {
@@ -4828,7 +4817,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From13"
+      Name          "Von Kugel_erkannt - Kugelposition"
       Show          off
       Position      [705, 365]
       Direction     right
@@ -4836,7 +4825,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "Ball_Detect"
+        Value         "Kugel_erkannt"
         Show          off
       }
       Parameter {
@@ -4863,7 +4852,7 @@ Plecs {
     }
     Component {
       Type          LogicalOperator
-      Name          "Temperatur i.O."
+      Name          "Temperaturfenster"
       Show          on
       Position      [1600, 205]
       Direction     up
@@ -4882,7 +4871,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto9"
+      Name          "Zu Temperatur_OK"
       Show          off
       Position      [1710, 205]
       Direction     right
@@ -4890,7 +4879,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "Temp"
+        Value         "Temperatur_OK"
         Show          off
       }
       Parameter {
@@ -5128,7 +5117,7 @@ Plecs {
     }
     Component {
       Type          CScript
-      Name          "I_Soll_Auswahl"
+      Name          "Sollstromwahl"
       Show          on
       Position      [360, 485]
       Direction     up
@@ -5251,7 +5240,7 @@ Plecs {
     }
     Component {
       Type          CScript
-      Name          "PWM_Abschaltung"
+      Name          "PWM beim Abschalten"
       Show          on
       Position      [875, 495]
       Direction     up
@@ -5378,8 +5367,8 @@ Plecs {
     }
     Component {
       Type          LogicalOperator
-      Name          "Kugelposition_OK"
-      Show          on
+      Name          "Kugelpositionsfreigabe"
+      Show          off
       Position      [825, 325]
       Direction     up
       Flipped       off
@@ -5397,7 +5386,7 @@ Plecs {
     }
     Component {
       Type          SignalMux
-      Name          "Mux_Abschaltstrom"
+      Name          "Abschaltung Soll- und Iststrom"
       Show          off
       Position      [1525, 730]
       Direction     right
@@ -5412,7 +5401,7 @@ Plecs {
     }
     Component {
       Type          SignalMux
-      Name          "Mux_Abschaltzustand"
+      Name          "Abschaltung Zustand und Enable"
       Show          off
       Position      [1525, 805]
       Direction     right
@@ -5427,7 +5416,7 @@ Plecs {
     }
     Component {
       Type          Scope
-      Name          "Scope_Abschaltung"
+      Name          "Abschaltverlauf"
       Show          on
       Position      [1730, 765]
       Direction     up
@@ -5529,7 +5518,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto_Schutzfreigabe"
+      Name          "Zu Schutzfreigabe"
       Show          off
       Position      [900, 205]
       Direction     right
@@ -5564,7 +5553,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto_Kugelposition_OK"
+      Name          "Zu Kugelposition_OK"
       Show          off
       Position      [920, 325]
       Direction     right
@@ -5599,7 +5588,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto_IAB_abschaltung"
+      Name          "Zu I_AB_roh"
       Show          off
       Position      [175, 110]
       Direction     right
@@ -5607,7 +5596,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "IAB_abschaltung"
+        Value         "I_AB_roh"
         Show          off
       }
       Parameter {
@@ -5634,7 +5623,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto_ICD_abschaltung"
+      Name          "Zu I_CD_roh"
       Show          off
       Position      [160, 280]
       Direction     right
@@ -5642,7 +5631,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "ICD_abschaltung"
+        Value         "I_CD_roh"
         Show          off
       }
       Parameter {
@@ -5669,7 +5658,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto_I_Rampe"
+      Name          "Zu I_Rampe"
       Show          off
       Position      [1685, 495]
       Direction     right
@@ -5704,7 +5693,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto_Zustand_Abschaltung"
+      Name          "Zu Zustand_Abschaltung"
       Show          off
       Position      [1645, 530]
       Direction     right
@@ -5739,7 +5728,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto_Betrieb_Hoehe"
+      Name          "Zu Hoehenbetrieb"
       Show          off
       Position      [1685, 600]
       Direction     right
@@ -5747,7 +5736,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "Betrieb_Hoehe"
+        Value         "Hoehenbetrieb"
         Show          off
       }
       Parameter {
@@ -5774,7 +5763,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto_I_Soll_effektiv"
+      Name          "Zu I_Soll_effektiv"
       Show          off
       Position      [445, 445]
       Direction     right
@@ -5809,7 +5798,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_Schutzfreigabe"
+      Name          "Von Schutzfreigabe - Abschaltrampe"
       Show          off
       Position      [1305, 475]
       Direction     right
@@ -5844,7 +5833,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_Kugelposition_OK"
+      Name          "Von Kugelposition_OK - Abschaltrampe"
       Show          off
       Position      [1305, 545]
       Direction     right
@@ -5879,7 +5868,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_IAB_abschaltung"
+      Name          "Von I_AB_roh - Abschaltrampe"
       Show          off
       Position      [1305, 615]
       Direction     right
@@ -5887,7 +5876,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "IAB_abschaltung"
+        Value         "I_AB_roh"
         Show          off
       }
       Parameter {
@@ -5914,7 +5903,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_ICD_abschaltung"
+      Name          "Von I_CD_roh - Abschaltrampe"
       Show          off
       Position      [1305, 650]
       Direction     right
@@ -5922,7 +5911,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "ICD_abschaltung"
+        Value         "I_CD_roh"
         Show          off
       }
       Parameter {
@@ -5949,7 +5938,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_I_Rampe"
+      Name          "Von I_Rampe - Sollstromwahl"
       Show          off
       Position      [250, 525]
       Direction     right
@@ -5984,7 +5973,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_Zustand_Abschaltung"
+      Name          "Von Zustand_Abschaltung - Sollstromwahl"
       Show          off
       Position      [250, 570]
       Direction     right
@@ -6019,7 +6008,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_res1"
+      Name          "Von Bruecken_Enable - Digitalausgang"
       Show          off
       Position      [975, 120]
       Direction     right
@@ -6027,7 +6016,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "res1"
+        Value         "Bruecken_Enable"
         Show          off
       }
       Parameter {
@@ -6054,7 +6043,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_I_Soll_effektiv"
+      Name          "Von I_Soll_effektiv - Abschaltverlauf"
       Show          off
       Position      [1305, 715]
       Direction     right
@@ -6089,7 +6078,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_PWM_Zustand"
+      Name          "Von Zustand_Abschaltung - PWM-Abschaltung"
       Show          off
       Position      [800, 580]
       Direction     right
@@ -6124,7 +6113,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_PWM_Strom"
+      Name          "Von I_Rampe - PWM-Abschaltung"
       Show          off
       Position      [800, 620]
       Direction     right
@@ -6159,7 +6148,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_Abschaltstrom"
+      Name          "Von I_Spule_ist - Abschaltrampe"
       Show          off
       Position      [1305, 580]
       Direction     right
@@ -6167,7 +6156,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "iJ1"
+        Value         "I_Spule_ist"
         Show          off
       }
       Parameter {
@@ -6194,7 +6183,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_Scope_Ist"
+      Name          "Von I_Spule_ist - Abschaltverlauf"
       Show          off
       Position      [1305, 740]
       Direction     right
@@ -6202,7 +6191,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "iJ1"
+        Value         "I_Spule_ist"
         Show          off
       }
       Parameter {
@@ -6229,7 +6218,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_Scope_UZK"
+      Name          "Von U_ZK - Abschaltverlauf"
       Show          off
       Position      [1305, 765]
       Direction     right
@@ -6237,7 +6226,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "uZK"
+        Value         "U_ZK"
         Show          off
       }
       Parameter {
@@ -6264,7 +6253,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_Scope_Zustand"
+      Name          "Von Zustand_Abschaltung - Abschaltverlauf"
       Show          off
       Position      [1325, 790]
       Direction     right
@@ -6299,7 +6288,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_Scope_Enable"
+      Name          "Von Bruecken_Enable - Abschaltverlauf"
       Show          off
       Position      [1325, 815]
       Direction     right
@@ -6307,7 +6296,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "res1"
+        Value         "Bruecken_Enable"
         Show          off
       }
       Parameter {
@@ -6334,7 +6323,7 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Schutz_OK"
+      Name          "Schutz OK"
       Show          on
       Position      [965, 250]
       Direction     up
@@ -6354,7 +6343,7 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Kugel_OK"
+      Name          "Kugelposition OK"
       Show          on
       Position      [1115, 355]
       Direction     up
@@ -6374,7 +6363,7 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "U_Temp_AI1_V"
+      Name          "Sensorspannung (V)"
       Show          on
       Position      [1395, 130]
       Direction     up
@@ -6394,7 +6383,7 @@ Plecs {
     }
     Component {
       Type          Display
-      Name          "Board_Ein_DI26"
+      Name          "Board ein (DI26)"
       Show          on
       Position      [1435, 465]
       Direction     up
@@ -6414,7 +6403,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto_Board_Ein"
+      Name          "Zu Board_Ein_DI26"
       Show          off
       Position      [720, 115]
       Direction     right
@@ -6449,7 +6438,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_Board_Ein"
+      Name          "Von Board_Ein_DI26 - Abschaltrampe"
       Show          off
       Position      [1305, 510]
       Direction     right
@@ -6484,7 +6473,7 @@ Plecs {
     }
     Component {
       Type          TransferFunction
-      Name          "PT1_1"
+      Name          "PT1 Stufe 1"
       Show          on
       Position      [755, 830]
       Direction     right
@@ -6509,7 +6498,7 @@ Plecs {
     }
     Component {
       Type          TransferFunction
-      Name          "PT1_2"
+      Name          "PT1 Stufe 2"
       Show          on
       Position      [840, 830]
       Direction     right
@@ -6535,8 +6524,8 @@ Plecs {
     Component {
       Type          Reference
       SrcComponent  "Components/Control/Continuous/Continuous PID\\nController"
-      Name          "Continuous PID\nController"
-      Show          off
+      Name          "Hoehen-PID"
+      Show          on
       Position      [935, 830]
       Direction     up
       Flipped       off
@@ -6554,17 +6543,17 @@ Plecs {
       }
       Parameter {
         Variable      "kp"
-        Value         "1.42"
+        Value         "2.13"
         Show          off
       }
       Parameter {
         Variable      "ki"
-        Value         "0.141"
+        Value         "0.211"
         Show          off
       }
       Parameter {
         Variable      "kd"
-        Value         "0.0839"
+        Value         "0.126"
         Show          off
       }
       Parameter {
@@ -6680,8 +6669,8 @@ Plecs {
     }
     Component {
       Type          LogicalOperator
-      Name          "Logical\nOperator1"
-      Show          off
+      Name          "Hoehen-PID Reset"
+      Show          on
       Position      [830, 935]
       Direction     up
       Flipped       off
@@ -6699,7 +6688,7 @@ Plecs {
     }
     Component {
       Type          Product
-      Name          "Product1"
+      Name          "Hoehenstellwert freigeben"
       Show          off
       Position      [1030, 835]
       Direction     up
@@ -6728,7 +6717,7 @@ Plecs {
     }
     Component {
       Type          Goto
-      Name          "Goto_Hoehe_roh"
+      Name          "Zu Hoehe_roh"
       Show          off
       Position      [305, 850]
       Direction     right
@@ -6763,7 +6752,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_UZK_Schutz"
+      Name          "Von U_ZK - Spannungsfreigabe"
       Show          off
       Position      [595, 250]
       Direction     right
@@ -6771,7 +6760,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "uZK"
+        Value         "U_ZK"
         Show          off
       }
       Parameter {
@@ -6798,7 +6787,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_Hoehe_Scope4"
+      Name          "Von Hoehe_roh - Stromregelverlauf"
       Show          off
       Position      [605, 585]
       Direction     right
@@ -6833,7 +6822,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_Hoehe_Scope"
+      Name          "Von Hoehe_roh - Hoehenregelverlauf"
       Show          off
       Position      [1015, 965]
       Direction     right
@@ -6868,7 +6857,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_Ball_Scope"
+      Name          "Von Kugel_erkannt - Hoehenregelverlauf"
       Show          off
       Position      [1015, 995]
       Direction     right
@@ -6876,7 +6865,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "Ball_Detect"
+        Value         "Kugel_erkannt"
         Show          off
       }
       Parameter {
@@ -6903,7 +6892,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_U_Hoehe_Scope"
+      Name          "Von u_Hoehe - Hoehenregelverlauf"
       Show          off
       Position      [1015, 1025]
       Direction     right
@@ -6911,7 +6900,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "u"
+        Value         "u_Hoehe"
         Show          off
       }
       Parameter {
@@ -6938,7 +6927,7 @@ Plecs {
     }
     Component {
       Type          From
-      Name          "From_I_Soll_Hoehe_Scope"
+      Name          "Von I_Soll_effektiv - Hoehenregelverlauf"
       Show          off
       Position      [1015, 1055]
       Direction     right
@@ -6973,12 +6962,12 @@ Plecs {
     }
     Component {
       Type          ManualSignalSwitch
-      Name          "Manual Switch3"
-      Show          off
+      Name          "Test-Sollwertwahl"
+      Show          on
       Position      [465, 795]
       Direction     right
       Flipped       off
-      LabelPosition south
+      LabelPosition north
       Parameter {
         Variable      "SwitchState"
         Value         "1"
@@ -6987,7 +6976,7 @@ Plecs {
     }
     Component {
       Type          Constant
-      Name          "Constant"
+      Name          "Testhoehe konstant"
       Show          off
       Position      [395, 800]
       Direction     right
@@ -7007,531 +6996,531 @@ Plecs {
     }
     Connection {
       Type          Signal
-      SrcComponent  "UZK JL2_8"
+      SrcComponent  "Zwischenkreis AI3"
       SrcTerminal   1
       Points        [440, 325]
       Branch {
-        DstComponent  "UZK1"
+        DstComponent  "U_ZK (V)"
         DstTerminal   1
       }
       Branch {
         Points        [440, 365]
-        DstComponent  "Goto7"
+        DstComponent  "Zu U_ZK"
         DstTerminal   1
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "Mux8"
+      SrcComponent  "Soll- und Iststrom"
       SrcTerminal   1
-      DstComponent  "Scope4"
+      DstComponent  "Stromregelverlauf"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "Continuous PID\nController3"
+      SrcComponent  "Strom-PI"
       SrcTerminal   2
       Points        [640, 490]
       Branch {
         Points        [640, 540]
         Branch {
-          DstComponent  "Display3"
+          DstComponent  "PI-Stellspannung (V)"
           DstTerminal   1
         }
         Branch {
           Points        [630, 540]
-          DstComponent  "Scope4"
+          DstComponent  "Stromregelverlauf"
           DstTerminal   3
         }
       }
       Branch {
         Points        [750, 490]
         Branch {
-          DstComponent  "Product3"
+          DstComponent  "Normierung mit U_ZK"
           DstTerminal   3
         }
         Branch {
           Points        [750, 505; 810, 505; 810, 425; 905, 425; 905, 440]
-          DstComponent  "Scope3"
+          DstComponent  "PWM-Diagnose"
           DstTerminal   1
         }
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "Selector2"
+      SrcComponent  "PWM-Kanalauswahl"
       SrcTerminal   2
       Points        [1005, 495]
       Branch {
-        DstComponent  "Saturation"
+        DstComponent  "PWM-Grenze"
         DstTerminal   1
       }
       Branch {
         Points        [1005, 450]
-        DstComponent  "Scope3"
+        DstComponent  "PWM-Diagnose"
         DstTerminal   2
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "From10"
+      SrcComponent  "Von I_Spule_ist - Stromregelung"
       SrcTerminal   1
       Points        [465, 580]
       Branch {
-        DstComponent  "Mux8"
+        DstComponent  "Soll- und Iststrom"
         DstTerminal   3
       }
       Branch {
-        DstComponent  "Subtract2"
+        DstComponent  "Stromfehler"
         DstTerminal   3
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "Digital In4"
+      SrcComponent  "Board-Schalter"
       SrcTerminal   1
       Points        [690, 165]
       Branch {
-        DstComponent  "Display5"
+        DstComponent  "Board ein"
         DstTerminal   1
       }
       Branch {
         Points        [690, 115]
-        DstComponent  "Goto_Board_Ein"
+        DstComponent  "Zu Board_Ein_DI26"
         DstTerminal   1
       }
       Branch {
         Points        [690, 195]
-        DstComponent  "Schutzfreigabe"
+        DstComponent  "Schutzbedingungen"
         DstTerminal   2
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "Product3"
+      SrcComponent  "Normierung mit U_ZK"
       SrcTerminal   1
       Points        [830, 485]
       Branch {
-        DstComponent  "PWM_Abschaltung"
+        DstComponent  "PWM beim Abschalten"
         DstTerminal   1
       }
       Branch {
         Points        [830, 440]
-        DstComponent  "Display6"
+        DstComponent  "PWM-Sollwert"
         DstTerminal   1
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "UZK_Nenner"
+      SrcComponent  "U_ZK Mindestwert"
       SrcTerminal   2
       Points        [745, 445; 745, 480]
-      DstComponent  "Product3"
+      DstComponent  "Normierung mit U_ZK"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "From8"
+      SrcComponent  "Von U_ZK - PWM-Normierung"
       SrcTerminal   1
-      DstComponent  "UZK_Nenner"
+      DstComponent  "U_ZK Mindestwert"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "Mux"
+      SrcComponent  "Enable fuer DO12-14"
       SrcTerminal   1
-      DstComponent  "Enable1"
+      DstComponent  "Brueckenfreigabe"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "Schutzfreigabe"
+      SrcComponent  "Schutzbedingungen"
       SrcTerminal   1
       Points        [875, 205]
       Branch {
-        DstComponent  "Goto_Schutzfreigabe"
+        DstComponent  "Zu Schutzfreigabe"
         DstTerminal   1
       }
       Branch {
         Points        [875, 250]
-        DstComponent  "Schutz_OK"
+        DstComponent  "Schutz OK"
         DstTerminal   1
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "Reset_PI"
+      SrcComponent  "Strom-PI Reset"
       SrcTerminal   1
       Points        [535, 605; 535, 500]
-      DstComponent  "Continuous PID\nController3"
+      DstComponent  "Strom-PI"
       DstTerminal   7
     }
     Connection {
       Type          Signal
-      SrcComponent  "From7"
+      SrcComponent  "Von Bruecken_Enable - Strom-PI Reset"
       SrcTerminal   1
-      DstComponent  "Reset_PI"
+      DstComponent  "Strom-PI Reset"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "I_Filter(fg=500)"
+      SrcComponent  "Stromfilter 500 Hz"
       SrcTerminal   2
-      DstComponent  "Sum"
+      DstComponent  "Stromoffset abziehen"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "Sum"
+      SrcComponent  "Stromoffset abziehen"
       SrcTerminal   1
       Points        [415, 165]
       Branch {
         Points        [415, 110]
-        DstComponent  "Display1"
+        DstComponent  "I_Spule Zweitanzeige"
         DstTerminal   1
       }
       Branch {
-        DstComponent  "iJ1"
+        DstComponent  "I_Spule (A)"
         DstTerminal   1
       }
       Branch {
         Points        [415, 200]
         Branch {
-          DstComponent  "Goto6"
+          DstComponent  "Zu I_Spule_ist"
           DstTerminal   1
         }
         Branch {
           Points        [415, 240]
-          DstComponent  "Scope6"
+          DstComponent  "Spulenstrommessung"
           DstTerminal   1
         }
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "I_Offset"
+      SrcComponent  "Stromoffset"
       SrcTerminal   1
       Points        [295, 215; 295, 170]
-      DstComponent  "Sum"
+      DstComponent  "Stromoffset abziehen"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "Saturation"
+      SrcComponent  "PWM-Grenze"
       SrcTerminal   2
-      DstComponent  "S J2"
+      DstComponent  "PWM J2"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "ICD  JL2_14"
+      SrcComponent  "I_CD (JL2-14)"
       SrcTerminal   1
       Points        [125, 325]
       Branch {
         Points        [125, 280]
         Branch {
-          DstComponent  "Goto_ICD_abschaltung"
+          DstComponent  "Zu I_CD_roh"
           DstTerminal   1
         }
         Branch {
           Points        [125, 260]
           Branch {
             Points        [125, 165]
-            DstComponent  "Sum1"
+            DstComponent  "Summe Brueckenstroeme"
             DstTerminal   3
           }
           Branch {
-            DstComponent  "Scope6"
+            DstComponent  "Spulenstrommessung"
             DstTerminal   3
           }
         }
       }
       Branch {
-        DstComponent  "Display"
+        DstComponent  "I_CD (A)"
         DstTerminal   1
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "Sum1"
+      SrcComponent  "Summe Brueckenstroeme"
       SrcTerminal   1
-      DstComponent  "I_Filter(fg=500)"
+      DstComponent  "Stromfilter 500 Hz"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "IAB JL2_16"
+      SrcComponent  "I_AB (JL2-16)"
       SrcTerminal   1
       Points        [130, 155]
       Branch {
-        DstComponent  "Sum1"
+        DstComponent  "Summe Brueckenstroeme"
         DstTerminal   2
       }
       Branch {
         Points        [130, 110]
-        DstComponent  "Goto_IAB_abschaltung"
+        DstComponent  "Zu I_AB_roh"
         DstTerminal   1
       }
       Branch {
         Points        [130, 250]
-        DstComponent  "Scope6"
+        DstComponent  "Spulenstrommessung"
         DstTerminal   2
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "I_Test"
+      SrcComponent  "Teststrom (A)"
       SrcTerminal   1
-      DstComponent  "Manual Switch"
+      DstComponent  "Strommodus"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "Manual Switch"
+      SrcComponent  "Strommodus"
       SrcTerminal   1
-      DstComponent  "I_Soll_Begrenzung"
+      DstComponent  "Sollstromgrenze"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "Gain"
+      SrcComponent  "Laserskalierung"
       SrcTerminal   2
-      DstComponent  "Sum2"
+      DstComponent  "Hoehe aus Lasersignal"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "Constant1"
+      SrcComponent  "Kugeldurchmesser (cm)"
       SrcTerminal   1
-      DstComponent  "Sum2"
+      DstComponent  "Hoehe aus Lasersignal"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "Sum2"
+      SrcComponent  "Hoehe aus Lasersignal"
       SrcTerminal   1
       Points        [280, 850]
       Branch {
-        DstComponent  "Goto_Hoehe_roh"
+        DstComponent  "Zu Hoehe_roh"
         DstTerminal   1
       }
       Branch {
         Points        [280, 810]
         Branch {
-          DstComponent  "Scope2"
+          DstComponent  "Rohhoehe"
           DstTerminal   1
         }
         Branch {
           Points        [280, 765]
-          DstComponent  "Hoehe_ist"
+          DstComponent  "Hoehe roh (cm)"
           DstTerminal   1
         }
       }
       Branch {
         Points        [280, 875; 320, 875]
         Branch {
-          DstComponent  "Median_Hoehe"
+          DstComponent  "Medianfilter Hoehe"
           DstTerminal   1
         }
         Branch {
-          DstComponent  "Ball_Detection"
+          DstComponent  "Kugelerkennung"
           DstTerminal   1
         }
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "Sum3"
+      SrcComponent  "Hoehenfehler berechnen"
       SrcTerminal   1
       Points        [630, 825]
       Branch {
-        DstComponent  "Product"
+        DstComponent  "Hoehenfehler freigeben"
         DstTerminal   2
       }
       Branch {
         Points        [630, 770]
-        DstComponent  "Hoehenfehler"
+        DstComponent  "Hoehenfehler (cm)"
         DstTerminal   1
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "K_U_I"
+      SrcComponent  "Stellwert zu Strom"
       SrcTerminal   2
       Points        [155, 535; 155, 480]
-      DstComponent  "Manual Switch"
+      DstComponent  "Strommodus"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "From"
+      SrcComponent  "Von u_Hoehe - Stromregler"
       SrcTerminal   1
-      DstComponent  "K_U_I"
+      DstComponent  "Stellwert zu Strom"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "Subtract2"
+      SrcComponent  "Stromfehler"
       SrcTerminal   1
-      DstComponent  "Continuous PID\nController3"
+      DstComponent  "Strom-PI"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "From1"
+      SrcComponent  "Von Hoehenbetrieb - Hoehenfreigabe"
       SrcTerminal   1
-      DstComponent  "Logical\nOperator"
+      DstComponent  "Hoehenfreigabe"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "Hoehe_soll"
+      SrcComponent  "Soll (cm)"
       SrcTerminal   1
-      DstComponent  "Manual Switch1"
+      DstComponent  "Sollwertwahl"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "Mux9"
+      SrcComponent  "Chirp-Messsignale"
       SrcTerminal   1
-      DstComponent  "To File"
+      DstComponent  "Messdatei"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "Chirp"
+      SrcComponent  "Chirp-Generator"
       SrcTerminal   2
-      DstComponent  "Gain1"
+      DstComponent  "Chirp-Amplitude"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "Gain1"
+      SrcComponent  "Chirp-Amplitude"
       SrcTerminal   2
       Points        [1505, 960]
       Branch {
         Points        [1505, 930]
-        DstComponent  "Goto1"
+        DstComponent  "Zu Chirp_Signal"
         DstTerminal   1
       }
       Branch {
         Points        [1535, 960; 1535, 1010; 1620, 1010]
         Branch {
-          DstComponent  "Mux9"
+          DstComponent  "Chirp-Messsignale"
           DstTerminal   2
         }
         Branch {
           Points        [1620, 930]
-          DstComponent  "Scope5"
+          DstComponent  "Chirp-Messkurven"
           DstTerminal   1
         }
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "Manual Switch2"
+      SrcComponent  "Chirp-Start"
       SrcTerminal   1
-      DstComponent  "Chirp"
+      DstComponent  "Chirp-Generator"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "Trigger"
+      SrcComponent  "Chirp Startpegel"
       SrcTerminal   1
       Points        [1275, 940; 1275, 965]
-      DstComponent  "Manual Switch2"
+      DstComponent  "Chirp-Start"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "Trigger1"
+      SrcComponent  "Chirp Ruhepegel"
       SrcTerminal   1
       Points        [1275, 1000; 1275, 975]
-      DstComponent  "Manual Switch2"
+      DstComponent  "Chirp-Start"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "Chirp"
+      SrcComponent  "Chirp-Generator"
       SrcTerminal   3
       Points        [1445, 980; 1445, 1000; 1485, 1000]
       Branch {
-        DstComponent  "IAtot6"
+        DstComponent  "Chirp aktiv"
         DstTerminal   1
       }
       Branch {
         Points        [1485, 1065; 1560, 1065; 1560, 1030; 1625, 1030]
         Branch {
-          DstComponent  "Mux9"
+          DstComponent  "Chirp-Messsignale"
           DstTerminal   4
         }
         Branch {
           Points        [1625, 940]
-          DstComponent  "Scope5"
+          DstComponent  "Chirp-Messkurven"
           DstTerminal   2
         }
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "From2"
+      SrcComponent  "Von I_Spule_ist - Chirp-Messung"
       SrcTerminal   1
       Points        [1550, 1050; 1550, 1020; 1630, 1020]
       Branch {
-        DstComponent  "Mux9"
+        DstComponent  "Chirp-Messsignale"
         DstTerminal   3
       }
       Branch {
         Points        [1630, 950]
-        DstComponent  "Scope5"
+        DstComponent  "Chirp-Messkurven"
         DstTerminal   3
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "Spannung_OK"
+      SrcComponent  "U_ZK Freigabe"
       SrcTerminal   2
       Points        [710, 250; 710, 265; 760, 265]
       Branch {
-        DstComponent  "Display2"
+        DstComponent  "U_ZK OK"
         DstTerminal   1
       }
       Branch {
         Points        [760, 215]
-        DstComponent  "Schutzfreigabe"
+        DstComponent  "Schutzbedingungen"
         DstTerminal   4
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "U_Temp"
+      SrcComponent  "Temperatursensor AI1"
       SrcTerminal   1
       Points        [1335, 180]
       Branch {
-        DstComponent  ">2.25"
+        DstComponent  "Sensor-Untergrenze"
         DstTerminal   1
       }
       Branch {
         Points        [1335, 130]
-        DstComponent  "U_Temp_AI1_V"
+        DstComponent  "Sensorspannung (V)"
         DstTerminal   1
       }
       Branch {
         Points        [1335, 225]
         Branch {
-          DstComponent  "<2.5"
+          DstComponent  "Sensor-Obergrenze"
           DstTerminal   1
         }
         Branch {
           Points        [1335, 280]
           Branch {
             Points        [1335, 300]
-            DstComponent  "Gain2"
+            DstComponent  "Temperatur-Steigung"
             DstTerminal   1
           }
           Branch {
             Points        [1530, 280; 1530, 295]
-            DstComponent  "Scope1"
+            DstComponent  "Temperaturverlauf"
             DstTerminal   1
           }
         }
@@ -7539,143 +7528,143 @@ Plecs {
     }
     Connection {
       Type          Signal
-      SrcComponent  ">2.25"
+      SrcComponent  "Sensor-Untergrenze"
       SrcTerminal   2
       Points        [1435, 180]
       Branch {
         Points        [1435, 135]
-        DstComponent  "Display8"
+        DstComponent  "U_min OK"
         DstTerminal   1
       }
       Branch {
         Points        [1435, 200]
-        DstComponent  "Temperatur i.O."
+        DstComponent  "Temperaturfenster"
         DstTerminal   2
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "<2.5"
+      SrcComponent  "Sensor-Obergrenze"
       SrcTerminal   2
       Points        [1465, 225]
       Branch {
-        DstComponent  "Display9"
+        DstComponent  "U_max OK"
         DstTerminal   1
       }
       Branch {
         Points        [1465, 210]
-        DstComponent  "Temperatur i.O."
+        DstComponent  "Temperaturfenster"
         DstTerminal   3
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "From9"
+      SrcComponent  "Von Temperatur_OK - Schutzfreigabe"
       SrcTerminal   1
-      DstComponent  "Schutzfreigabe"
+      DstComponent  "Schutzbedingungen"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "Gain2"
+      SrcComponent  "Temperatur-Steigung"
       SrcTerminal   2
-      DstComponent  "Sum5"
+      DstComponent  "Temperatur aus Sensorspannung"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "Constant2"
+      SrcComponent  "Temperatur-Offset"
       SrcTerminal   1
       Points        [1420, 350; 1420, 310]
-      DstComponent  "Sum5"
+      DstComponent  "Temperatur aus Sensorspannung"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "U_Laser"
+      SrcComponent  "Lasersensor AI0"
       SrcTerminal   1
       Points        [115, 845]
       Branch {
-        DstComponent  "Gain"
+        DstComponent  "Laserskalierung"
         DstTerminal   1
       }
       Branch {
         Points        [115, 900]
-        DstComponent  "Display7"
+        DstComponent  "Laser (V)"
         DstTerminal   1
       }
       Branch {
-        DstComponent  "Goto11"
+        DstComponent  "Zu U_Laser_roh"
         DstTerminal   1
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "From12"
+      SrcComponent  "Von U_Laser_roh - Positionsgrenze"
       SrcTerminal   1
-      DstComponent  "Disable: Kugel unten"
+      DstComponent  "Positionsgrenze"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "Disable: Kugel unten"
+      SrcComponent  "Positionsgrenze"
       SrcTerminal   2
-      DstComponent  "Kugelposition_OK"
+      DstComponent  "Kugelpositionsfreigabe"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "Sum5"
+      SrcComponent  "Temperatur aus Sensorspannung"
       SrcTerminal   1
       Points        [1650, 305]
       Branch {
-        DstComponent  "Scope1"
+        DstComponent  "Temperaturverlauf"
         DstTerminal   2
       }
       Branch {
         Points        [1650, 350]
-        DstComponent  "Display10"
+        DstComponent  "Temperatur (Grad C)"
         DstTerminal   1
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "Ball_Detection"
+      SrcComponent  "Kugelerkennung"
       SrcTerminal   2
       Points        [410, 940]
       Branch {
         Points        [410, 970]
-        DstComponent  "Ball_erkannt"
+        DstComponent  "Kugel erkannt"
         DstTerminal   1
       }
       Branch {
-        DstComponent  "Logical\nOperator"
+        DstComponent  "Hoehenfreigabe"
         DstTerminal   3
       }
       Branch {
         Points        [410, 905]
-        DstComponent  "Goto12"
+        DstComponent  "Zu Kugel_erkannt"
         DstTerminal   1
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "Temperatur i.O."
+      SrcComponent  "Temperaturfenster"
       SrcTerminal   1
-      DstComponent  "Goto9"
+      DstComponent  "Zu Temperatur_OK"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "From13"
+      SrcComponent  "Von Kugel_erkannt - Kugelposition"
       SrcTerminal   1
       Points        [750, 365; 750, 330]
-      DstComponent  "Kugelposition_OK"
+      DstComponent  "Kugelpositionsfreigabe"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_Schutzfreigabe"
+      SrcComponent  "Von Schutzfreigabe - Abschaltrampe"
       SrcTerminal   1
       Points        [1330, 475; 1330, 525]
       DstComponent  "Abschaltrampe"
@@ -7683,12 +7672,12 @@ Plecs {
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_Board_Ein"
+      SrcComponent  "Von Board_Ein_DI26 - Abschaltrampe"
       SrcTerminal   1
       Points        [1325, 510]
       Branch {
         Points        [1340, 510; 1340, 465]
-        DstComponent  "Board_Ein_DI26"
+        DstComponent  "Board ein (DI26)"
         DstTerminal   1
       }
       Branch {
@@ -7699,29 +7688,29 @@ Plecs {
     }
     Connection {
       Type          Signal
-      SrcComponent  "Kugelposition_OK"
+      SrcComponent  "Kugelpositionsfreigabe"
       SrcTerminal   1
       Points        [895, 325]
       Branch {
-        DstComponent  "Goto_Kugelposition_OK"
+        DstComponent  "Zu Kugelposition_OK"
         DstTerminal   1
       }
       Branch {
         Points        [895, 355]
-        DstComponent  "Kugel_OK"
+        DstComponent  "Kugelposition OK"
         DstTerminal   1
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_Kugelposition_OK"
+      SrcComponent  "Von Kugelposition_OK - Abschaltrampe"
       SrcTerminal   1
       DstComponent  "Abschaltrampe"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_Abschaltstrom"
+      SrcComponent  "Von I_Spule_ist - Abschaltrampe"
       SrcTerminal   1
       Points        [1325, 580; 1325, 555]
       DstComponent  "Abschaltrampe"
@@ -7729,7 +7718,7 @@ Plecs {
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_IAB_abschaltung"
+      SrcComponent  "Von I_AB_roh - Abschaltrampe"
       SrcTerminal   1
       Points        [1335, 615; 1335, 565]
       DstComponent  "Abschaltrampe"
@@ -7737,7 +7726,7 @@ Plecs {
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_ICD_abschaltung"
+      SrcComponent  "Von I_CD_roh - Abschaltrampe"
       SrcTerminal   1
       Points        [1345, 650; 1345, 575]
       DstComponent  "Abschaltrampe"
@@ -7748,7 +7737,7 @@ Plecs {
       SrcComponent  "Abschaltrampe"
       SrcTerminal   7
       Points        [1550, 535; 1550, 495]
-      DstComponent  "Goto_I_Rampe"
+      DstComponent  "Zu I_Rampe"
       DstTerminal   1
     }
     Connection {
@@ -7756,7 +7745,7 @@ Plecs {
       SrcComponent  "Abschaltrampe"
       SrcTerminal   8
       Points        [1555, 545; 1555, 530]
-      DstComponent  "Goto_Zustand_Abschaltung"
+      DstComponent  "Zu Zustand_Abschaltung"
       DstTerminal   1
     }
     Connection {
@@ -7764,7 +7753,7 @@ Plecs {
       SrcComponent  "Abschaltrampe"
       SrcTerminal   9
       Points        [1555, 555; 1555, 565]
-      DstComponent  "Goto8"
+      DstComponent  "Zu Bruecken_Enable"
       DstTerminal   1
     }
     Connection {
@@ -7772,306 +7761,306 @@ Plecs {
       SrcComponent  "Abschaltrampe"
       SrcTerminal   10
       Points        [1550, 565; 1550, 600]
-      DstComponent  "Goto_Betrieb_Hoehe"
+      DstComponent  "Zu Hoehenbetrieb"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_res1"
+      SrcComponent  "Von Bruecken_Enable - Digitalausgang"
       SrcTerminal   1
       Points        [995, 120; 995, 155; 1030, 155]
       Branch {
-        DstComponent  "Mux"
+        DstComponent  "Enable fuer DO12-14"
         DstTerminal   2
       }
       Branch {
         Points        [1030, 165]
         Branch {
-          DstComponent  "Mux"
+          DstComponent  "Enable fuer DO12-14"
           DstTerminal   3
         }
         Branch {
           Points        [1030, 175]
-          DstComponent  "Mux"
+          DstComponent  "Enable fuer DO12-14"
           DstTerminal   4
         }
       }
       Branch {
         Points        [1030, 110]
-        DstComponent  "Display4"
+        DstComponent  "Bruecken aktiv"
         DstTerminal   1
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_I_Rampe"
+      SrcComponent  "Von I_Rampe - Sollstromwahl"
       SrcTerminal   1
       Points        [290, 525; 290, 485]
-      DstComponent  "I_Soll_Auswahl"
+      DstComponent  "Sollstromwahl"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_Zustand_Abschaltung"
+      SrcComponent  "Von Zustand_Abschaltung - Sollstromwahl"
       SrcTerminal   1
       Points        [300, 570; 300, 495]
-      DstComponent  "I_Soll_Auswahl"
+      DstComponent  "Sollstromwahl"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "I_Soll_Auswahl"
+      SrcComponent  "Sollstromwahl"
       SrcTerminal   4
       Points        [400, 485]
       Branch {
         Points        [400, 445]
-        DstComponent  "Goto_I_Soll_effektiv"
+        DstComponent  "Zu I_Soll_effektiv"
         DstTerminal   1
       }
       Branch {
         Points        [460, 485]
         Branch {
-          DstComponent  "Subtract2"
+          DstComponent  "Stromfehler"
           DstTerminal   2
         }
         Branch {
           Points        [460, 570]
-          DstComponent  "Mux8"
+          DstComponent  "Soll- und Iststrom"
           DstTerminal   2
         }
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_PWM_Zustand"
+      SrcComponent  "Von Zustand_Abschaltung - PWM-Abschaltung"
       SrcTerminal   1
       Points        [820, 580; 820, 495]
-      DstComponent  "PWM_Abschaltung"
+      DstComponent  "PWM beim Abschalten"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_PWM_Strom"
+      SrcComponent  "Von I_Rampe - PWM-Abschaltung"
       SrcTerminal   1
       Points        [830, 620]
-      DstComponent  "PWM_Abschaltung"
+      DstComponent  "PWM beim Abschalten"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "PWM_Abschaltung"
+      SrcComponent  "PWM beim Abschalten"
       SrcTerminal   4
-      DstComponent  "Selector2"
+      DstComponent  "PWM-Kanalauswahl"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_I_Soll_effektiv"
+      SrcComponent  "Von I_Soll_effektiv - Abschaltverlauf"
       SrcTerminal   1
       Points        [1325, 715; 1325, 725]
-      DstComponent  "Mux_Abschaltstrom"
+      DstComponent  "Abschaltung Soll- und Iststrom"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_Scope_Ist"
+      SrcComponent  "Von I_Spule_ist - Abschaltverlauf"
       SrcTerminal   1
       Points        [1325, 740; 1325, 735]
-      DstComponent  "Mux_Abschaltstrom"
+      DstComponent  "Abschaltung Soll- und Iststrom"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "Mux_Abschaltstrom"
+      SrcComponent  "Abschaltung Soll- und Iststrom"
       SrcTerminal   1
       Points        [1540, 730; 1540, 755]
-      DstComponent  "Scope_Abschaltung"
+      DstComponent  "Abschaltverlauf"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_Scope_UZK"
+      SrcComponent  "Von U_ZK - Abschaltverlauf"
       SrcTerminal   1
-      DstComponent  "Scope_Abschaltung"
+      DstComponent  "Abschaltverlauf"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_Scope_Zustand"
+      SrcComponent  "Von Zustand_Abschaltung - Abschaltverlauf"
       SrcTerminal   1
       Points        [1345, 790; 1345, 800]
-      DstComponent  "Mux_Abschaltzustand"
+      DstComponent  "Abschaltung Zustand und Enable"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_Scope_Enable"
+      SrcComponent  "Von Bruecken_Enable - Abschaltverlauf"
       SrcTerminal   1
       Points        [1345, 815; 1345, 810]
-      DstComponent  "Mux_Abschaltzustand"
+      DstComponent  "Abschaltung Zustand und Enable"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "Mux_Abschaltzustand"
+      SrcComponent  "Abschaltung Zustand und Enable"
       SrcTerminal   1
       Points        [1540, 805; 1540, 775]
-      DstComponent  "Scope_Abschaltung"
+      DstComponent  "Abschaltverlauf"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "Manual Switch1"
+      SrcComponent  "Sollwertwahl"
       SrcTerminal   1
-      DstComponent  "Sum3"
+      DstComponent  "Hoehenfehler berechnen"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "Median_Hoehe"
+      SrcComponent  "Medianfilter Hoehe"
       SrcTerminal   2
       Points        [560, 875; 560, 830]
-      DstComponent  "Sum3"
+      DstComponent  "Hoehenfehler berechnen"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "PT1_1"
+      SrcComponent  "PT1 Stufe 1"
       SrcTerminal   2
-      DstComponent  "PT1_2"
+      DstComponent  "PT1 Stufe 2"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "Product"
+      SrcComponent  "Hoehenfehler freigeben"
       SrcTerminal   1
-      DstComponent  "PT1_1"
+      DstComponent  "PT1 Stufe 1"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "PT1_2"
+      SrcComponent  "PT1 Stufe 2"
       SrcTerminal   2
-      DstComponent  "Continuous PID\nController"
+      DstComponent  "Hoehen-PID"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "Logical\nOperator"
+      SrcComponent  "Hoehenfreigabe"
       SrcTerminal   1
       Points        [650, 935]
       Branch {
-        DstComponent  "Product"
+        DstComponent  "Hoehenfehler freigeben"
         DstTerminal   3
       }
       Branch {
         Points        [800, 935]
         Branch {
-          DstComponent  "Logical\nOperator1"
+          DstComponent  "Hoehen-PID Reset"
           DstTerminal   2
         }
         Branch {
           Points        [800, 955; 990, 955; 990, 840]
-          DstComponent  "Product1"
+          DstComponent  "Hoehenstellwert freigeben"
           DstTerminal   3
         }
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "Logical\nOperator1"
+      SrcComponent  "Hoehen-PID Reset"
       SrcTerminal   1
       Points        [875, 935; 875, 840]
-      DstComponent  "Continuous PID\nController"
+      DstComponent  "Hoehen-PID"
       DstTerminal   7
     }
     Connection {
       Type          Signal
-      SrcComponent  "Continuous PID\nController"
+      SrcComponent  "Hoehen-PID"
       SrcTerminal   2
-      DstComponent  "Product1"
+      DstComponent  "Hoehenstellwert freigeben"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "I_Soll_Begrenzung"
+      SrcComponent  "Sollstromgrenze"
       SrcTerminal   2
-      DstComponent  "I_Soll_Auswahl"
+      DstComponent  "Sollstromwahl"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "Product1"
+      SrcComponent  "Hoehenstellwert freigeben"
       SrcTerminal   1
-      DstComponent  "Goto"
+      DstComponent  "Zu u_Hoehe"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_UZK_Schutz"
+      SrcComponent  "Von U_ZK - Spannungsfreigabe"
       SrcTerminal   1
-      DstComponent  "Spannung_OK"
+      DstComponent  "U_ZK Freigabe"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_Hoehe_Scope4"
+      SrcComponent  "Von Hoehe_roh - Stromregelverlauf"
       SrcTerminal   1
-      DstComponent  "Scope4"
+      DstComponent  "Stromregelverlauf"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_Hoehe_Scope"
+      SrcComponent  "Von Hoehe_roh - Hoehenregelverlauf"
       SrcTerminal   1
       Points        [1045, 965; 1045, 1005]
-      DstComponent  "Scope"
+      DstComponent  "Hoehenregelverlauf"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_Ball_Scope"
+      SrcComponent  "Von Kugel_erkannt - Hoehenregelverlauf"
       SrcTerminal   1
       Points        [1035, 995; 1035, 1015]
-      DstComponent  "Scope"
+      DstComponent  "Hoehenregelverlauf"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_U_Hoehe_Scope"
+      SrcComponent  "Von u_Hoehe - Hoehenregelverlauf"
       SrcTerminal   1
-      DstComponent  "Scope"
+      DstComponent  "Hoehenregelverlauf"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "From_I_Soll_Hoehe_Scope"
+      SrcComponent  "Von I_Soll_effektiv - Hoehenregelverlauf"
       SrcTerminal   1
       Points        [1035, 1055; 1035, 1035]
-      DstComponent  "Scope"
+      DstComponent  "Hoehenregelverlauf"
       DstTerminal   4
     }
     Connection {
       Type          Signal
-      SrcComponent  "Manual Switch3"
+      SrcComponent  "Test-Sollwertwahl"
       SrcTerminal   1
       Points        [485, 815]
-      DstComponent  "Manual Switch1"
+      DstComponent  "Sollwertwahl"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "Sine Wave"
+      SrcComponent  "Sinus"
       SrcTerminal   1
       Points        [425, 735; 425, 790]
-      DstComponent  "Manual Switch3"
+      DstComponent  "Test-Sollwertwahl"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "Constant"
+      SrcComponent  "Testhoehe konstant"
       SrcTerminal   1
-      DstComponent  "Manual Switch3"
+      DstComponent  "Test-Sollwertwahl"
       DstTerminal   3
     }
     RectangleAnnotation {
@@ -8205,45 +8194,6 @@ Plecs {
 "oxMHB4OyBmb250LXdlaWdodDo2MDA7IGNvbG9yOiM1MTc1OTM7Ij5Iw7ZoZW5yZWdsZXIgwrcgUFQ"
 "xIMK3IFBUMSDCtyBQSUQ8L3NwYW4+PC9wPjwvYm9keT48L2h0bWw+"
       Position      [850, 704]
-    } 
-    Annotation {
-      Name          base64 "PGh0bWw+PGJvZHk+PHA+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZT"
-"oxMHB4OyBmb250LXdlaWdodDo0MDA7IGNvbG9yOiM1MTc1OTM7Ij5Iw7ZoZW5mcmVpZ2FiZTwvc3B"
-"hbj48L3A+PC9ib2R5PjwvaHRtbD4="
-      Position      [645, 966]
-    } 
-    Annotation {
-      Name          base64 "PGh0bWw+PGJvZHk+PHA+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZT"
-"oxMHB4OyBmb250LXdlaWdodDo0MDA7IGNvbG9yOiM1MTc1OTM7Ij5JLUFudGVpbCB6dXLDvGNrc2V"
-"0emVuPC9zcGFuPjwvcD48L2JvZHk+PC9odG1sPg=="
-      Position      [830, 966]
-    } 
-    Annotation {
-      Name          base64 "PGh0bWw+PGJvZHk+PHA+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZT"
-"oxMXB4OyBmb250LXdlaWdodDo2MDA7IGNvbG9yOiM1MTc1OTM7Ij5Iw7ZoZW4tUElEPC9zcGFuPjw"
-"vcD48L2JvZHk+PC9odG1sPg=="
-      Position      [935, 866]
-    } 
-    Annotation {
-      Name          "<html><body><p><span style=\"font-size:11px; font-weight:"
-"600; color:#517593;\">Strom-PI</span></p></body></html>"
-      Position      [585, 526]
-    } 
-    Annotation {
-      Name          "<html><body><p><span style=\"font-size:10px; font-weight:"
-"400; color:#517593;\">Positionsgrenze</span></p></body></html>"
-      Position      [705, 343]
-    } 
-    Annotation {
-      Name          base64 "PGh0bWw+PGJvZHk+PHA+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZT"
-"oxMHB4OyBmb250LXdlaWdodDo0MDA7IGNvbG9yOiM1MTc1OTM7Ij5UZW1wZXJhdHVyIGF1cyBTZW5"
-"zb3JzcGFubnVuZyAowrBDKTwvc3Bhbj48L3A+PC9ib2R5PjwvaHRtbD4="
-      Position      [1645, 373]
-    } 
-    Annotation {
-      Name          "<html><body><p><span style=\"font-size:10px; font-weight:"
-"400; color:#517593;\">Kugeldurchmesser (cm)</span></p></body></html>"
-      Position      [171, 975]
     } 
     Annotation {
       Name          base64 "PGh0bWw+PGJvZHk+PHA+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZT"
