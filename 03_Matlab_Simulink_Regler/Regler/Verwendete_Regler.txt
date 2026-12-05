@@ -41,10 +41,11 @@ denum: [7.9577e-08 8.3577e-05 0.023894 1 0]
 -----------------------------------------
 Höhenregler kleine Kugel ohne Hülle:
 - Lead + PI Regler + T2
-- AP soll: 3
-- AP ist: 3
+- AP soll: 2
+- AP ist: 2
 - I: 2.6
 - k0 = 9dB, a=0.25, T_Lead=10/(2*pi*20), Tn=30, kp=0.75, Tp=1/500
+- Kp = 2.13, Ki = 0.211, Kd = 0.126, Tf = 0.0199
 num: [0 0 0.16821 2.1194 0.07046]
 denum: [7.9577e-08 8.3577e-05 0.023894 1 0]
 - Braucht etwas zeigt beim reinlegen bis stabil
@@ -78,6 +79,7 @@ Höhenregler kleine Kugel mit Hülle:
 - I: 3.3A
 - Wenig spulengeräusche
 - k0 = 12dB, a=0.2, T_Lead=10/(2*pi*20), kp=1, Tn = 10, Tp=1/500
+- Kp = 4.01, Ki = 0.398, Kd = 0.253, Tf = 0.0159
 num: [0 0 0.3168 4.0128 0.39811]
 denum: [6.3662e-08 6.7662e-05 0.019915 1 0]
 -----------------------------------------
