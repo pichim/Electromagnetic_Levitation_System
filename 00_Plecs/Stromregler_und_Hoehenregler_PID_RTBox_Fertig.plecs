@@ -1,5 +1,5 @@
 Plecs {
-  Name          "Stromregler_und_Hoehenregler_PID_RTBox_Fertig_Beschriftet"
+  Name          "Stromregler_und_Hoehenregler_PID_RTBox_Fertig"
   Version       "5.0"
   CircuitModel  "ContStateSpace"
   StartTime     "0.0"
@@ -28,90 +28,91 @@ Plecs {
   AlgebraicLoopWithStateMachineMsg "3"
   AssertionAction "1"
   FixedPointDatatypeOverride "1"
-  InitializationCommands base64 "JSBQV00gdW5kIEdydW5kc2Nocml0dHdlaXRlCmZwd20gP"
-"SA1MGUzOwpUc19jdHJsID0gMS9mcHdtOyAgICAgICAgICAlIDIwIHVzCgpSTCA9IDAuMTsKTEwgPS"
-"AxMDBlLTY7CgolIFVyc3Byw7xuZ2xpY2hlciBTaW11bGluay1Iw7ZoZW5yZWdsZXIgb2huZSBJLUF"
-"udGVpbApLcF9IID0gMS40MTM7CktkX0ggPSAwLjA2NTc7ClRmX0ggPSAwLjAwNDg2OTsKVDNfSCA9"
-"IDAuMDAxOTU7CgolIEFidGFzdHplaXQgZGVzIGRpc2tyZXRlbiBIw7ZoZW5yZWdsZXJzClRzX0ggP"
-"SAyKlRzX2N0cmw7ICAgJSA0MCDCtXMgYmVpIFRzX2N0cmwgPSAyMCDCtXMKCiUgRGlza3JldGUgS2"
-"9lZmZpemllbnRlbiBtaXQgVHVzdGluIGJlcmVjaG5lbgprX0ggPSAyL1RzX0g7CgpkRl9IID0gWzE"
-"gKyBrX0gqVGZfSCwgMSAtIGtfSCpUZl9IXTsKZDNfSCA9IFsxICsga19IKlQzX0gsIDEgLSBrX0gq"
-"VDNfSF07CmREX0ggPSBjb252KGRGX0gsIGRGX0gpOwoKYV9IID0gY29udihkRF9ILCBkM19IKTsKY"
-"l9IID0gS3BfSCphX0ggLi4uCiAgICArIEtkX0gqa19IKmNvbnYoWzEgMCAtMV0sIGQzX0gpIC4uLg"
-"ogICAgKyBjb252KFsxIDFdLCBkRF9IKTsKCm51bV9IID0gYl9IL2FfSCgxKTsKZGVuX0ggPSBhX0g"
-"vYV9IKDEpOwoKJSBLb2VmZml6aWVudGVuIGbDvHIgZGVuIGtvbnRpbnVpZXJsaWNoZW4gQmxvY2sg"
-"aW0gU2NoYWx0cGxhbgpkRF9zID0gW1RmX0heMiwgMipUZl9ILCAxXTsKZDNfcyA9IFtUM19ILCAxX"
-"TsKCmRlbl9IX3MgPSBjb252KGREX3MsIGQzX3MpOwpudW1fSF9zID0gS3BfSCpkZW5fSF9zIC4uLg"
-"ogICAgICAgICsgWzAsIGNvbnYoW0tkX0gsIDBdLCBkM19zKV0gLi4uCiAgICAgICAgKyBbMCwgZER"
-"fc107CiAgICAgICAgCktpX0ggICA9IDAuNDsgICAgICAgJSBFcnN0IFZlcmdsZWljaCBvaG5lIEkt"
-"QW50ZWlsCktfVUlfSCA9IC0wLjg7ICAgICUgQmlzaGVyaWdlciBHYWluCiAKJSBHZXJlZ2VsdGUgQ"
-"mV0cmllYnNhYnNjaGFsdHVuZwpJX0JldHJpZWJfTWF4ID0gNTsgICAgICAgICAgICUgQSwgYmVzdG"
-"VoZW5kZSBTb2xsc3Ryb21ncmVuemUKSV9SYW1wZV9TdGVpZ3VuZyA9IDI7ICAgICAgICAlIEEvcwp"
-"JX0Fic2NoYWx0Z3JlbnplID0gMC4xMDsgICAgICUgQSwgQmV0cmFnIHZvbiBJX2lzdCwgSUFCIHVu"
-"ZCBJQ0QKdF9TdHJvbV9LbGVpbiA9IDAuMDIwOyAgICAgICAlIHMsIFN0cm9tIG11c3Mgc28gbGFuZ"
-"2UgdW50ZXIgZGVyIEdyZW56ZSBibGVpYmVuCnRfUmFtcGVfVGltZW91dCA9IDU7ICAgICAgICAgJS"
-"BzLCBkYW5hY2ggYXVzIHVuZCBlcm5ldXRlIEZyZWlnYWJlIGVyZm9yZGVybGljaAo="
+  InitializationCommands base64 "JSBQV00gdW5kIEdydW5kc2Nocml0dHdlaXRlCiVmcHdtI"
+"D0gNTBlMzsKZnB3bSA9IDIwZTM7ClRzX2N0cmwgPSAxL2Zwd207ICAgICAgICAgICUgMjAgdXMKCl"
+"JMID0gMC4xOwpMTCA9IDEwMGUtNjsKCiUgVXJzcHLDvG5nbGljaGVyIFNpbXVsaW5rLUjDtmhlbnJ"
+"lZ2xlciBvaG5lIEktQW50ZWlsCktwX0ggPSAxLjQxMzsKS2RfSCA9IDAuMDY1NzsKVGZfSCA9IDAu"
+"MDA0ODY5OwpUM19IID0gMC4wMDE5NTsKCiUgQWJ0YXN0emVpdCBkZXMgZGlza3JldGVuIEjDtmhlb"
+"nJlZ2xlcnMKVHNfSCA9IDIqVHNfY3RybDsgICAlIDQwIMK1cyBiZWkgVHNfY3RybCA9IDIwIMK1cw"
+"oKJSBEaXNrcmV0ZSBLb2VmZml6aWVudGVuIG1pdCBUdXN0aW4gYmVyZWNobmVuCmtfSCA9IDIvVHN"
+"fSDsKCmRGX0ggPSBbMSArIGtfSCpUZl9ILCAxIC0ga19IKlRmX0hdOwpkM19IID0gWzEgKyBrX0gq"
+"VDNfSCwgMSAtIGtfSCpUM19IXTsKZERfSCA9IGNvbnYoZEZfSCwgZEZfSCk7CgphX0ggPSBjb252K"
+"GREX0gsIGQzX0gpOwpiX0ggPSBLcF9IKmFfSCAuLi4KICAgICsgS2RfSCprX0gqY29udihbMSAwIC"
+"0xXSwgZDNfSCkgLi4uCiAgICArIGNvbnYoWzEgMV0sIGREX0gpOwoKbnVtX0ggPSBiX0gvYV9IKDE"
+"pOwpkZW5fSCA9IGFfSC9hX0goMSk7CgolIEtvZWZmaXppZW50ZW4gZsO8ciBkZW4ga29udGludWll"
+"cmxpY2hlbiBCbG9jayBpbSBTY2hhbHRwbGFuCmREX3MgPSBbVGZfSF4yLCAyKlRmX0gsIDFdOwpkM"
+"19zID0gW1QzX0gsIDFdOwoKZGVuX0hfcyA9IGNvbnYoZERfcywgZDNfcyk7Cm51bV9IX3MgPSBLcF"
+"9IKmRlbl9IX3MgLi4uCiAgICAgICAgKyBbMCwgY29udihbS2RfSCwgMF0sIGQzX3MpXSAuLi4KICA"
+"gICAgICArIFswLCBkRF9zXTsKICAgICAgICAKS2lfSCAgID0gMC40OyAgICAgICAlIEVyc3QgVmVy"
+"Z2xlaWNoIG9obmUgSS1BbnRlaWwKS19VSV9IID0gLTAuODsgICAgJSBCaXNoZXJpZ2VyIEdhaW4KI"
+"AolIEdlcmVnZWx0ZSBCZXRyaWVic2Fic2NoYWx0dW5nCklfQmV0cmllYl9NYXggPSA1OyAgICAgIC"
+"AgICAgJSBBLCBiZXN0ZWhlbmRlIFNvbGxzdHJvbWdyZW56ZQpJX1JhbXBlX1N0ZWlndW5nID0gMjs"
+"gICAgICAgICUgQS9zCklfQWJzY2hhbHRncmVuemUgPSAwLjEwOyAgICAgJSBBLCBCZXRyYWcgdm9u"
+"IElfaXN0LCBJQUIgdW5kIElDRAp0X1N0cm9tX0tsZWluID0gMC4wMjA7ICAgICAgICUgcywgU3Ryb"
+"20gbXVzcyBzbyBsYW5nZSB1bnRlciBkZXIgR3JlbnplIGJsZWliZW4KdF9SYW1wZV9UaW1lb3V0ID"
+"0gNTsgICAgICAgICAlIHMsIGRhbmFjaCBhdXMgdW5kIGVybmV1dGUgRnJlaWdhYmUgZXJmb3JkZXJ"
+"saWNoCg=="
   InitialState  "1"
   SystemState   ""
   JacobianComputation "2"
   TaskingMode   "1"
   TaskConfigurations ""
   CodeGenParameterInlining "2"
-  CodeGenInliningExceptions "AAAACwAAAAAgAAAAJABTAHQAZQBsAGwAdwBlAHIAdAAgAHoAdQAgAFMAdAByAG8AbQAAABQAUwB"
-"0AHIAbwBtAG0AbwBkAHUAcwAAABIAUwBvAGwAbAAgACgAYwBtACkAAAAKAFMAaQBuAHUAcwAAAB"
-"YAQwBoAGkAcgBwAC0AUwB0AGEAcgB0AAAAGABTAG8AbABsAHcAZQByAHQAdwBhAGgAbAAAAFQAS"
-"ABvAGUAaABlAG4ALQBQAEkARAAvAFMAbwB1AHIAYwBlACAAUwBlAGwAZQBjAHQALwBpAG4AdABl"
-"AHIAbgBhAGwALwBDAG8AbgBzAHQAYQBuAHQAAABWAEgAbwBlAGgAZQBuAC0AUABJAEQALwBTAG8"
-"AdQByAGMAZQAgAFMAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsAC8AQwBvAG4AcwB0AGEAbg"
-"B0ADEAAABWAEgAbwBlAGgAZQBuAC0AUABJAEQALwBTAG8AdQByAGMAZQAgAFMAZQBsAGUAYwB0A"
-"C8AaQBuAHQAZQByAG4AYQBsAC8AQwBvAG4AcwB0AGEAbgB0ADIAAABWAEgAbwBlAGgAZQBuAC0A"
-"UABJAEQALwBTAG8AdQByAGMAZQAgAFMAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsAC8AQwB"
-"vAG4AcwB0AGEAbgB0ADMAAACGAEgAbwBlAGgAZQBuAC0AUABJAEQALwBTAG8AdQByAGMAZQAgAF"
-"MAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsAC8AQQBuAHQAaQAtAHcAaQBuAGQAdQBwAFwAb"
-"gBtAGUAdABoAG8AZAAvAE4AbwBuAGUALwBDAG8AbgBzAHQAYQBuAHQAAACeAEgAbwBlAGgAZQBu"
-"AC0AUABJAEQALwBTAG8AdQByAGMAZQAgAFMAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsAC8"
-"AQQBuAHQAaQAtAHcAaQBuAGQAdQBwAFwAbgBtAGUAdABoAG8AZAAvAEIAYQBjAGsALQBDAGEAbA"
-"BjAHUAbABhAHQAaQBvAG4ALwBDAG8AbgBzAHQAYQBuAHQAAACsAEgAbwBlAGgAZQBuAC0AUABJA"
-"EQALwBTAG8AdQByAGMAZQAgAFMAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsAC8AQQBuAHQA"
-"aQAtAHcAaQBuAGQAdQBwAFwAbgBtAGUAdABoAG8AZAAvAEMAbwBuAGQAaQB0AGkAbwBuAGEAbAA"
-"gAEkAbgB0AGUAZwByAGEAdABpAG8AbgAvAEMAbwBuAHMAdABhAG4AdAAAAG4ASABvAGUAaABlAG"
-"4ALQBQAEkARAAvAEMAbwBuAHQAaQBuAG8AdQBzACAAVABpAG0AZQAvAEsAZAAgAEkAbgB0AGUAZ"
-"wByAGEAdABvAHIALwBLAGQAIAA9ACAAMAAvAEMAbwBuAHMAdABhAG4AdAAAAHYASABvAGUAaABl"
-"AG4ALQBQAEkARAAvAEMAbwBuAHQAaQBuAG8AdQBzACAAVABpAG0AZQAvAEsAZAAgAEkAbgB0AGU"
-"AZwByAGEAdABvAHIALwBLAGQAIAB+AD0AIAAwAC8ASQBuAHQAZQBnAHIAYQB0AG8AcgAxAAAAbg"
-"BIAG8AZQBoAGUAbgAtAFAASQBEAC8AQwBvAG4AdABpAG4AbwB1AHMAIABUAGkAbQBlAC8ASwBpA"
-"CAASQBuAHQAZQBnAHIAYQB0AG8AcgAvAEsAaQAgAD0AIAAwAC8AQwBvAG4AcwB0AGEAbgB0AAAA"
-"qgBIAG8AZQBoAGUAbgAtAFAASQBEAC8AQwBvAG4AdABpAG4AbwB1AHMAIABUAGkAbQBlAC8ASwB"
-"pACAASQBuAHQAZQBnAHIAYQB0AG8AcgAvAEsAaQAgAH4APQAgADAALwBJAG4AdABlAGcAcgBhAH"
-"QAbwByAC8AZQBkAGcAZQBfAHQAcgBpAGcAZwBlAHIAZQBkAC8ASQBuAHQAZQBnAHIAYQB0AG8Ac"
-"gAxAAAArABIAG8AZQBoAGUAbgAtAFAASQBEAC8AQwBvAG4AdABpAG4AbwB1AHMAIABUAGkAbQBl"
-"AC8ASwBpACAASQBuAHQAZQBnAHIAYQB0AG8AcgAvAEsAaQAgAH4APQAgADAALwBJAG4AdABlAGc"
-"AcgBhAHQAbwByAC8AbABlAHYAZQBsAF8AdAByAGkAZwBnAGUAcgBlAGQALwBJAG4AdABlAGcAcg"
-"BhAHQAbwByADEAAABYAEgAbwBlAGgAZQBuAC0AUABJAEQALwBBAG4AdABpAC0AdwBpAG4AZAB1A"
-"HAAXABuAG0AZQB0AGgAbwBkAC8ATgBvAG4AZQAvAEMAbwBuAHMAdABhAG4AdAAAAFoASABvAGUA"
-"aABlAG4ALQBQAEkARAAvAEEAbgB0AGkALQB3AGkAbgBkAHUAcABcAG4AbQBlAHQAaABvAGQALwB"
-"OAG8AbgBlAC8AQwBvAG4AcwB0AGEAbgB0ADEAAABwAEgAbwBlAGgAZQBuAC0AUABJAEQALwBBAG"
-"4AdABpAC0AdwBpAG4AZAB1AHAAXABuAG0AZQB0AGgAbwBkAC8AQgBhAGMAawAtAEMAYQBsAGMAd"
-"QBsAGEAdABpAG8AbgAvAEMAbwBuAHMAdABhAG4AdAAAAH4ASABvAGUAaABlAG4ALQBQAEkARAAv"
-"AEEAbgB0AGkALQB3AGkAbgBkAHUAcABcAG4AbQBlAHQAaABvAGQALwBDAG8AbgBkAGkAdABpAG8"
-"AbgBhAGwAIABJAG4AdABlAGcAcgBhAHQAaQBvAG4ALwBDAG8AbgBzAHQAYQBuAHQAAACAAEgAbw"
-"BlAGgAZQBuAC0AUABJAEQALwBBAG4AdABpAC0AdwBpAG4AZAB1AHAAXABuAG0AZQB0AGgAbwBkA"
-"C8AQwBvAG4AZABpAHQAaQBvAG4AYQBsACAASQBuAHQAZQBnAHIAYQB0AGkAbwBuAC8AQwBvAG4A"
-"cwB0AGEAbgB0ADEAAACMAEgAbwBlAGgAZQBuAC0AUABJAEQALwBBAG4AdABpAC0AdwBpAG4AZAB"
-"1AHAAXABuAG0AZQB0AGgAbwBkAC8AQwBvAG4AZABpAHQAaQBvAG4AYQBsACAASQBuAHQAZQBnAH"
-"IAYQB0AGkAbwBuAC8ARABlAGEAZAAgAFoAbwBuAGUANAAvAEcAYQBpAG4AAAB2AEgAbwBlAGgAZ"
-"QBuAC0AUABJAEQALwBBAG4AdABpAC0AdwBpAG4AZAB1AHAAXABuAG0AZQB0AGgAbwBkAC8AQwBv"
-"AG4AZABpAHQAaQBvAG4AYQBsACAASQBuAHQAZQBnAHIAYQB0AGkAbwBuAC8AcgB0AG8AbAAAAHY"
-"ASABvAGUAaABlAG4ALQBQAEkARAAvAEEAbgB0AGkALQB3AGkAbgBkAHUAcABcAG4AbQBlAHQAaA"
-"BvAGQALwBDAG8AbgBkAGkAdABpAG8AbgBhAGwAIABJAG4AdABlAGcAcgBhAHQAaQBvAG4ALwBhA"
-"HQAbwBsAAAASgBIAG8AZQBoAGUAbgAtAFAASQBEAC8AUgBlAHMAZQB0ACAAcwBlAGwAZQBjAHQA"
-"LwBOAG8AbgBlAC8AQwBvAG4AcwB0AGEAbgB0AAAAiABIAG8AZQBoAGUAbgAtAFAASQBEAC8AUwB"
-"hAHQAdQByAGEAdABpAG8AbgAvAGkAbgB0AGUAcgBuAGEAbAAvAFMAYQB0AHUAcgBhAHQAaQBvAG"
-"4AIABTAGUAbABlAGMAdAAvAGMAbwBuAHMAdABhAG4AdAAvAFMAYQB0AHUAcgBhAHQAaQBvAG4AA"
-"ABQAEgAbwBlAGgAZQBuAC0AUABJAEQALwBJAG4AaQB0ACAAcwBlAGwAZQBjAHQALwBpAG4AdABl"
-"AHIAbgBhAGwALwBDAG8AbgBzAHQAYQBuAHQAAAAkAFQAZQBzAHQAaABvAGUAaABlACAAawBvAG4"
-"AcwB0AGEAbgB0AAAAIgBUAGUAcwB0AC0AUwBvAGwAbAB3AGUAcgB0AHcAYQBoAGwAAAAqAEsAdQ"
-"BnAGUAbABkAHUAcgBjAGgAbQBlAHMAcwBlAHIAIAAoAGMAbQAp"
+  CodeGenInliningExceptions "AAAACwAAAAAhAAAAJABTAHQAZQBsAGwAdwBlAHIAdAAgAHoAd"
+"QAgAFMAdAByAG8AbQAAABQAUwB0AHIAbwBtAG0AbwBkAHUAcwAAABIAUwBvAGwAbAAgACgAYwBtAC"
+"kAAAAKAFMAaQBuAHUAcwAAABYAQwBoAGkAcgBwAC0AUwB0AGEAcgB0AAAAGABTAG8AbABsAHcAZQB"
+"yAHQAdwBhAGgAbAAAAFQASABvAGUAaABlAG4ALQBQAEkARAAvAFMAbwB1AHIAYwBlACAAUwBlAGwA"
+"ZQBjAHQALwBpAG4AdABlAHIAbgBhAGwALwBDAG8AbgBzAHQAYQBuAHQAAABWAEgAbwBlAGgAZQBuA"
+"C0AUABJAEQALwBTAG8AdQByAGMAZQAgAFMAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsAC8AQw"
+"BvAG4AcwB0AGEAbgB0ADEAAABWAEgAbwBlAGgAZQBuAC0AUABJAEQALwBTAG8AdQByAGMAZQAgAFM"
+"AZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsAC8AQwBvAG4AcwB0AGEAbgB0ADIAAABWAEgAbwBl"
+"AGgAZQBuAC0AUABJAEQALwBTAG8AdQByAGMAZQAgAFMAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AY"
+"QBsAC8AQwBvAG4AcwB0AGEAbgB0ADMAAACGAEgAbwBlAGgAZQBuAC0AUABJAEQALwBTAG8AdQByAG"
+"MAZQAgAFMAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsAC8AQQBuAHQAaQAtAHcAaQBuAGQAdQB"
+"wAFwAbgBtAGUAdABoAG8AZAAvAE4AbwBuAGUALwBDAG8AbgBzAHQAYQBuAHQAAACeAEgAbwBlAGgA"
+"ZQBuAC0AUABJAEQALwBTAG8AdQByAGMAZQAgAFMAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsA"
+"C8AQQBuAHQAaQAtAHcAaQBuAGQAdQBwAFwAbgBtAGUAdABoAG8AZAAvAEIAYQBjAGsALQBDAGEAbA"
+"BjAHUAbABhAHQAaQBvAG4ALwBDAG8AbgBzAHQAYQBuAHQAAACsAEgAbwBlAGgAZQBuAC0AUABJAEQ"
+"ALwBTAG8AdQByAGMAZQAgAFMAZQBsAGUAYwB0AC8AaQBuAHQAZQByAG4AYQBsAC8AQQBuAHQAaQAt"
+"AHcAaQBuAGQAdQBwAFwAbgBtAGUAdABoAG8AZAAvAEMAbwBuAGQAaQB0AGkAbwBuAGEAbAAgAEkAb"
+"gB0AGUAZwByAGEAdABpAG8AbgAvAEMAbwBuAHMAdABhAG4AdAAAAG4ASABvAGUAaABlAG4ALQBQAE"
+"kARAAvAEMAbwBuAHQAaQBuAG8AdQBzACAAVABpAG0AZQAvAEsAZAAgAEkAbgB0AGUAZwByAGEAdAB"
+"vAHIALwBLAGQAIAA9ACAAMAAvAEMAbwBuAHMAdABhAG4AdAAAAHYASABvAGUAaABlAG4ALQBQAEkA"
+"RAAvAEMAbwBuAHQAaQBuAG8AdQBzACAAVABpAG0AZQAvAEsAZAAgAEkAbgB0AGUAZwByAGEAdABvA"
+"HIALwBLAGQAIAB+AD0AIAAwAC8ASQBuAHQAZQBnAHIAYQB0AG8AcgAxAAAAbgBIAG8AZQBoAGUAbg"
+"AtAFAASQBEAC8AQwBvAG4AdABpAG4AbwB1AHMAIABUAGkAbQBlAC8ASwBpACAASQBuAHQAZQBnAHI"
+"AYQB0AG8AcgAvAEsAaQAgAD0AIAAwAC8AQwBvAG4AcwB0AGEAbgB0AAAAqgBIAG8AZQBoAGUAbgAt"
+"AFAASQBEAC8AQwBvAG4AdABpAG4AbwB1AHMAIABUAGkAbQBlAC8ASwBpACAASQBuAHQAZQBnAHIAY"
+"QB0AG8AcgAvAEsAaQAgAH4APQAgADAALwBJAG4AdABlAGcAcgBhAHQAbwByAC8AZQBkAGcAZQBfAH"
+"QAcgBpAGcAZwBlAHIAZQBkAC8ASQBuAHQAZQBnAHIAYQB0AG8AcgAxAAAArABIAG8AZQBoAGUAbgA"
+"tAFAASQBEAC8AQwBvAG4AdABpAG4AbwB1AHMAIABUAGkAbQBlAC8ASwBpACAASQBuAHQAZQBnAHIA"
+"YQB0AG8AcgAvAEsAaQAgAH4APQAgADAALwBJAG4AdABlAGcAcgBhAHQAbwByAC8AbABlAHYAZQBsA"
+"F8AdAByAGkAZwBnAGUAcgBlAGQALwBJAG4AdABlAGcAcgBhAHQAbwByADEAAABYAEgAbwBlAGgAZQ"
+"BuAC0AUABJAEQALwBBAG4AdABpAC0AdwBpAG4AZAB1AHAAXABuAG0AZQB0AGgAbwBkAC8ATgBvAG4"
+"AZQAvAEMAbwBuAHMAdABhAG4AdAAAAFoASABvAGUAaABlAG4ALQBQAEkARAAvAEEAbgB0AGkALQB3"
+"AGkAbgBkAHUAcABcAG4AbQBlAHQAaABvAGQALwBOAG8AbgBlAC8AQwBvAG4AcwB0AGEAbgB0ADEAA"
+"ABwAEgAbwBlAGgAZQBuAC0AUABJAEQALwBBAG4AdABpAC0AdwBpAG4AZAB1AHAAXABuAG0AZQB0AG"
+"gAbwBkAC8AQgBhAGMAawAtAEMAYQBsAGMAdQBsAGEAdABpAG8AbgAvAEMAbwBuAHMAdABhAG4AdAA"
+"AAH4ASABvAGUAaABlAG4ALQBQAEkARAAvAEEAbgB0AGkALQB3AGkAbgBkAHUAcABcAG4AbQBlAHQA"
+"aABvAGQALwBDAG8AbgBkAGkAdABpAG8AbgBhAGwAIABJAG4AdABlAGcAcgBhAHQAaQBvAG4ALwBDA"
+"G8AbgBzAHQAYQBuAHQAAACAAEgAbwBlAGgAZQBuAC0AUABJAEQALwBBAG4AdABpAC0AdwBpAG4AZA"
+"B1AHAAXABuAG0AZQB0AGgAbwBkAC8AQwBvAG4AZABpAHQAaQBvAG4AYQBsACAASQBuAHQAZQBnAHI"
+"AYQB0AGkAbwBuAC8AQwBvAG4AcwB0AGEAbgB0ADEAAACMAEgAbwBlAGgAZQBuAC0AUABJAEQALwBB"
+"AG4AdABpAC0AdwBpAG4AZAB1AHAAXABuAG0AZQB0AGgAbwBkAC8AQwBvAG4AZABpAHQAaQBvAG4AY"
+"QBsACAASQBuAHQAZQBnAHIAYQB0AGkAbwBuAC8ARABlAGEAZAAgAFoAbwBuAGUANAAvAEcAYQBpAG"
+"4AAAB2AEgAbwBlAGgAZQBuAC0AUABJAEQALwBBAG4AdABpAC0AdwBpAG4AZAB1AHAAXABuAG0AZQB"
+"0AGgAbwBkAC8AQwBvAG4AZABpAHQAaQBvAG4AYQBsACAASQBuAHQAZQBnAHIAYQB0AGkAbwBuAC8A"
+"cgB0AG8AbAAAAHYASABvAGUAaABlAG4ALQBQAEkARAAvAEEAbgB0AGkALQB3AGkAbgBkAHUAcABcA"
+"G4AbQBlAHQAaABvAGQALwBDAG8AbgBkAGkAdABpAG8AbgBhAGwAIABJAG4AdABlAGcAcgBhAHQAaQ"
+"BvAG4ALwBhAHQAbwBsAAAASgBIAG8AZQBoAGUAbgAtAFAASQBEAC8AUgBlAHMAZQB0ACAAcwBlAGw"
+"AZQBjAHQALwBOAG8AbgBlAC8AQwBvAG4AcwB0AGEAbgB0AAAAiABIAG8AZQBoAGUAbgAtAFAASQBE"
+"AC8AUwBhAHQAdQByAGEAdABpAG8AbgAvAGkAbgB0AGUAcgBuAGEAbAAvAFMAYQB0AHUAcgBhAHQAa"
+"QBvAG4AIABTAGUAbABlAGMAdAAvAGMAbwBuAHMAdABhAG4AdAAvAFMAYQB0AHUAcgBhAHQAaQBvAG"
+"4AAABQAEgAbwBlAGgAZQBuAC0AUABJAEQALwBJAG4AaQB0ACAAcwBlAGwAZQBjAHQALwBpAG4AdAB"
+"lAHIAbgBhAGwALwBDAG8AbgBzAHQAYQBuAHQAAAAkAFQAZQBzAHQAaABvAGUAaABlACAAawBvAG4A"
+"cwB0AGEAbgB0AAAAIgBUAGUAcwB0AC0AUwBvAGwAbAB3AGUAcgB0AHcAYQBoAGwAAAAqAEsAdQBnA"
+"GUAbABkAHUAcgBjAGgAbQBlAHMAcwBlAHIAIAAoAGMAbQApAAAAGgBUAGUAcwB0AHMAdAByAG8AbQ"
+"AgACgAQQAp"
   CodeGenFloatingPointFormat "2"
   CodeGenAbsTimeUsageMsg "3"
   CodeGenBaseName ""
@@ -158,11 +159,11 @@ Plecs {
   DisplayStateSpaceSplitting "1"
   DiscretizationMethod "2"
   ExternalModeSettings "AAAAfwAAAAAYQ29kZUdlblRhcmdldDo6U2V0dGluZ3MAAAAABwAAAB"
-"QARABlAGMAaQBtAGEAdABpAG8AbgAAAAQAMgAwAAAAFABOAHUAbQBTAGEAbQBwAGwAZQBzAAAACAA"
-"1ADAAMAAwAAAAFgBSAGUAZgByAGUAcwBoAFIAYQB0AGUAAAAEADIAMAAAABYAUwBlAG4AcwBpAHQA"
+"QARABlAGMAaQBtAGEAdABpAG8AbgAAAAIAMQAAABQATgB1AG0AUwBhAG0AcABsAGUAcwAAAAoAMQA"
+"wADAAMAAwAAAAFgBSAGUAZgByAGUAcwBoAFIAYQB0AGUAAAAEADIAMAAAABYAUwBlAG4AcwBpAHQA"
 "aQB2AGkAdAB5AAAAAgAwAAAAHABUAHIAaQBnAGcAZQByAEMAaABhAG4AbgBlAGwAAAAEAC0AMQAAA"
-"BgAVAByAGkAZwBnAGUAcgBEAGUAbABhAHkAAAAKAC0AMwAwADAAMAAAABgAVAByAGkAZwBnAGUAcg"
-"BWAGEAbAB1AGUAAAACADA="
+"BgAVAByAGkAZwBnAGUAcgBEAGUAbABhAHkAAAAKAC0AMQAwADAAMAAAABgAVAByAGkAZwBnAGUAcg"
+"BWAGEAbAB1AGUAAAAIADEALgA3ADU="
   AlgebraicLoopMethod "1"
   AlgebraicLoopTolerance "1e-6"
   ScriptsDialogGeometry "[1074 565 446 244]"
@@ -218,8 +219,8 @@ Plecs {
   }
   Schematic {
     Location      [0, 23; 1440, 810]
-    ZoomFactor    0.69
-    SliderPosition [0, 0]
+    ZoomFactor    0.789613
+    SliderPosition [5, 90]
     ShowBrowser   off
     BrowserWidth  100
     Component {
@@ -1030,7 +1031,7 @@ Plecs {
       Flipped       off
       LabelPosition south
       Frame         [-15, -20; 15, 20]
-      Location      [0, 24; 1440, 833]
+      Location      [0, 23; 1440, 832]
       State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
 "G0AQQByAGUAYQAAAAAA/////wAAAIAA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
 "///wAAAGIA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABiAP///wAAAAMAAAWgAAAAb/w"
@@ -1038,7 +1039,7 @@ Plecs {
 "BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
 "AAAAA=="
       SavedViews    "AAAAAgAAAAA="
-      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":200,\"Labels\":[\""
+      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":175,\"Labels\":[\""
 "Delta\"],\"VisualIdxs\":[3]}"
       PlotPalettes  "AAAAAQAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAA"
 "AEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
@@ -1985,7 +1986,7 @@ Plecs {
       Frame         [-10, -10; 10, 10]
       Parameter {
         Variable      "Value"
-        Value         "2"
+        Value         "3"
         Show          off
       }
       Parameter {
@@ -2321,7 +2322,7 @@ Plecs {
 "BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
 "AAAAA=="
       SavedViews    "AAAAAgAAAAA="
-      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":138,\"Labels\":[],"
+      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":196,\"Labels\":[],"
 "\"VisualIdxs\":[]}"
       PlotPalettes  "AAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
 "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
@@ -2330,7 +2331,7 @@ Plecs {
       TimeRange     "0"
       ScrollingMode "1"
       SingleTimeAxis "1"
-      Open          "1"
+      Open          "0"
       Ts            "-1"
       SampleLimit   "0"
       XAxisLabel    "Time / s"
@@ -2627,12 +2628,12 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Amplitude"
-        Value         "0.3"
+        Value         "0.5"
         Show          off
       }
       Parameter {
         Variable      "Bias"
-        Value         "2.7"
+        Value         "3"
         Show          off
       }
       Parameter {
@@ -6543,22 +6544,22 @@ Plecs {
       }
       Parameter {
         Variable      "kp"
-        Value         "2.13"
+        Value         "3.5"
         Show          off
       }
       Parameter {
         Variable      "ki"
-        Value         "0.211"
+        Value         "10"
         Show          off
       }
       Parameter {
         Variable      "kd"
-        Value         "0.126"
+        Value         "0.115"
         Show          off
       }
       Parameter {
         Variable      "kf"
-        Value         "1/0.0199"
+        Value         "1/0.005"
         Show          off
       }
       Parameter {
@@ -6603,7 +6604,7 @@ Plecs {
       }
       Parameter {
         Variable      "kbc"
-        Value         "0.74758"
+        Value         "9.33"
         Show          off
       }
       Terminal {
@@ -6970,7 +6971,7 @@ Plecs {
       LabelPosition north
       Parameter {
         Variable      "SwitchState"
-        Value         "1"
+        Value         "2"
         Show          off
       }
     }
@@ -6994,6 +6995,101 @@ Plecs {
         Show          off
       }
     }
+    Component {
+      Type          Scope
+      Name          "Scope"
+      Show          on
+      Position      [660, 655]
+      Direction     up
+      Flipped       off
+      LabelPosition south
+      Frame         [-15, -15; 15, 15]
+      Location      [0, 24; 1440, 833]
+      State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
+"G0AQQByAGUAYQAAAAAA/////wAAAFgA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
+"///wAAAGIA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABiAP///wAAAAMAAAAAAAAAAPw"
+"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABEAP///wAABaAAAAMKAAAA"
+"BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
+"AAAAA=="
+      SavedViews    "AAAAAgAAAAA="
+      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":170,\"Labels\":[],"
+"\"VisualIdxs\":[]}"
+      PlotPalettes  "AAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+      Axes          "2"
+      TimeRange     "0"
+      ScrollingMode "1"
+      SingleTimeAxis "1"
+      Open          "0"
+      Ts            "-1"
+      SampleLimit   "0"
+      XAxisLabel    "Time / s"
+      ShowLegend    "1"
+      Axis {
+        Name          ""
+        AutoScale     1
+        MinValue      0
+        MaxValue      1
+        Signals       {}
+        SignalTypes   [ ]
+        Untangle      0
+        KeepBaseline  off
+        BaselineValue 0
+      }
+      Axis {
+        Name          ""
+        AutoScale     1
+        MinValue      0
+        MaxValue      1
+        Signals       {}
+        SignalTypes   [ ]
+        Untangle      0
+        KeepBaseline  off
+        BaselineValue 0
+      }
+      Fourier {
+        SingleXAxis       on
+        AxisLabel         "Frequency / Hz"
+        Scaling           0
+        PhaseDisplay      0
+        ShowFourierLegend off
+        Axis {
+          Name          ""
+          AutoScale     1
+          MinValue      0
+          MaxValue      1
+          Signals       {}
+          Untangle      0
+          KeepBaseline  off
+          BaselineValue 0
+        }
+        Axis {
+          Name          ""
+          AutoScale     1
+          MinValue      0
+          MaxValue      1
+          Signals       {}
+          Untangle      0
+          KeepBaseline  off
+          BaselineValue 0
+        }
+      }
+    }
+    Component {
+      Type          SignalMux
+      Name          "Mux"
+      Show          off
+      Position      [555, 675]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Frame         [-2, -10; 7, 10]
+      Parameter {
+        Variable      "Width"
+        Value         "2"
+        Show          off
+      }
+    }
     Connection {
       Type          Signal
       SrcComponent  "Zwischenkreis AI3"
@@ -7008,13 +7104,6 @@ Plecs {
         DstComponent  "Zu U_ZK"
         DstTerminal   1
       }
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Soll- und Iststrom"
-      SrcTerminal   1
-      DstComponent  "Stromregelverlauf"
-      DstTerminal   1
     }
     Connection {
       Type          Signal
@@ -7151,7 +7240,7 @@ Plecs {
       Type          Signal
       SrcComponent  "Strom-PI Reset"
       SrcTerminal   1
-      Points        [535, 605; 535, 500]
+      Points        [530, 605]
       DstComponent  "Strom-PI"
       DstTerminal   7
     }
@@ -7910,21 +7999,6 @@ Plecs {
     }
     Connection {
       Type          Signal
-      SrcComponent  "Sollwertwahl"
-      SrcTerminal   1
-      DstComponent  "Hoehenfehler berechnen"
-      DstTerminal   2
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Medianfilter Hoehe"
-      SrcTerminal   2
-      Points        [560, 875; 560, 830]
-      DstComponent  "Hoehenfehler berechnen"
-      DstTerminal   3
-    }
-    Connection {
-      Type          Signal
       SrcComponent  "PT1 Stufe 1"
       SrcTerminal   2
       DstComponent  "PT1 Stufe 2"
@@ -8062,6 +8136,59 @@ Plecs {
       SrcTerminal   1
       DstComponent  "Test-Sollwertwahl"
       DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Soll- und Iststrom"
+      SrcTerminal   1
+      Points        [550, 575]
+      Branch {
+        DstComponent  "Stromregelverlauf"
+        DstTerminal   1
+      }
+      Branch {
+        Points        [550, 650]
+        DstComponent  "Scope"
+        DstTerminal   1
+      }
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Mux"
+      SrcTerminal   1
+      Points        [630, 675]
+      DstComponent  "Scope"
+      DstTerminal   2
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Sollwertwahl"
+      SrcTerminal   1
+      Points        [540, 820]
+      Branch {
+        DstComponent  "Hoehenfehler berechnen"
+        DstTerminal   2
+      }
+      Branch {
+        DstComponent  "Mux"
+        DstTerminal   2
+      }
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Medianfilter Hoehe"
+      SrcTerminal   2
+      Points        [430, 875]
+      Branch {
+        Points        [560, 875; 560, 830]
+        DstComponent  "Hoehenfehler berechnen"
+        DstTerminal   3
+      }
+      Branch {
+        Points        [430, 680]
+        DstComponent  "Mux"
+        DstTerminal   3
+      }
     }
     RectangleAnnotation {
       Position     [275, 227]
