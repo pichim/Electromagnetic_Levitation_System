@@ -58,7 +58,7 @@ Plecs {
   TaskingMode   "1"
   TaskConfigurations ""
   CodeGenParameterInlining "2"
-  CodeGenInliningExceptions "AAAACwAAAAAhAAAAJABTAHQAZQBsAGwAdwBlAHIAdAAgAHoAd"
+  CodeGenInliningExceptions "AAAACwAAAAAiAAAAJABTAHQAZQBsAGwAdwBlAHIAdAAgAHoAd"
 "QAgAFMAdAByAG8AbQAAABQAUwB0AHIAbwBtAG0AbwBkAHUAcwAAABIAUwBvAGwAbAAgACgAYwBtAC"
 "kAAAAKAFMAaQBuAHUAcwAAABYAQwBoAGkAcgBwAC0AUwB0AGEAcgB0AAAAGABTAG8AbABsAHcAZQB"
 "yAHQAdwBhAGgAbAAAAFQASABvAGUAaABlAG4ALQBQAEkARAAvAFMAbwB1AHIAYwBlACAAUwBlAGwA"
@@ -109,10 +109,10 @@ Plecs {
 "AC8AUwBhAHQAdQByAGEAdABpAG8AbgAvAGkAbgB0AGUAcgBuAGEAbAAvAFMAYQB0AHUAcgBhAHQAa"
 "QBvAG4AIABTAGUAbABlAGMAdAAvAGMAbwBuAHMAdABhAG4AdAAvAFMAYQB0AHUAcgBhAHQAaQBvAG"
 "4AAABQAEgAbwBlAGgAZQBuAC0AUABJAEQALwBJAG4AaQB0ACAAcwBlAGwAZQBjAHQALwBpAG4AdAB"
-"lAHIAbgBhAGwALwBDAG8AbgBzAHQAYQBuAHQAAAAkAFQAZQBzAHQAaABvAGUAaABlACAAawBvAG4A"
-"cwB0AGEAbgB0AAAAIgBUAGUAcwB0AC0AUwBvAGwAbAB3AGUAcgB0AHcAYQBoAGwAAAAqAEsAdQBnA"
-"GUAbABkAHUAcgBjAGgAbQBlAHMAcwBlAHIAIAAoAGMAbQApAAAAGgBUAGUAcwB0AHMAdAByAG8AbQ"
-"AgACgAQQAp"
+"lAHIAbgBhAGwALwBDAG8AbgBzAHQAYQBuAHQAAAAiAFQAZQBzAHQALQBTAG8AbABsAHcAZQByAHQA"
+"dwBhAGgAbAAAACoASwB1AGcAZQBsAGQAdQByAGMAaABtAGUAcwBzAGUAcgAgACgAYwBtACkAAAAaA"
+"FQAZQBzAHQAcwB0AHIAbwBtACAAKABBACkAAAAWAFAAVAAxACAAUwB0AHUAZgBlACAAMQAAACAAUA"
+"B1AGwAcwBlAFwAbgBHAGUAbgBlAHIAYQB0AG8Acg=="
   CodeGenFloatingPointFormat "2"
   CodeGenAbsTimeUsageMsg "3"
   CodeGenBaseName ""
@@ -159,11 +159,11 @@ Plecs {
   DisplayStateSpaceSplitting "1"
   DiscretizationMethod "2"
   ExternalModeSettings "AAAAfwAAAAAYQ29kZUdlblRhcmdldDo6U2V0dGluZ3MAAAAABwAAAB"
-"QARABlAGMAaQBtAGEAdABpAG8AbgAAAAIAMQAAABQATgB1AG0AUwBhAG0AcABsAGUAcwAAAAoAMQA"
-"wADAAMAAwAAAAFgBSAGUAZgByAGUAcwBoAFIAYQB0AGUAAAAEADIAMAAAABYAUwBlAG4AcwBpAHQA"
-"aQB2AGkAdAB5AAAAAgAwAAAAHABUAHIAaQBnAGcAZQByAEMAaABhAG4AbgBlAGwAAAAEAC0AMQAAA"
-"BgAVAByAGkAZwBnAGUAcgBEAGUAbABhAHkAAAAKAC0AMQAwADAAMAAAABgAVAByAGkAZwBnAGUAcg"
-"BWAGEAbAB1AGUAAAAIADEALgA3ADU="
+"QARABlAGMAaQBtAGEAdABpAG8AbgAAAAQAMQAwAAAAFABOAHUAbQBTAGEAbQBwAGwAZQBzAAAACAA"
+"0ADAAMAAwAAAAFgBSAGUAZgByAGUAcwBoAFIAYQB0AGUAAAAEADEAMAAAABYAUwBlAG4AcwBpAHQA"
+"aQB2AGkAdAB5AAAAAgAxAAAAHABUAHIAaQBnAGcAZQByAEMAaABhAG4AbgBlAGwAAAAEAC0AMQAAA"
+"BgAVAByAGkAZwBnAGUAcgBEAGUAbABhAHkAAAAKAC0ANAAwADAAMAAAABgAVAByAGkAZwBnAGUAcg"
+"BWAGEAbAB1AGUAAAACADI="
   AlgebraicLoopMethod "1"
   AlgebraicLoopTolerance "1e-6"
   ScriptsDialogGeometry "[1074 565 446 244]"
@@ -218,9 +218,9 @@ Plecs {
     Index         "6"
   }
   Schematic {
-    Location      [0, 23; 1440, 810]
-    ZoomFactor    0.789613
-    SliderPosition [5, 90]
+    Location      [0, 24; 1440, 811]
+    ZoomFactor    0.690002
+    SliderPosition [0, 0]
     ShowBrowser   off
     BrowserWidth  100
     Component {
@@ -607,7 +607,7 @@ Plecs {
       Type          Display
       Name          "PI-Stellspannung (V)"
       Show          on
-      Position      [680, 540]
+      Position      [695, 530]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -898,7 +898,7 @@ Plecs {
       Type          Scope
       Name          "PWM-Diagnose"
       Show          on
-      Position      [1090, 445]
+      Position      [1110, 430]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -1366,7 +1366,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "K"
-        Value         "K_UI_H"
+        Value         "-1"
         Show          off
       }
       Parameter {
@@ -1489,7 +1489,7 @@ Plecs {
       Type          Saturation
       Name          "U_ZK Mindestwert"
       Show          on
-      Position      [705, 445]
+      Position      [695, 445]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -1999,7 +1999,7 @@ Plecs {
       Type          Sum
       Name          "Hoehenfehler berechnen"
       Show          off
-      Position      [605, 825]
+      Position      [685, 825]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -2028,7 +2028,7 @@ Plecs {
       Type          Display
       Name          "Hoehenfehler (cm)"
       Show          on
-      Position      [705, 770]
+      Position      [785, 770]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -2210,7 +2210,7 @@ Plecs {
       Type          Product
       Name          "Hoehenfehler freigeben"
       Show          off
-      Position      [680, 830]
+      Position      [770, 830]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -2314,11 +2314,11 @@ Plecs {
       Flipped       off
       LabelPosition south
       Frame         [-15, -25; 15, 25]
-      Location      [721, 29; 1439, 830]
+      Location      [0, 24; 1440, 833]
       State         "AAAA/wAAAAD9AAAAAgAAAAEAAAC0AAADvfwCAAAAA/sAAAAQAFoAbwBvA"
 "G0AQQByAGUAYQAAAAAA/////wAAAKgA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAA0AA"
 "AAeAAAAGIA////+wAAAAwAVAByAGEAYwBlAHMAAAAANAAAA70AAABiAP///wAAAAMAAAAAAAAAAPw"
-"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABEAP///wAAAs4AAAMCAAAA"
+"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABEAP///wAABaAAAAMKAAAA"
 "BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
 "AAAAA=="
       SavedViews    "AAAAAgAAAAA="
@@ -5243,7 +5243,7 @@ Plecs {
       Type          CScript
       Name          "PWM beim Abschalten"
       Show          on
-      Position      [875, 495]
+      Position      [890, 495]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -5976,7 +5976,7 @@ Plecs {
       Type          From
       Name          "Von Zustand_Abschaltung - Sollstromwahl"
       Show          off
-      Position      [250, 570]
+      Position      [270, 550]
       Direction     right
       Flipped       off
       LabelPosition north
@@ -6476,7 +6476,7 @@ Plecs {
       Type          TransferFunction
       Name          "PT1 Stufe 1"
       Show          on
-      Position      [755, 830]
+      Position      [605, 820]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -6488,7 +6488,7 @@ Plecs {
       }
       Parameter {
         Variable      "Denominator"
-        Value         "[0.000318 1]"
+        Value         "[0.15 1]"
         Show          off
       }
       Parameter {
@@ -6544,22 +6544,22 @@ Plecs {
       }
       Parameter {
         Variable      "kp"
-        Value         "3.5"
+        Value         "2.89"
         Show          off
       }
       Parameter {
         Variable      "ki"
-        Value         "10"
+        Value         "8.66"
         Show          off
       }
       Parameter {
         Variable      "kd"
-        Value         "0.115"
+        Value         "0.0935"
         Show          off
       }
       Parameter {
         Variable      "kf"
-        Value         "1/0.005"
+        Value         "1/0.00556"
         Show          off
       }
       Parameter {
@@ -6594,7 +6594,7 @@ Plecs {
       }
       Parameter {
         Variable      "low_limit"
-        Value         "-6.25"
+        Value         "-5"
         Show          off
       }
       Parameter {
@@ -6604,7 +6604,7 @@ Plecs {
       }
       Parameter {
         Variable      "kbc"
-        Value         "9.33"
+        Value         "9.63"
         Show          off
       }
       Terminal {
@@ -6825,7 +6825,7 @@ Plecs {
       Type          From
       Name          "Von Hoehe_roh - Hoehenregelverlauf"
       Show          off
-      Position      [1015, 965]
+      Position      [1015, 985]
       Direction     right
       Flipped       off
       LabelPosition north
@@ -6860,7 +6860,7 @@ Plecs {
       Type          From
       Name          "Von Kugel_erkannt - Hoehenregelverlauf"
       Show          off
-      Position      [1015, 995]
+      Position      [1015, 1005]
       Direction     right
       Flipped       off
       LabelPosition north
@@ -6930,7 +6930,7 @@ Plecs {
       Type          From
       Name          "Von I_Soll_effektiv - Hoehenregelverlauf"
       Show          off
-      Position      [1015, 1055]
+      Position      [1015, 1045]
       Direction     right
       Flipped       off
       LabelPosition north
@@ -6976,117 +6976,41 @@ Plecs {
       }
     }
     Component {
-      Type          Constant
-      Name          "Testhoehe konstant"
+      Type          PulseGenerator
+      Name          "Pulse\nGenerator"
       Show          off
-      Position      [395, 800]
+      Position      [395, 795]
       Direction     right
       Flipped       off
       LabelPosition south
-      Frame         [-10, -10; 10, 10]
       Parameter {
-        Variable      "Value"
-        Value         "2.9"
+        Variable      "Hi"
+        Value         "3"
+        Show          off
+      }
+      Parameter {
+        Variable      "Lo"
+        Value         "1.5"
+        Show          off
+      }
+      Parameter {
+        Variable      "f"
+        Value         "0.25"
+        Show          off
+      }
+      Parameter {
+        Variable      "DutyCycle"
+        Value         "0.5"
+        Show          off
+      }
+      Parameter {
+        Variable      "Delay"
+        Value         "0"
         Show          off
       }
       Parameter {
         Variable      "DataType"
         Value         "10"
-        Show          off
-      }
-    }
-    Component {
-      Type          Scope
-      Name          "Scope"
-      Show          on
-      Position      [660, 655]
-      Direction     up
-      Flipped       off
-      LabelPosition south
-      Frame         [-15, -15; 15, 15]
-      Location      [0, 24; 1440, 833]
-      State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
-"G0AQQByAGUAYQAAAAAA/////wAAAFgA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
-"///wAAAGIA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABiAP///wAAAAMAAAAAAAAAAPw"
-"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABEAP///wAABaAAAAMKAAAA"
-"BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
-"AAAAA=="
-      SavedViews    "AAAAAgAAAAA="
-      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":170,\"Labels\":[],"
-"\"VisualIdxs\":[]}"
-      PlotPalettes  "AAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
-"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
-      Axes          "2"
-      TimeRange     "0"
-      ScrollingMode "1"
-      SingleTimeAxis "1"
-      Open          "0"
-      Ts            "-1"
-      SampleLimit   "0"
-      XAxisLabel    "Time / s"
-      ShowLegend    "1"
-      Axis {
-        Name          ""
-        AutoScale     1
-        MinValue      0
-        MaxValue      1
-        Signals       {}
-        SignalTypes   [ ]
-        Untangle      0
-        KeepBaseline  off
-        BaselineValue 0
-      }
-      Axis {
-        Name          ""
-        AutoScale     1
-        MinValue      0
-        MaxValue      1
-        Signals       {}
-        SignalTypes   [ ]
-        Untangle      0
-        KeepBaseline  off
-        BaselineValue 0
-      }
-      Fourier {
-        SingleXAxis       on
-        AxisLabel         "Frequency / Hz"
-        Scaling           0
-        PhaseDisplay      0
-        ShowFourierLegend off
-        Axis {
-          Name          ""
-          AutoScale     1
-          MinValue      0
-          MaxValue      1
-          Signals       {}
-          Untangle      0
-          KeepBaseline  off
-          BaselineValue 0
-        }
-        Axis {
-          Name          ""
-          AutoScale     1
-          MinValue      0
-          MaxValue      1
-          Signals       {}
-          Untangle      0
-          KeepBaseline  off
-          BaselineValue 0
-        }
-      }
-    }
-    Component {
-      Type          SignalMux
-      Name          "Mux"
-      Show          off
-      Position      [555, 675]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-      Frame         [-2, -10; 7, 10]
-      Parameter {
-        Variable      "Width"
-        Value         "2"
         Show          off
       }
     }
@@ -7111,13 +7035,13 @@ Plecs {
       SrcTerminal   2
       Points        [640, 490]
       Branch {
-        Points        [640, 540]
+        Points        [640, 530]
         Branch {
           DstComponent  "PI-Stellspannung (V)"
           DstTerminal   1
         }
         Branch {
-          Points        [630, 540]
+          Points        [640, 540; 630, 540]
           DstComponent  "Stromregelverlauf"
           DstTerminal   3
         }
@@ -7129,7 +7053,7 @@ Plecs {
           DstTerminal   3
         }
         Branch {
-          Points        [750, 505; 810, 505; 810, 425; 905, 425; 905, 440]
+          Points        [750, 505; 810, 505; 810, 425]
           DstComponent  "PWM-Diagnose"
           DstTerminal   1
         }
@@ -7145,7 +7069,7 @@ Plecs {
         DstTerminal   1
       }
       Branch {
-        Points        [1005, 450]
+        Points        [1005, 435]
         DstComponent  "PWM-Diagnose"
         DstTerminal   2
       }
@@ -7421,13 +7345,13 @@ Plecs {
       Type          Signal
       SrcComponent  "Hoehenfehler berechnen"
       SrcTerminal   1
-      Points        [630, 825]
+      Points        [710, 825]
       Branch {
         DstComponent  "Hoehenfehler freigeben"
         DstTerminal   2
       }
       Branch {
-        Points        [630, 770]
+        Points        [710, 770]
         DstComponent  "Hoehenfehler (cm)"
         DstTerminal   1
       }
@@ -7493,7 +7417,7 @@ Plecs {
         DstTerminal   1
       }
       Branch {
-        Points        [1535, 960; 1535, 1010; 1620, 1010]
+        Points        [1585, 960; 1585, 1010; 1620, 1010]
         Branch {
           DstComponent  "Chirp-Messsignale"
           DstTerminal   2
@@ -7538,7 +7462,7 @@ Plecs {
         DstTerminal   1
       }
       Branch {
-        Points        [1485, 1065; 1560, 1065; 1560, 1030; 1625, 1030]
+        Points        [1470, 1000; 1470, 1065; 1560, 1065; 1560, 1030; 1625, 1030]
         Branch {
           DstComponent  "Chirp-Messsignale"
           DstTerminal   4
@@ -7619,14 +7543,14 @@ Plecs {
       Type          Signal
       SrcComponent  "Sensor-Untergrenze"
       SrcTerminal   2
-      Points        [1435, 180]
+      Points        [1450, 180]
       Branch {
-        Points        [1435, 135]
+        Points        [1450, 135]
         DstComponent  "U_min OK"
         DstTerminal   1
       }
       Branch {
-        Points        [1435, 200]
+        Points        [1450, 200]
         DstComponent  "Temperaturfenster"
         DstTerminal   2
       }
@@ -7720,9 +7644,9 @@ Plecs {
       Type          Signal
       SrcComponent  "Kugelerkennung"
       SrcTerminal   2
-      Points        [410, 940]
+      Points        [415, 940]
       Branch {
-        Points        [410, 970]
+        Points        [415, 970]
         DstComponent  "Kugel erkannt"
         DstTerminal   1
       }
@@ -7731,7 +7655,7 @@ Plecs {
         DstTerminal   3
       }
       Branch {
-        Points        [410, 905]
+        Points        [415, 905]
         DstComponent  "Zu Kugel_erkannt"
         DstTerminal   1
       }
@@ -7892,7 +7816,7 @@ Plecs {
       Type          Signal
       SrcComponent  "Von Zustand_Abschaltung - Sollstromwahl"
       SrcTerminal   1
-      Points        [300, 570; 300, 495]
+      Points        [300, 550; 300, 495]
       DstComponent  "Sollstromwahl"
       DstTerminal   3
     }
@@ -7931,7 +7855,7 @@ Plecs {
       Type          Signal
       SrcComponent  "Von I_Rampe - PWM-Abschaltung"
       SrcTerminal   1
-      Points        [830, 620]
+      Points        [830, 620; 830, 505]
       DstComponent  "PWM beim Abschalten"
       DstTerminal   3
     }
@@ -7999,20 +7923,6 @@ Plecs {
     }
     Connection {
       Type          Signal
-      SrcComponent  "PT1 Stufe 1"
-      SrcTerminal   2
-      DstComponent  "PT1 Stufe 2"
-      DstTerminal   1
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Hoehenfehler freigeben"
-      SrcTerminal   1
-      DstComponent  "PT1 Stufe 1"
-      DstTerminal   1
-    }
-    Connection {
-      Type          Signal
       SrcComponent  "PT1 Stufe 2"
       SrcTerminal   2
       DstComponent  "Hoehen-PID"
@@ -8022,19 +7932,20 @@ Plecs {
       Type          Signal
       SrcComponent  "Hoehenfreigabe"
       SrcTerminal   1
-      Points        [650, 935]
+      Points        [735, 935]
       Branch {
+        Points        [735, 835]
         DstComponent  "Hoehenfehler freigeben"
         DstTerminal   3
       }
       Branch {
-        Points        [800, 935]
+        Points        [780, 935]
         Branch {
           DstComponent  "Hoehen-PID Reset"
           DstTerminal   2
         }
         Branch {
-          Points        [800, 955; 990, 955; 990, 840]
+          Points        [780, 965; 990, 965; 990, 840]
           DstComponent  "Hoehenstellwert freigeben"
           DstTerminal   3
         }
@@ -8087,7 +7998,7 @@ Plecs {
       Type          Signal
       SrcComponent  "Von Hoehe_roh - Hoehenregelverlauf"
       SrcTerminal   1
-      Points        [1045, 965; 1045, 1005]
+      Points        [1045, 985; 1045, 1005]
       DstComponent  "Hoehenregelverlauf"
       DstTerminal   1
     }
@@ -8095,7 +8006,7 @@ Plecs {
       Type          Signal
       SrcComponent  "Von Kugel_erkannt - Hoehenregelverlauf"
       SrcTerminal   1
-      Points        [1035, 995; 1035, 1015]
+      Points        [1035, 1005; 1035, 1015]
       DstComponent  "Hoehenregelverlauf"
       DstTerminal   2
     }
@@ -8110,7 +8021,7 @@ Plecs {
       Type          Signal
       SrcComponent  "Von I_Soll_effektiv - Hoehenregelverlauf"
       SrcTerminal   1
-      Points        [1035, 1055; 1035, 1035]
+      Points        [1035, 1045; 1035, 1035]
       DstComponent  "Hoehenregelverlauf"
       DstTerminal   4
     }
@@ -8126,69 +8037,53 @@ Plecs {
       Type          Signal
       SrcComponent  "Sinus"
       SrcTerminal   1
-      Points        [425, 735; 425, 790]
+      Points        [420, 735; 420, 790]
       DstComponent  "Test-Sollwertwahl"
       DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "Testhoehe konstant"
+      SrcComponent  "Hoehenfehler freigeben"
       SrcTerminal   1
+      DstComponent  "PT1 Stufe 2"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "PT1 Stufe 1"
+      SrcTerminal   2
+      DstComponent  "Hoehenfehler berechnen"
+      DstTerminal   2
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Pulse\nGenerator"
+      SrcTerminal   1
+      Points        [420, 795; 420, 800]
       DstComponent  "Test-Sollwertwahl"
       DstTerminal   3
     }
     Connection {
       Type          Signal
-      SrcComponent  "Soll- und Iststrom"
-      SrcTerminal   1
-      Points        [550, 575]
-      Branch {
-        DstComponent  "Stromregelverlauf"
-        DstTerminal   1
-      }
-      Branch {
-        Points        [550, 650]
-        DstComponent  "Scope"
-        DstTerminal   1
-      }
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Mux"
-      SrcTerminal   1
-      Points        [630, 675]
-      DstComponent  "Scope"
-      DstTerminal   2
+      SrcComponent  "Medianfilter Hoehe"
+      SrcTerminal   2
+      Points        [645, 875; 645, 830]
+      DstComponent  "Hoehenfehler berechnen"
+      DstTerminal   3
     }
     Connection {
       Type          Signal
       SrcComponent  "Sollwertwahl"
       SrcTerminal   1
-      Points        [540, 820]
-      Branch {
-        DstComponent  "Hoehenfehler berechnen"
-        DstTerminal   2
-      }
-      Branch {
-        DstComponent  "Mux"
-        DstTerminal   2
-      }
+      DstComponent  "PT1 Stufe 1"
+      DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "Medianfilter Hoehe"
-      SrcTerminal   2
-      Points        [430, 875]
-      Branch {
-        Points        [560, 875; 560, 830]
-        DstComponent  "Hoehenfehler berechnen"
-        DstTerminal   3
-      }
-      Branch {
-        Points        [430, 680]
-        DstComponent  "Mux"
-        DstTerminal   3
-      }
+      SrcComponent  "Soll- und Iststrom"
+      SrcTerminal   1
+      DstComponent  "Stromregelverlauf"
+      DstTerminal   1
     }
     RectangleAnnotation {
       Position     [275, 227]

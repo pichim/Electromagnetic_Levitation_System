@@ -47,8 +47,8 @@ xlim(axStrom, [0 10]);
 
 %% Sprungantworten der Kugelposition
 dateien = {
-    'Schrittantwort_Kugelposition_1_5_zu_2.csv'
-    'Schrittantwort_Kugelposition_3_zu_2_5.csv'
+    'Schrittantwort_Kugelposition_1_5_zu_3.csv'
+    'Schrittantwort_Kugelposition_3_zu_1_5.csv'
 };
 
 titel = {
