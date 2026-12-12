@@ -5,7 +5,9 @@ set(groot, 'DefaultLineLineWidth', 1.5);
 Ts = 1 / 50e3; % Sampling time
 
 % Load data
-load 'Messungen/Chirp_NewSpule2_60s_8Offset.mat'; % -> data (3 x 2840000)
+%load 'Messungen/Chirp_NewSpule2_60s_8Offset.mat'; % -> data (3 x 2840000)
+load 'Messungen/Chirp_Spule_60s_8Offset.mat'; % -> data (3 x 2840000)
+
 % Messungen mit 0.5*Arbeitspunkt haben das beste Ergebnis geliefert
 data_raw = data;
 clear data
@@ -53,7 +55,14 @@ C = frd(c, f, 'Units', 'Hz');
 
 opts = bodeoptions;
 opts.PhaseWrapping = 'on';          % Wrapping aktivieren
-opts.PhaseWrappingBranch = -360;    % Phase wird in [-360°, 0°) gehalten
+opts.PhaseWrappingBranch = -270;    % Phase wird in [-360°, 0°) gehalten
+%Schriftgrössen auf 12 pt setzen
+opts.Title.FontSize = 12;           % Titles
+opts.XLabel.FontSize = 12;          % Axis labels (x-Achse)
+opts.YLabel.FontSize = 12;          % Axis labels (y-Achse)
+opts.InputLabels.FontSize = 12;     % I/O names (Eingänge)
+opts.OutputLabels.FontSize = 12;    % I/O names (Ausgänge)
+opts.TickLabel.FontSize = 12;       % Tick labels
 
 figure(2)
 bode(G, 2*pi*G.Frequency, opts), grid on
@@ -77,22 +86,36 @@ if isgraphics(5, 'figure')
 end
 
 s = tf('s');
-G = fselect(G, 0, 1e4); % Delete all frequencies above 1kHz 
-Kp = 150;
-Tn = 1 / (2*pi * 200);
-Ki = Kp/Tn;
-Ci = Kp + Ki / s;
+G = fselect(G, 0, 1e4); % Delete all frequencies above 1kHz
 
+%Neuer Regler
+% Kp = 150;
+% Tn = 1 / (2*pi * 200);
+% Ki = Kp/Tn;
+
+%Alter Regler
+Kp = 300;
+Tn = 1 / (2*pi * 10);
+Ki = Kp/Tn;
+
+
+Ci = Kp + Ki / s;
 L = G * Ci;
 S = 1 / (1 + L);
 T = 1 - S;
 
-opts = bodeoptions;
-opts.PhaseWrapping = 'on';          % Wrapping aktivieren
-opts.PhaseWrappingBranch = -360;    % Phase wird in [-360°, 0°) gehalten
+% opts = bodeoptions;
+% opts.PhaseWrapping = 'on';          % Wrapping aktivieren
+% opts.PhaseWrappingBranch = -270;    % Phase wird in [-360°, 0°) gehalten
+% %Schriftgrössen auf 12 pt setzen
+% opts.Title.FontSize = 12;           % Titles
+% opts.XLabel.FontSize = 12;          % Axis labels (x-Achse)
+% opts.YLabel.FontSize = 12;          % Axis labels (y-Achse)
+% opts.InputLabels.FontSize = 12;     % I/O names (Eingänge)
+% opts.OutputLabels.FontSize = 12;    % I/O names (Ausgänge)
+% opts.TickLabel.FontSize = 12;       % Tick labels
 
-
-figure(4)
+figure(4);
 bode(L, 2*pi*G.Frequency, opts), grid on
 
 legend('L', 'G');
@@ -108,13 +131,13 @@ legend('T', 'S');
 if isgraphics(6, 'figure')
     close(6);
 end
-figure(6)
+figure('Name', 'Margin Stromregler', 'Color', 'w');
 margin(L, opts), grid on
 xlim([1e0 1e5])
 legend('L');
 title('Loop')
 
-
+%%
 if isgraphics(7, 'figure')
     close(7);
 end

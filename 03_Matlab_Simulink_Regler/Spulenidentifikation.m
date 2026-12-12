@@ -2,7 +2,7 @@
 close all; clear; clc;
 set(groot, 'DefaultLineLineWidth', 1.5);
 
-load('Messungen/Chirp_NewSpule_60s_14Offset.mat');          % -> data (3 x 2840000)
+load('Messungen/Chirp_NewSpule_60s_8Offset.mat');          % -> data (3 x 2840000)
 fs = 50e3;                         
 u  = double(data(1,:));           % Chirp-Spannung
 y  = double(data(2,:));           % Antwort (Strom?)
@@ -66,10 +66,22 @@ L_sim = 0.403
 G_mod = 1 / (R + L*s)
 G_sim = 1 / (R_sim + L_sim*s)
 
-figure(4)
+opts = bodeoptions;
+opts.PhaseWrapping = 'on';          % Wrapping aktivieren
+opts.PhaseWrappingBranch = -270;    % Phase wird in [-360°, 0°) gehalten
+%Schriftgrössen auf 12 pt setzen
+opts.Title.FontSize = 12;           % Titles
+opts.XLabel.FontSize = 12;          % Axis labels (x-Achse)
+opts.YLabel.FontSize = 12;          % Axis labels (y-Achse)
+opts.InputLabels.FontSize = 12;     % I/O names (Eingänge)
+opts.OutputLabels.FontSize = 12;    % I/O names (Ausgänge)
+opts.TickLabel.FontSize = 12;       % Tick labels
+
+figure('Name', 'Spule Frequenzgang', 'Color', 'w');
+bode(G, G_mod, G_sim, opts)
+xlim([1e-1 1e4])
 grid on
-bode(G, G_mod, G_sim)
-legend('Messung', 'Annäherung', 'Simulation')
+legend('Messung', 'Modell', 'Simulation')
 
 %
 sys = tfest(G, 1, 0);        % 1 Pol, 0 Nullstellen

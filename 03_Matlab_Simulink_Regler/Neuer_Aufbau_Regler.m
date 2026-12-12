@@ -8,7 +8,8 @@ L_Spule = 0.25; %H
 R_Spule = 3.3; %Ohm
 Tt = 1e-3;
 G_Spule = 1 / (L_Spule*s + R_Spule);
-G_Kugel = 8.467 / (s^2 - 963.66);
+%G_Kugel = 8.467 / (s^2 - 963.66);
+G_Kugel = 7.9/(s^2-969.3);
 C_Spule = (100*s + 1.257e5)/s;
 G = G_Kugel; % G_Spule;% * exp(-Tt*s);
 
@@ -58,6 +59,18 @@ legend('G', 'L', 'T')
 grid on
 title('Open Loop')
 
-%%
-figure(4)
-step(T)
+
+%% Regler Final
+kp = 2.89
+ki = 8.66
+kd = 0.0935
+kf = 0.00556
+Tp = 1/(2*pi*500);
+Tvor = 0.15;
+F = 1/(Tvor*s + 1);
+
+C_Tp = 1 / (Tp*s+1);
+C = kp + ki/s + kd*s/(kf*s+1);
+
+
+%controlSystemDesigner(G*C_Tp, C)
