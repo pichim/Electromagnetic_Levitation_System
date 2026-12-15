@@ -218,9 +218,9 @@ Plecs {
     Index         "6"
   }
   Schematic {
-    Location      [0, 24; 1440, 811]
-    ZoomFactor    0.690002
-    SliderPosition [0, 0]
+    Location      [0, 23; 1440, 810]
+    ZoomFactor    0.789615
+    SliderPosition [0, 66]
     ShowBrowser   off
     BrowserWidth  100
     Component {
@@ -1986,7 +1986,7 @@ Plecs {
       Frame         [-10, -10; 10, 10]
       Parameter {
         Variable      "Value"
-        Value         "3"
+        Value         "1.5"
         Show          off
       }
       Parameter {
