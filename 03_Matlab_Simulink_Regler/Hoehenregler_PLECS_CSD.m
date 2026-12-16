@@ -18,6 +18,8 @@ G_Stromregelkreis_ideal = tf(1);
 G_Hoehenstrecke = cmProMeter * gainStellwertZuStrom ...
     * G_Stromregelkreis_ideal * G_Kugel_m_pro_A;
 
+
+
 %% 2. Die beiden externen PT1-Blöcke
 T_Sollwert = 0.15;     % s, PT1 Stufe 1 vor der Soll-Ist-Subtraktion
 T_Fehler   = 0.000318; % s, PT1 Stufe 2 zwischen Höhenfehler und PID

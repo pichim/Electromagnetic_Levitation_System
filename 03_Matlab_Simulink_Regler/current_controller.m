@@ -5,8 +5,9 @@ set(groot, 'DefaultLineLineWidth', 1.5);
 Ts = 1 / 50e3; % Sampling time
 
 % Load data
-%load 'Messungen/Chirp_NewSpule2_60s_8Offset.mat'; % -> data (3 x 2840000)
-load 'Messungen/Chirp_Spule_60s_8Offset.mat'; % -> data (3 x 2840000)
+load 'Messungen/Chirp_NewSpule2_60s_8Offset.mat'; % -> data (3 x 2840000)
+%load 'Messungen/Chirp_Spule_60s_8Offset.mat'; % -> data (3 x 2840000) %
+%Chirp der Spule vom alten System
 
 % Messungen mit 0.5*Arbeitspunkt haben das beste Ergebnis geliefert
 data_raw = data;
@@ -88,21 +89,22 @@ end
 s = tf('s');
 G = fselect(G, 0, 1e4); % Delete all frequencies above 1kHz
 
+
 %Neuer Regler
-% Kp = 150;
-% Tn = 1 / (2*pi * 200);
-% Ki = Kp/Tn;
+Kp = 150;
+Tn = 1 / (2*pi * 200);
+Ki = Kp/Tn;
 
 %Alter Regler
-Kp = 300;
-Tn = 1 / (2*pi * 10);
-Ki = Kp/Tn;
+% Kp = 300;
+% Tn = 1 / (2*pi * 10);
+% Ki = Kp/Tn;
 
 
 Ci = Kp + Ki / s;
 L = G * Ci;
 S = 1 / (1 + L);
-T = 1 - S;
+T = feedback(L,1);
 
 % opts = bodeoptions;
 % opts.PhaseWrapping = 'on';          % Wrapping aktivieren
@@ -137,7 +139,7 @@ xlim([1e0 1e5])
 legend('L');
 title('Loop')
 
-%%
+%% Bodeplot
 if isgraphics(7, 'figure')
     close(7);
 end
@@ -146,3 +148,12 @@ bode(L, Ci, opts), grid on
 xlim([1e0 1e5])
 legend('L','Ci');
 title('Loop')
+
+%% Schrittantwort
+G_mod = 1/(0.25*s + 3.3);
+L_mod = G_mod * Ci;
+T_mod = feedback(L_mod,1);
+
+figure('Name', 'Schrittantwort Stromregler', 'Color', 'w');
+step(T_mod)
+grid on

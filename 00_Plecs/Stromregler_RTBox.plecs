@@ -1,7 +1,7 @@
 Plecs {
   Name          "Stromregler_RTBox"
   Version       "5.0"
-  CircuitModel  "DiscStateSpace"
+  CircuitModel  "ContStateSpace"
   StartTime     "0.0"
   TimeSpan      "1.0"
   Timeout       ""
@@ -84,11 +84,11 @@ Plecs {
   DisplayStateSpaceSplitting "1"
   DiscretizationMethod "2"
   ExternalModeSettings "AAAAfwAAAAAYQ29kZUdlblRhcmdldDo6U2V0dGluZ3MAAAAABwAAAB"
-"QARABlAGMAaQBtAGEAdABpAG8AbgAAAAIAMQAAABQATgB1AG0AUwBhAG0AcABsAGUAcwAAAAoAMQA"
-"wADAAMAAwAAAAFgBSAGUAZgByAGUAcwBoAFIAYQB0AGUAAAAEADIAMAAAABYAUwBlAG4AcwBpAHQA"
-"aQB2AGkAdAB5AAAAAgAwAAAAHABUAHIAaQBnAGcAZQByAEMAaABhAG4AbgBlAGwAAAAEAC0AMQAAA"
-"BgAVAByAGkAZwBnAGUAcgBEAGUAbABhAHkAAAAKAC0AMQAwADAAMAAAABgAVAByAGkAZwBnAGUAcg"
-"BWAGEAbAB1AGUAAAAIADIALgAzADU="
+"QARABlAGMAaQBtAGEAdABpAG8AbgAAAAIAMQAAABQATgB1AG0AUwBhAG0AcABsAGUAcwAAAAgAMgA"
+"1ADAAMAAAABYAUgBlAGYAcgBlAHMAaABSAGEAdABlAAAABAAyADAAAAAWAFMAZQBuAHMAaQB0AGkA"
+"dgBpAHQAeQAAAAIAMAAAABwAVAByAGkAZwBnAGUAcgBDAGgAYQBuAG4AZQBsAAAABAAyADAAAAAYA"
+"FQAcgBpAGcAZwBlAHIARABlAGwAYQB5AAAACAAtADUAMAAwAAAAGABUAHIAaQBnAGcAZQByAFYAYQ"
+"BsAHUAZQAAAAYAMAAuADg="
   AlgebraicLoopMethod "1"
   AlgebraicLoopTolerance "1e-6"
   ScriptsDialogGeometry "[1074 565 446 244]"
@@ -143,7 +143,7 @@ Plecs {
     Index         "6"
   }
   Schematic {
-    Location      [-2879, 408; -1414, 1366]
+    Location      [1, 30; 1236, 974]
     ZoomFactor    0.999995
     SliderPosition [0, 0]
     ShowBrowser   off
@@ -309,7 +309,7 @@ Plecs {
       Flipped       off
       LabelPosition south
       Frame         [-15, -15; 15, 15]
-      Location      [-1404, 408; -961, 651]
+      Location      [1, 408; 444, 651]
       State         "AAAA/wAAAAD9AAAAAgAAAAEAAAC0AAAAePwCAAAAA/sAAAAQAFoAbwBvA"
 "G0AQQByAGUAYQAAAAAA/////wAAADAA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
 "///wAAAGIA////+wAAAAwAVAByAGEAYwBlAHMAAAAANAAAAHgAAABiAP///wAAAAMAAAG7AAAAVvw"
@@ -667,22 +667,22 @@ Plecs {
       }
       Parameter {
         Variable      "up_limit"
-        Value         "30"
+        Value         "47"
         Show          off
       }
       Parameter {
         Variable      "low_limit"
-        Value         "-30"
+        Value         "-47"
         Show          off
       }
       Parameter {
         Variable      "aw_method"
-        Value         "3"
+        Value         "2"
         Show          off
       }
       Parameter {
         Variable      "kbc"
-        Value         "1"
+        Value         "1.8850e+05/150"
         Show          off
       }
       Terminal {
@@ -912,11 +912,11 @@ Plecs {
       Flipped       off
       LabelPosition south
       Frame         [-15, -20; 15, 20]
-      Location      [641, 30; 1598, 996]
+      Location      [-1811, 581; -1178, 1206]
       State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
 "G0AQQByAGUAYQAAAAAA/////wAAAIAA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
-"///wAAAGIA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABiAP///wAAAAMAAAO9AAAAb/w"
-"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQBAAAAAAAAA70AAABEAP///wAAA70AAAMyAAAA"
+"///wAAAGIA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABiAP///wAAAAMAAAJ5AAAAb/w"
+"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQBAAAAAAAAAnkAAABEAP///wAAAnkAAAHdAAAA"
 "BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
 "AAAAA=="
       SavedViews    "AAAAAgAAAAA="
@@ -929,7 +929,7 @@ Plecs {
       TimeRange     "0"
       ScrollingMode "1"
       SingleTimeAxis "1"
-      Open          "1"
+      Open          "0"
       Ts            "-1"
       SampleLimit   "0"
       XAxisLabel    "Time / s"
@@ -1533,7 +1533,7 @@ Plecs {
       Frame         [-15, -10; 15, 10]
       Parameter {
         Variable      "Value"
-        Value         "0.8"
+        Value         "1.5"
         Show          off
       }
       Parameter {
@@ -1635,7 +1635,7 @@ Plecs {
       Frame         [-10, -10; 10, 10]
       Parameter {
         Variable      "Value"
-        Value         "0"
+        Value         "0.5"
         Show          off
       }
       Parameter {
@@ -1808,7 +1808,7 @@ Plecs {
       SrcComponent  "PLECSRTBoxLib/Analog In1"
       Name          "U_Temp"
       Show          on
-      Position      [1045, 160]
+      Position      [1000, 155]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -1863,20 +1863,20 @@ Plecs {
       Type          Scope
       Name          "Scope1"
       Show          on
-      Position      [1285, 230]
+      Position      [1325, 225]
       Direction     up
       Flipped       off
       LabelPosition south
       Frame         [-15, -15; 15, 15]
-      Location      [91, 64; 1048, 1044]
+      Location      [102, 30; 1059, 996]
       State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
 "G0AQQByAGUAYQAAAAAA/////wAAAFgA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
 "///wAAAGIA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABiAP///wAAAAMAAAAAAAAAAPw"
-"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABEAP///wAAA70AAAO1AAAA"
+"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABEAP///wAAA70AAAOnAAAA"
 "BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
 "AAAAA=="
       SavedViews    "AAAAAgAAAAA="
-      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":106,\"Labels\":[],"
+      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":150,\"Labels\":[],"
 "\"VisualIdxs\":[]}"
       PlotPalettes  "AAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
 "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
@@ -1884,7 +1884,7 @@ Plecs {
       TimeRange     "0"
       ScrollingMode "1"
       SingleTimeAxis "1"
-      Open          "0"
+      Open          "1"
       Ts            "-1"
       SampleLimit   "0"
       XAxisLabel    "Time / s"
@@ -1943,7 +1943,7 @@ Plecs {
       Type          ConstantRelationalOperator
       Name          ">2.25"
       Show          on
-      Position      [1140, 145]
+      Position      [1180, 140]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -1963,7 +1963,7 @@ Plecs {
       Type          Display
       Name          "Display8"
       Show          on
-      Position      [1215, 115]
+      Position      [1255, 110]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -1983,7 +1983,7 @@ Plecs {
       Type          ConstantRelationalOperator
       Name          "<2.5"
       Show          on
-      Position      [1140, 180]
+      Position      [1180, 175]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -2003,7 +2003,7 @@ Plecs {
       Type          Display
       Name          "Display9"
       Show          on
-      Position      [1215, 170]
+      Position      [1255, 165]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -2023,7 +2023,7 @@ Plecs {
       Type          Gain
       Name          "Gain2"
       Show          on
-      Position      [1155, 255]
+      Position      [1195, 250]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -2057,7 +2057,7 @@ Plecs {
       Type          Constant
       Name          "Constant2"
       Show          off
-      Position      [1155, 305]
+      Position      [1195, 300]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -2077,7 +2077,7 @@ Plecs {
       Type          Sum
       Name          "Sum5"
       Show          off
-      Position      [1225, 260]
+      Position      [1265, 255]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -2106,7 +2106,7 @@ Plecs {
       Type          Display
       Name          "Display10"
       Show          off
-      Position      [1300, 285]
+      Position      [1340, 280]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -2126,7 +2126,7 @@ Plecs {
       Type          LogicalOperator
       Name          "Temperatur i.O."
       Show          on
-      Position      [1325, 170]
+      Position      [1365, 165]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -2145,7 +2145,7 @@ Plecs {
       Type          Goto
       Name          "Goto9"
       Show          off
-      Position      [1370, 170]
+      Position      [1410, 165]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -2261,6 +2261,51 @@ Plecs {
       Parameter {
         Variable      "GainDataType"
         Value         "11"
+        Show          off
+      }
+    }
+    Component {
+      Type          Display
+      Name          "Display11"
+      Show          off
+      Position      [520, 315]
+      Direction     up
+      Flipped       off
+      LabelPosition south
+      Frame         [-26, -11; 26, 11]
+      Parameter {
+        Variable      "Notation"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "Precision"
+        Value         "2"
+        Show          off
+      }
+    }
+    Component {
+      Type          TransferFunction
+      Name          "T_Filter(fg=1/6.3)"
+      Show          on
+      Position      [1085, 155]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Frame         [-40, -15; 40, 15]
+      Parameter {
+        Variable      "Numerator"
+        Value         "[1]"
+        Show          off
+      }
+      Parameter {
+        Variable      "Denominator"
+        Value         "[1 1]"
+        Show          off
+      }
+      Parameter {
+        Variable      "X0"
+        Value         "0"
         Show          off
       }
     }
@@ -2423,9 +2468,17 @@ Plecs {
         DstTerminal   1
       }
       Branch {
-        Points        [575, 305]
-        DstComponent  "Spannung_OK"
-        DstTerminal   1
+        Points        [575, 340]
+        Branch {
+          Points        [575, 305]
+          DstComponent  "Spannung_OK"
+          DstTerminal   1
+        }
+        Branch {
+          Points        [475, 340; 475, 315]
+          DstComponent  "Display11"
+          DstTerminal   1
+        }
       }
     }
     Connection {
@@ -2627,7 +2680,7 @@ Plecs {
       Type          Signal
       SrcComponent  "Constant1"
       SrcTerminal   1
-      Points        [230, 660; 230, 610]
+      Points        [230, 660]
       DstComponent  "Sum2"
       DstTerminal   3
     }
@@ -2647,46 +2700,16 @@ Plecs {
     }
     Connection {
       Type          Signal
-      SrcComponent  "U_Temp"
-      SrcTerminal   1
-      Points        [1100, 160]
-      Branch {
-        Points        [1100, 180]
-        Branch {
-          Points        [1100, 225]
-          Branch {
-            DstComponent  "Scope1"
-            DstTerminal   1
-          }
-          Branch {
-            Points        [1100, 255]
-            DstComponent  "Gain2"
-            DstTerminal   1
-          }
-        }
-        Branch {
-          DstComponent  "<2.5"
-          DstTerminal   1
-        }
-      }
-      Branch {
-        Points        [1100, 145]
-        DstComponent  ">2.25"
-        DstTerminal   1
-      }
-    }
-    Connection {
-      Type          Signal
       SrcComponent  ">2.25"
       SrcTerminal   2
-      Points        [1175, 145]
+      Points        [1215, 140]
       Branch {
-        Points        [1175, 115]
+        Points        [1215, 110]
         DstComponent  "Display8"
         DstTerminal   1
       }
       Branch {
-        Points        [1285, 145; 1285, 165]
+        Points        [1325, 140; 1325, 160]
         DstComponent  "Temperatur i.O."
         DstTerminal   2
       }
@@ -2695,14 +2718,14 @@ Plecs {
       Type          Signal
       SrcComponent  "<2.5"
       SrcTerminal   2
-      Points        [1180, 180]
+      Points        [1220, 175]
       Branch {
-        Points        [1180, 200; 1285, 200; 1285, 175]
+        Points        [1220, 195; 1325, 195; 1325, 170]
         DstComponent  "Temperatur i.O."
         DstTerminal   3
       }
       Branch {
-        Points        [1180, 170]
+        Points        [1220, 165]
         DstComponent  "Display9"
         DstTerminal   1
       }
@@ -2718,7 +2741,7 @@ Plecs {
       Type          Signal
       SrcComponent  "Constant2"
       SrcTerminal   1
-      Points        [1185, 305; 1185, 265]
+      Points        [1225, 300; 1225, 260]
       DstComponent  "Sum5"
       DstTerminal   3
     }
@@ -2726,14 +2749,14 @@ Plecs {
       Type          Signal
       SrcComponent  "Sum5"
       SrcTerminal   1
-      Points        [1250, 260]
+      Points        [1290, 255]
       Branch {
-        Points        [1250, 235]
+        Points        [1290, 230]
         DstComponent  "Scope1"
         DstTerminal   2
       }
       Branch {
-        Points        [1250, 285]
+        Points        [1290, 280]
         DstComponent  "Display10"
         DstTerminal   1
       }
@@ -2752,6 +2775,43 @@ Plecs {
       DstComponent  "Freigabe"
       DstTerminal   4
     }
+    Connection {
+      Type          Signal
+      SrcComponent  "U_Temp"
+      SrcTerminal   1
+      DstComponent  "T_Filter(fg=1/6.3)"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "T_Filter(fg=1/6.3)"
+      SrcTerminal   2
+      Points        [1140, 155]
+      Branch {
+        Points        [1140, 175]
+        Branch {
+          Points        [1140, 220]
+          Branch {
+            DstComponent  "Scope1"
+            DstTerminal   1
+          }
+          Branch {
+            Points        [1140, 250]
+            DstComponent  "Gain2"
+            DstTerminal   1
+          }
+        }
+        Branch {
+          DstComponent  "<2.5"
+          DstTerminal   1
+        }
+      }
+      Branch {
+        Points        [1140, 140]
+        DstComponent  ">2.25"
+        DstTerminal   1
+      }
+    }
     Annotation {
       Name          "<html><body>\n<p>Durchmesser von Kugel</p></body></html>"
       Position      [195, 675]
@@ -2760,16 +2820,16 @@ Plecs {
       Name          base64 "PGh0bWw+PGJvZHk+CjxwPjxzcGFuIHN0eWxlPSIgZm9udC1zaX"
 "plOjEzcHg7IGZvbnQtd2VpZ2h0OjcwMDsiPlRlbXBlcmF0dXLDvGJlcndhY2h1bmc6PC9zcGFuPjw"
 "vcD48L2JvZHk+PC9odG1sPg=="
-      Position      [1135, 75]
+      Position      [1175, 70]
     } 
     Annotation {
       Name          base64 "PGh0bWw+PGJvZHk+CjxwPlNwYW5udW5nIC0mZ3Q7IFRlbXBlcm"
 "F0dXIgW8KwQ108L3A+PC9ib2R5PjwvaHRtbD4="
-      Position      [1275, 310]
+      Position      [1315, 305]
     } 
     RectangleAnnotation {
-      Position     [1225, 200]
-      Width        450
+      Position     [1200, 200]
+      Width        500
       Height       280
       CornerRadius 3
       Thickness    2
