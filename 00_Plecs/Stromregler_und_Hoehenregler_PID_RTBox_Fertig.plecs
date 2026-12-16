@@ -160,7 +160,7 @@ Plecs {
   DiscretizationMethod "2"
   ExternalModeSettings "AAAAfwAAAAAYQ29kZUdlblRhcmdldDo6U2V0dGluZ3MAAAAABwAAAB"
 "QARABlAGMAaQBtAGEAdABpAG8AbgAAAAQAMQAwAAAAFABOAHUAbQBTAGEAbQBwAGwAZQBzAAAACAA"
-"0ADAAMAAwAAAAFgBSAGUAZgByAGUAcwBoAFIAYQB0AGUAAAAEADEAMAAAABYAUwBlAG4AcwBpAHQA"
+"zADYAMAAwAAAAFgBSAGUAZgByAGUAcwBoAFIAYQB0AGUAAAAEADEAMAAAABYAUwBlAG4AcwBpAHQA"
 "aQB2AGkAdAB5AAAAAgAxAAAAHABUAHIAaQBnAGcAZQByAEMAaABhAG4AbgBlAGwAAAAEAC0AMQAAA"
 "BgAVAByAGkAZwBnAGUAcgBEAGUAbABhAHkAAAAKAC0ANAAwADAAMAAAABgAVAByAGkAZwBnAGUAcg"
 "BWAGEAbAB1AGUAAAACADI="
@@ -218,9 +218,9 @@ Plecs {
     Index         "6"
   }
   Schematic {
-    Location      [0, 23; 1440, 810]
-    ZoomFactor    0.789615
-    SliderPosition [0, 66]
+    Location      [-2880, 401; -960, 1367]
+    ZoomFactor    0.903609
+    SliderPosition [0, 21]
     ShowBrowser   off
     BrowserWidth  100
     Component {
@@ -1986,7 +1986,7 @@ Plecs {
       Frame         [-10, -10; 10, 10]
       Parameter {
         Variable      "Value"
-        Value         "1.5"
+        Value         "2"
         Show          off
       }
       Parameter {
@@ -2662,7 +2662,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "SwitchState"
-        Value         "2"
+        Value         "1"
         Show          off
       }
     }
@@ -4257,11 +4257,11 @@ Plecs {
       Flipped       off
       LabelPosition south
       Frame         [-15, -15; 15, 15]
-      Location      [505, 264; 1341, 900]
+      Location      [-2309, 537; -1472, 1174]
       State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
 "G0AQQByAGUAYQAAAAAA/////wAAADAA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
 "///wAAAGIA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABiAP///wAAAAMAAAAAAAAAAPw"
-"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABEAP///wAAA0QAAAJdAAAA"
+"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABEAP///wAAA0UAAAJeAAAA"
 "BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
 "AAAAA=="
       SavedViews    "AAAAAgAAAAA="
@@ -4342,7 +4342,7 @@ Plecs {
       SrcComponent  "PLECSRTBoxLib/Analog In1"
       Name          "Temperatursensor AI1"
       Show          on
-      Position      [1260, 180]
+      Position      [1255, 180]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -4397,7 +4397,7 @@ Plecs {
       Type          Scope
       Name          "Temperaturverlauf"
       Show          on
-      Position      [1700, 300]
+      Position      [1780, 300]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -4477,7 +4477,7 @@ Plecs {
       Type          ConstantRelationalOperator
       Name          "Sensor-Untergrenze"
       Show          off
-      Position      [1395, 180]
+      Position      [1475, 180]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -4497,7 +4497,7 @@ Plecs {
       Type          Display
       Name          "U_min OK"
       Show          on
-      Position      [1495, 135]
+      Position      [1575, 135]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -4517,7 +4517,7 @@ Plecs {
       Type          ConstantRelationalOperator
       Name          "Sensor-Obergrenze"
       Show          off
-      Position      [1395, 225]
+      Position      [1475, 225]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -4537,7 +4537,7 @@ Plecs {
       Type          Display
       Name          "U_max OK"
       Show          on
-      Position      [1510, 225]
+      Position      [1590, 225]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -4592,7 +4592,7 @@ Plecs {
       Type          Gain
       Name          "Temperatur-Steigung"
       Show          off
-      Position      [1395, 300]
+      Position      [1475, 300]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -4626,7 +4626,7 @@ Plecs {
       Type          Constant
       Name          "Temperatur-Offset"
       Show          off
-      Position      [1395, 350]
+      Position      [1475, 350]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -4646,7 +4646,7 @@ Plecs {
       Type          Sum
       Name          "Temperatur aus Sensorspannung"
       Show          off
-      Position      [1510, 305]
+      Position      [1590, 305]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -4675,7 +4675,7 @@ Plecs {
       Type          Display
       Name          "Temperatur (Grad C)"
       Show          on
-      Position      [1700, 350]
+      Position      [1780, 350]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -4855,7 +4855,7 @@ Plecs {
       Type          LogicalOperator
       Name          "Temperaturfenster"
       Show          on
-      Position      [1600, 205]
+      Position      [1680, 205]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -4874,7 +4874,7 @@ Plecs {
       Type          Goto
       Name          "Zu Temperatur_OK"
       Show          off
-      Position      [1710, 205]
+      Position      [1790, 205]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -6366,7 +6366,7 @@ Plecs {
       Type          Display
       Name          "Sensorspannung (V)"
       Show          on
-      Position      [1395, 130]
+      Position      [1475, 130]
       Direction     up
       Flipped       off
       LabelPosition south
@@ -7014,6 +7014,89 @@ Plecs {
         Show          off
       }
     }
+    Component {
+      Type          TransferFunction
+      Name          "T_Filter(fg=1/6.3)"
+      Show          on
+      Position      [1360, 180]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Frame         [-30, -15; 30, 15]
+      Parameter {
+        Variable      "Numerator"
+        Value         "[1]"
+        Show          off
+      }
+      Parameter {
+        Variable      "Denominator"
+        Value         "[1 1]"
+        Show          off
+      }
+      Parameter {
+        Variable      "X0"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          Scope
+      Name          "Rohhoehe1"
+      Show          on
+      Position      [190, 720]
+      Direction     up
+      Flipped       off
+      LabelPosition south
+      Frame         [-15, -15; 15, 15]
+      Location      [-2033, 559; -1196, 1196]
+      State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
+"G0AQQByAGUAYQAAAAAA/////wAAADAA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
+"///wAAAGIA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABiAP///wAAAAMAAAAAAAAAAPw"
+"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABEAP///wAAA0UAAAJeAAAA"
+"BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
+"AAAAA=="
+      SavedViews    "AAAAAgAAAAA="
+      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":143,\"Labels\":[],"
+"\"VisualIdxs\":[]}"
+      PlotPalettes  "AAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      Axes          "1"
+      TimeRange     "0.0"
+      ScrollingMode "1"
+      SingleTimeAxis "1"
+      Open          "1"
+      Ts            "-1"
+      SampleLimit   "0"
+      XAxisLabel    "Time / s"
+      ShowLegend    "1"
+      Axis {
+        Name          ""
+        AutoScale     1
+        MinValue      0
+        MaxValue      1
+        Signals       {}
+        SignalTypes   [ ]
+        Untangle      0
+        KeepBaseline  off
+        BaselineValue 0
+      }
+      Fourier {
+        SingleXAxis       on
+        AxisLabel         "Frequency / Hz"
+        Scaling           0
+        PhaseDisplay      0
+        ShowFourierLegend off
+        Axis {
+          Name          ""
+          AutoScale     1
+          MinValue      0
+          MaxValue      1
+          Signals       {}
+          Untangle      0
+          KeepBaseline  off
+          BaselineValue 0
+        }
+      }
+    }
     Connection {
       Type          Signal
       SrcComponent  "Zwischenkreis AI3"
@@ -7506,51 +7589,16 @@ Plecs {
     }
     Connection {
       Type          Signal
-      SrcComponent  "Temperatursensor AI1"
-      SrcTerminal   1
-      Points        [1335, 180]
-      Branch {
-        DstComponent  "Sensor-Untergrenze"
-        DstTerminal   1
-      }
-      Branch {
-        Points        [1335, 130]
-        DstComponent  "Sensorspannung (V)"
-        DstTerminal   1
-      }
-      Branch {
-        Points        [1335, 225]
-        Branch {
-          DstComponent  "Sensor-Obergrenze"
-          DstTerminal   1
-        }
-        Branch {
-          Points        [1335, 280]
-          Branch {
-            Points        [1335, 300]
-            DstComponent  "Temperatur-Steigung"
-            DstTerminal   1
-          }
-          Branch {
-            Points        [1530, 280; 1530, 295]
-            DstComponent  "Temperaturverlauf"
-            DstTerminal   1
-          }
-        }
-      }
-    }
-    Connection {
-      Type          Signal
       SrcComponent  "Sensor-Untergrenze"
       SrcTerminal   2
-      Points        [1450, 180]
+      Points        [1530, 180]
       Branch {
-        Points        [1450, 135]
+        Points        [1530, 135]
         DstComponent  "U_min OK"
         DstTerminal   1
       }
       Branch {
-        Points        [1450, 200]
+        Points        [1530, 200]
         DstComponent  "Temperaturfenster"
         DstTerminal   2
       }
@@ -7559,13 +7607,13 @@ Plecs {
       Type          Signal
       SrcComponent  "Sensor-Obergrenze"
       SrcTerminal   2
-      Points        [1465, 225]
+      Points        [1545, 225]
       Branch {
         DstComponent  "U_max OK"
         DstTerminal   1
       }
       Branch {
-        Points        [1465, 210]
+        Points        [1545, 210]
         DstComponent  "Temperaturfenster"
         DstTerminal   3
       }
@@ -7588,7 +7636,7 @@ Plecs {
       Type          Signal
       SrcComponent  "Temperatur-Offset"
       SrcTerminal   1
-      Points        [1420, 350; 1420, 310]
+      Points        [1500, 350; 1500, 310]
       DstComponent  "Temperatur aus Sensorspannung"
       DstTerminal   3
     }
@@ -7607,8 +7655,16 @@ Plecs {
         DstTerminal   1
       }
       Branch {
-        DstComponent  "Zu U_Laser_roh"
-        DstTerminal   1
+        Points        [115, 770]
+        Branch {
+          DstComponent  "Zu U_Laser_roh"
+          DstTerminal   1
+        }
+        Branch {
+          Points        [115, 720]
+          DstComponent  "Rohhoehe1"
+          DstTerminal   1
+        }
       }
     }
     Connection {
@@ -7629,13 +7685,13 @@ Plecs {
       Type          Signal
       SrcComponent  "Temperatur aus Sensorspannung"
       SrcTerminal   1
-      Points        [1650, 305]
+      Points        [1730, 305]
       Branch {
         DstComponent  "Temperaturverlauf"
         DstTerminal   2
       }
       Branch {
-        Points        [1650, 350]
+        Points        [1730, 350]
         DstComponent  "Temperatur (Grad C)"
         DstTerminal   1
       }
@@ -8085,6 +8141,48 @@ Plecs {
       DstComponent  "Stromregelverlauf"
       DstTerminal   1
     }
+    Connection {
+      Type          Signal
+      SrcComponent  "Temperatursensor AI1"
+      SrcTerminal   1
+      DstComponent  "T_Filter(fg=1/6.3)"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "T_Filter(fg=1/6.3)"
+      SrcTerminal   2
+      Points        [1405, 180]
+      Branch {
+        Points        [1405, 225]
+        Branch {
+          DstComponent  "Sensor-Obergrenze"
+          DstTerminal   1
+        }
+        Branch {
+          Points        [1405, 280]
+          Branch {
+            Points        [1405, 300]
+            DstComponent  "Temperatur-Steigung"
+            DstTerminal   1
+          }
+          Branch {
+            Points        [1570, 280; 1570, 295]
+            DstComponent  "Temperaturverlauf"
+            DstTerminal   1
+          }
+        }
+      }
+      Branch {
+        DstComponent  "Sensor-Untergrenze"
+        DstTerminal   1
+      }
+      Branch {
+        Points        [1405, 130]
+        DstComponent  "Sensorspannung (V)"
+        DstTerminal   1
+      }
+    }
     RectangleAnnotation {
       Position     [275, 227]
       Width        500
@@ -8119,9 +8217,9 @@ Plecs {
       Position      [860, 85]
     } 
     RectangleAnnotation {
-      Position     [1500, 227]
-      Width        610
-      Height       325
+      Position     [1530, 222.5]
+      Width        670
+      Height       335
       CornerRadius 9
       Thickness    1
       PenColor     4288790444
@@ -8133,7 +8231,7 @@ Plecs {
       Name          base64 "PGh0bWw+PGJvZHk+PHA+PHNwYW4gc3R5bGU9ImZvbnQtc2l6ZT"
 "oxM3B4OyBmb250LXdlaWdodDo2MDA7IGNvbG9yOiM1MTc1OTM7Ij5UZW1wZXJhdHVyw7xiZXJ3YWN"
 "odW5nPC9zcGFuPjwvcD48L2JvZHk+PC9odG1sPg=="
-      Position      [1500, 85]
+      Position      [1580, 85]
     } 
     RectangleAnnotation {
       Position     [600, 532]
