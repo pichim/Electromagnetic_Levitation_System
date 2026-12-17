@@ -27,7 +27,7 @@ Die wichtigsten Dateien für die Wiederinbetriebnahme und Weiterentwicklung des 
 | CAD-Gesamtbaugruppe | [BG_Gesammt.iam](./04_3D_Design/BG_Gesammt.iam) |
 | Technische Zeichnungen des Elektromagneten | [Topfkern](./04_3D_Design/Topfkern/) |
 | Messdaten und Auswertungen | [Messungen](./05_Diverse_Messungen/) |
-| Pflichtenheft | [Pflichtenheft_PA.pdf](./06_Doku_Pflichtenheft/Pflichtenheft_PA.pdf) |
+| Pflichtenheft und Doku| [Pflichtenheft_PA.pdf](./06_Doku_Pflichtenheft) |
 
 ## 2. Inbetriebnahme des Demonstrators
 
